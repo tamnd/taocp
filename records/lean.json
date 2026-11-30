@@ -1,0 +1,727 @@
+{
+  "repository": "https://github.com/tamnd/taocp-lean",
+  "commit": "68ab364527bb1f8e69660a77587b84c6d9c79c98",
+  "toolchain": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "built": "2026-11-30",
+  "decls": {
+    "TAOCP.BigOWith": {
+      "kind": "def",
+      "file": "TAOCP/Notation/BigO.lean",
+      "line": 19,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "ℝ → ℕ → (ℕ → ℝ) → (ℕ → ℝ) → Prop"
+    },
+    "TAOCP.BigOWith.isBigO": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/BigO.lean",
+      "line": 23,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {M : ℝ} {n₀ : ℕ} {f g : ℕ → ℝ}, TAOCP.BigOWith M n₀ f g → f =O[Filter.atTop] g"
+    },
+    "TAOCP.CompMethod": {
+      "kind": "inductive",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 20,
+      "axioms": [],
+      "type": "Type 1"
+    },
+    "TAOCP.CompMethod.I": {
+      "kind": "def",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 23,
+      "axioms": [],
+      "type": "(self : TAOCP.CompMethod) → Set self.Q"
+    },
+    "TAOCP.CompMethod.IsAlgorithm": {
+      "kind": "def",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 32,
+      "axioms": [],
+      "type": "TAOCP.CompMethod → Prop"
+    },
+    "TAOCP.CompMethod.Q": {
+      "kind": "def",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 22,
+      "axioms": [],
+      "type": "TAOCP.CompMethod → Type"
+    },
+    "TAOCP.CompMethod.Reaches": {
+      "kind": "def",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 39,
+      "axioms": [],
+      "type": "(M : TAOCP.CompMethod) → M.Q → M.Q → Prop"
+    },
+    "TAOCP.CompMethod.Terminates": {
+      "kind": "def",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 42,
+      "axioms": [],
+      "type": "(M : TAOCP.CompMethod) → M.Q → Prop"
+    },
+    "TAOCP.CompMethod.count": {
+      "kind": "def",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 83,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "(M : TAOCP.CompMethod) →\n  [DecidablePred fun x =\u003e x ∈ M.Ω] → (L : Set M.Q) → [DecidablePred fun x =\u003e x ∈ L] → (x : M.Q) → M.Terminates x → ℕ"
+    },
+    "TAOCP.CompMethod.count_le_steps": {
+      "kind": "theorem",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 87,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (M : TAOCP.CompMethod) [inst : DecidablePred fun x =\u003e x ∈ M.Ω] (L : Set M.Q) [inst_1 : DecidablePred fun x =\u003e x ∈ L]\n  (x : M.Q) (h : M.Terminates x), M.count L x h ≤ M.steps x h"
+    },
+    "TAOCP.CompMethod.ctorIdx": {
+      "kind": "def",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "axioms": [],
+      "type": "TAOCP.CompMethod → ℕ"
+    },
+    "TAOCP.CompMethod.f": {
+      "kind": "def",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 25,
+      "axioms": [],
+      "type": "(self : TAOCP.CompMethod) → self.Q → self.Q"
+    },
+    "TAOCP.CompMethod.fixes": {
+      "kind": "theorem",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 26,
+      "axioms": [],
+      "type": "∀ (self : TAOCP.CompMethod), ∀ q ∈ self.Ω, self.f q = q"
+    },
+    "TAOCP.CompMethod.isAlgorithm_iff": {
+      "kind": "theorem",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 45,
+      "axioms": [],
+      "type": "∀ (M : TAOCP.CompMethod), M.IsAlgorithm ↔ ∀ x ∈ M.I, M.Terminates x"
+    },
+    "TAOCP.CompMethod.mk.inj": {
+      "kind": "theorem",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "axioms": [],
+      "type": "∀ {Q : Type} {I Ω : Set Q} {f : Q → Q} {fixes : ∀ q ∈ Ω, f q = q} {Q_1 : Type} {I_1 Ω_1 : Set Q_1} {f_1 : Q_1 → Q_1}\n  {fixes_1 : ∀ q ∈ Ω_1, f_1 q = q},\n  { Q := Q, I := I, Ω := Ω, f := f, fixes := fixes } = { Q := Q_1, I := I_1, Ω := Ω_1, f := f_1, fixes := fixes_1 } →\n    Q = Q_1 ∧ I ≍ I_1 ∧ Ω ≍ Ω_1 ∧ f ≍ f_1"
+    },
+    "TAOCP.CompMethod.mk.injEq": {
+      "kind": "theorem",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "axioms": [
+        "propext"
+      ],
+      "type": "∀ (Q : Type) (I Ω : Set Q) (f : Q → Q) (fixes : ∀ q ∈ Ω, f q = q) (Q_1 : Type) (I_1 Ω_1 : Set Q_1) (f_1 : Q_1 → Q_1)\n  (fixes_1 : ∀ q ∈ Ω_1, f_1 q = q),\n  ({ Q := Q, I := I, Ω := Ω, f := f, fixes := fixes } = { Q := Q_1, I := I_1, Ω := Ω_1, f := f_1, fixes := fixes_1 }) =\n    (Q = Q_1 ∧ I ≍ I_1 ∧ Ω ≍ Ω_1 ∧ f ≍ f_1)"
+    },
+    "TAOCP.CompMethod.mk.sizeOf_spec": {
+      "kind": "theorem",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "axioms": [],
+      "type": "∀ (Q : Type) (I Ω : Set Q) (f : Q → Q) (fixes : ∀ q ∈ Ω, f q = q),\n  sizeOf { Q := Q, I := I, Ω := Ω, f := f, fixes := fixes } = 1 + sizeOf Q + sizeOf I + sizeOf Ω"
+    },
+    "TAOCP.CompMethod.noConfusionType": {
+      "kind": "def",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "axioms": [],
+      "type": "Sort u → TAOCP.CompMethod → TAOCP.CompMethod → Sort u"
+    },
+    "TAOCP.CompMethod.output": {
+      "kind": "def",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 73,
+      "axioms": [],
+      "type": "(M : TAOCP.CompMethod) → [DecidablePred fun x =\u003e x ∈ M.Ω] → (x : M.Q) → M.Terminates x → M.Q"
+    },
+    "TAOCP.CompMethod.output_eq_run": {
+      "kind": "theorem",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 79,
+      "axioms": [
+        "propext"
+      ],
+      "type": "∀ (M : TAOCP.CompMethod) [inst : DecidablePred fun x =\u003e x ∈ M.Ω] {x : M.Q} (h : M.Terminates x) {k : ℕ},\n  M.run x k ∈ M.Ω → M.output x h = M.run x k"
+    },
+    "TAOCP.CompMethod.output_mem": {
+      "kind": "theorem",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 76,
+      "axioms": [],
+      "type": "∀ (M : TAOCP.CompMethod) [inst : DecidablePred fun x =\u003e x ∈ M.Ω] (x : M.Q) (h : M.Terminates x), M.output x h ∈ M.Ω"
+    },
+    "TAOCP.CompMethod.run": {
+      "kind": "def",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 36,
+      "axioms": [],
+      "type": "(M : TAOCP.CompMethod) → M.Q → ℕ → M.Q"
+    },
+    "TAOCP.CompMethod.run_add": {
+      "kind": "theorem",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 52,
+      "axioms": [],
+      "type": "∀ (M : TAOCP.CompMethod) (x : M.Q) (j k : ℕ), M.run x (j + k) = M.run (M.run x j) k"
+    },
+    "TAOCP.CompMethod.run_eq_of_le": {
+      "kind": "theorem",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 60,
+      "axioms": [
+        "propext"
+      ],
+      "type": "∀ (M : TAOCP.CompMethod) {x : M.Q} {j k : ℕ}, M.run x j ∈ M.Ω → j ≤ k → M.run x k = M.run x j"
+    },
+    "TAOCP.CompMethod.run_of_mem_Ω": {
+      "kind": "theorem",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 56,
+      "axioms": [],
+      "type": "∀ (M : TAOCP.CompMethod) {q : M.Q}, q ∈ M.Ω → ∀ (k : ℕ), M.run q k = q"
+    },
+    "TAOCP.CompMethod.run_succ": {
+      "kind": "theorem",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 50,
+      "axioms": [],
+      "type": "∀ (M : TAOCP.CompMethod) (x : M.Q) (k : ℕ), M.run x (k + 1) = M.run (M.f x) k"
+    },
+    "TAOCP.CompMethod.run_zero": {
+      "kind": "theorem",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 47,
+      "axioms": [],
+      "type": "∀ (M : TAOCP.CompMethod) (x : M.Q), M.run x 0 = x"
+    },
+    "TAOCP.CompMethod.steps": {
+      "kind": "def",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 70,
+      "axioms": [],
+      "type": "(M : TAOCP.CompMethod) → [DecidablePred fun x =\u003e x ∈ M.Ω] → (x : M.Q) → M.Terminates x → ℕ"
+    },
+    "TAOCP.CompMethod.Ω": {
+      "kind": "def",
+      "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 24,
+      "axioms": [],
+      "type": "(self : TAOCP.CompMethod) → Set self.Q"
+    },
+    "TAOCP.S1_1.LabelE": {
+      "kind": "inductive",
+      "file": "TAOCP/V1/S1_1.lean",
+      "line": 24,
+      "axioms": [],
+      "type": "Type"
+    },
+    "TAOCP.S1_1.LabelE.E1.sizeOf_spec": {
+      "kind": "theorem",
+      "file": "TAOCP/V1/S1_1.lean",
+      "axioms": [],
+      "type": "sizeOf TAOCP.S1_1.LabelE.E1 = 1"
+    },
+    "TAOCP.S1_1.LabelE.E2.sizeOf_spec": {
+      "kind": "theorem",
+      "file": "TAOCP/V1/S1_1.lean",
+      "axioms": [],
+      "type": "sizeOf TAOCP.S1_1.LabelE.E2 = 1"
+    },
+    "TAOCP.S1_1.LabelE.E3.sizeOf_spec": {
+      "kind": "theorem",
+      "file": "TAOCP/V1/S1_1.lean",
+      "axioms": [],
+      "type": "sizeOf TAOCP.S1_1.LabelE.E3 = 1"
+    },
+    "TAOCP.S1_1.LabelE.ctorElimType": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_1.lean",
+      "axioms": [],
+      "type": "{motive : TAOCP.S1_1.LabelE → Sort u} → ℕ → Sort (max 1 u)"
+    },
+    "TAOCP.S1_1.LabelE.ctorIdx": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_1.lean",
+      "axioms": [],
+      "type": "TAOCP.S1_1.LabelE → ℕ"
+    },
+    "TAOCP.S1_1.LabelE.done.sizeOf_spec": {
+      "kind": "theorem",
+      "file": "TAOCP/V1/S1_1.lean",
+      "axioms": [],
+      "type": "sizeOf TAOCP.S1_1.LabelE.done = 1"
+    },
+    "TAOCP.S1_1.LabelE.noConfusionType": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_1.lean",
+      "axioms": [],
+      "type": "Sort v✝ → TAOCP.S1_1.LabelE → TAOCP.S1_1.LabelE → Sort v✝"
+    },
+    "TAOCP.S1_1.LabelE.ofNat": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_1.lean",
+      "axioms": [],
+      "type": "ℕ → TAOCP.S1_1.LabelE"
+    },
+    "TAOCP.S1_1.LabelE.ofNat_ctorIdx": {
+      "kind": "theorem",
+      "file": "TAOCP/V1/S1_1.lean",
+      "axioms": [],
+      "type": "∀ (x : TAOCP.S1_1.LabelE), TAOCP.S1_1.LabelE.ofNat x.ctorIdx = x"
+    },
+    "TAOCP.S1_1.StoreE": {
+      "kind": "inductive",
+      "file": "TAOCP/V1/S1_1.lean",
+      "line": 32,
+      "axioms": [],
+      "type": "Type"
+    },
+    "TAOCP.S1_1.StoreE.ctorIdx": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_1.lean",
+      "axioms": [],
+      "type": "TAOCP.S1_1.StoreE → ℕ"
+    },
+    "TAOCP.S1_1.StoreE.m": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_1.lean",
+      "line": 34,
+      "axioms": [],
+      "type": "TAOCP.S1_1.StoreE → ℕ"
+    },
+    "TAOCP.S1_1.StoreE.mk.inj": {
+      "kind": "theorem",
+      "file": "TAOCP/V1/S1_1.lean",
+      "axioms": [],
+      "type": "∀ {m n r m_1 n_1 r_1 : ℕ}, { m := m, n := n, r := r } = { m := m_1, n := n_1, r := r_1 } → m = m_1 ∧ n = n_1 ∧ r = r_1"
+    },
+    "TAOCP.S1_1.StoreE.mk.injEq": {
+      "kind": "theorem",
+      "file": "TAOCP/V1/S1_1.lean",
+      "axioms": [
+        "propext"
+      ],
+      "type": "∀ (m n r m_1 n_1 r_1 : ℕ),\n  ({ m := m, n := n, r := r } = { m := m_1, n := n_1, r := r_1 }) = (m = m_1 ∧ n = n_1 ∧ r = r_1)"
+    },
+    "TAOCP.S1_1.StoreE.mk.sizeOf_spec": {
+      "kind": "theorem",
+      "file": "TAOCP/V1/S1_1.lean",
+      "axioms": [],
+      "type": "∀ (m n r : ℕ), sizeOf { m := m, n := n, r := r } = 1 + sizeOf m + sizeOf n + sizeOf r"
+    },
+    "TAOCP.S1_1.StoreE.n": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_1.lean",
+      "line": 35,
+      "axioms": [],
+      "type": "TAOCP.S1_1.StoreE → ℕ"
+    },
+    "TAOCP.S1_1.StoreE.noConfusionType": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_1.lean",
+      "axioms": [],
+      "type": "Sort u → TAOCP.S1_1.StoreE → TAOCP.S1_1.StoreE → Sort u"
+    },
+    "TAOCP.S1_1.StoreE.r": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_1.lean",
+      "line": 36,
+      "axioms": [],
+      "type": "TAOCP.S1_1.StoreE → ℕ"
+    },
+    "TAOCP.S1_1.algorithmE": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_1.lean",
+      "line": 46,
+      "axioms": [],
+      "type": "TAOCP.CompMethod"
+    },
+    "TAOCP.S1_1.algorithmE_f": {
+      "kind": "theorem",
+      "file": "TAOCP/V1/S1_1.lean",
+      "line": 60,
+      "axioms": [],
+      "type": "TAOCP.S1_1.algorithmE.f = TAOCP.S1_1.stepE"
+    },
+    "TAOCP.S1_1.correct": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_1.lean",
+      "line": 68,
+      "axioms": [],
+      "type": "Prop"
+    },
+    "TAOCP.S1_1.instDecidableEqLabelE": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_1.lean",
+      "line": 30,
+      "axioms": [],
+      "type": "DecidableEq TAOCP.S1_1.LabelE"
+    },
+    "TAOCP.S1_1.instDecidableEqStoreE": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_1.lean",
+      "line": 37,
+      "axioms": [],
+      "type": "DecidableEq TAOCP.S1_1.StoreE"
+    },
+    "TAOCP.S1_1.instDecidableEqStoreE.decEq": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_1.lean",
+      "line": 37,
+      "axioms": [],
+      "type": "(x x_1 : TAOCP.S1_1.StoreE) → Decidable (x = x_1)"
+    },
+    "TAOCP.S1_1.instReprLabelE": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_1.lean",
+      "line": 30,
+      "axioms": [],
+      "type": "Repr TAOCP.S1_1.LabelE"
+    },
+    "TAOCP.S1_1.instReprLabelE.repr": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_1.lean",
+      "line": 30,
+      "axioms": [],
+      "type": "TAOCP.S1_1.LabelE → ℕ → Std.Format"
+    },
+    "TAOCP.S1_1.instReprStoreE": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_1.lean",
+      "line": 37,
+      "axioms": [],
+      "type": "Repr TAOCP.S1_1.StoreE"
+    },
+    "TAOCP.S1_1.instReprStoreE.repr": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_1.lean",
+      "line": 37,
+      "axioms": [],
+      "type": "TAOCP.S1_1.StoreE → ℕ → Std.Format"
+    },
+    "TAOCP.S1_1.startE": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_1.lean",
+      "line": 57,
+      "axioms": [],
+      "type": "ℕ → ℕ → TAOCP.S1_1.LabelE × TAOCP.S1_1.StoreE"
+    },
+    "TAOCP.S1_1.stepE": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_1.lean",
+      "line": 39,
+      "axioms": [],
+      "type": "TAOCP.S1_1.LabelE × TAOCP.S1_1.StoreE → TAOCP.S1_1.LabelE × TAOCP.S1_1.StoreE"
+    },
+    "TAOCP.S1_1.terminates": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_1.lean",
+      "line": 65,
+      "axioms": [],
+      "type": "Prop"
+    },
+    "TAOCP.binom": {
+      "kind": "def",
+      "file": "TAOCP/Notation/Binomial.lean",
+      "line": 22,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "{R : Type u_1} → [Field R] → R → ℤ → R"
+    },
+    "TAOCP.binom_natCast": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Binomial.lean",
+      "line": 41,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {R : Type u_1} [inst : Field R] [CharZero R] (n k : ℕ), TAOCP.binom ↑n ↑k = ↑(n.choose k)"
+    },
+    "TAOCP.binom_natCast_right": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Binomial.lean",
+      "line": 27,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {R : Type u_1} [inst : Field R] (r : R) (k : ℕ),\n  TAOCP.binom r ↑k = Polynomial.eval r (descPochhammer R k) / ↑k.factorial"
+    },
+    "TAOCP.binom_of_neg": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Binomial.lean",
+      "line": 30,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {R : Type u_1} [inst : Field R] (r : R) {k : ℤ}, k \u003c 0 → TAOCP.binom r k = 0"
+    },
+    "TAOCP.binom_zero_right": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Binomial.lean",
+      "line": 35,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {R : Type u_1} [inst : Field R] (r : R), TAOCP.binom r 0 = 1"
+    },
+    "TAOCP.eulerian": {
+      "kind": "def",
+      "file": "TAOCP/Notation/Eulerian.lean",
+      "line": 15,
+      "axioms": [],
+      "type": "ℕ → ℕ → ℕ"
+    },
+    "TAOCP.eulerian_succ_zero": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Eulerian.lean",
+      "line": 25,
+      "axioms": [],
+      "type": "∀ (n : ℕ), TAOCP.eulerian (n + 1) 0 = 1"
+    },
+    "TAOCP.eulerian_zero_zero": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Eulerian.lean",
+      "line": 22,
+      "axioms": [],
+      "type": "TAOCP.eulerian 0 0 = 1"
+    },
+    "TAOCP.fibInt": {
+      "kind": "def",
+      "file": "TAOCP/Notation/Fibonacci.lean",
+      "line": 17,
+      "axioms": [
+        "propext"
+      ],
+      "type": "ℤ → ℤ"
+    },
+    "TAOCP.fibInt_natCast": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Fibonacci.lean",
+      "line": 22,
+      "axioms": [
+        "propext"
+      ],
+      "type": "∀ (n : ℕ), TAOCP.fibInt ↑n = ↑(Nat.fib n)"
+    },
+    "TAOCP.fibInt_neg_natCast": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Fibonacci.lean",
+      "line": 25,
+      "axioms": [
+        "propext"
+      ],
+      "type": "∀ (n : ℕ), TAOCP.fibInt (-↑n) = (-1) ^ (n + 1) * ↑(Nat.fib n)"
+    },
+    "TAOCP.floor_mul_add_kmod": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Floor.lean",
+      "line": 28,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {K : Type u_1} [inst : Field K] [inst_1 : LinearOrder K] [inst_2 : FloorRing K] (x y : K),\n  y * ↑⌊x / y⌋ + TAOCP.kmod x y = x"
+    },
+    "TAOCP.harmonicPow": {
+      "kind": "def",
+      "file": "TAOCP/Notation/Harmonic.lean",
+      "line": 15,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "ℕ → ℕ → ℚ"
+    },
+    "TAOCP.harmonicPow_one": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Harmonic.lean",
+      "line": 26,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (n : ℕ), TAOCP.harmonicPow 1 n = harmonic n"
+    },
+    "TAOCP.harmonicPow_succ": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Harmonic.lean",
+      "line": 22,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (r n : ℕ), TAOCP.harmonicPow r (n + 1) = TAOCP.harmonicPow r n + ((↑n + 1) ^ r)⁻¹"
+    },
+    "TAOCP.harmonicPow_zero_right": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Harmonic.lean",
+      "line": 18,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (r : ℕ), TAOCP.harmonicPow r 0 = 0"
+    },
+    "TAOCP.iverson": {
+      "kind": "def",
+      "file": "TAOCP/Notation/Iverson.lean",
+      "line": 18,
+      "axioms": [],
+      "type": "{R : Type u_1} → [Zero R] → [One R] → (P : Prop) → [Decidable P] → R"
+    },
+    "TAOCP.iverson_false": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Iverson.lean",
+      "line": 25,
+      "axioms": [
+        "propext"
+      ],
+      "type": "∀ {R : Type u_1} [inst : Zero R] [inst_1 : One R] {P : Prop} [inst_2 : Decidable P], ¬P → TAOCP.iverson P = 0"
+    },
+    "TAOCP.iverson_mul_iverson": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Iverson.lean",
+      "line": 29,
+      "axioms": [
+        "propext"
+      ],
+      "type": "∀ {S : Type u_2} [inst : MulZeroOneClass S] (P Q : Prop) [inst_1 : Decidable P] [inst_2 : Decidable Q],\n  TAOCP.iverson P * TAOCP.iverson Q = TAOCP.iverson (P ∧ Q)"
+    },
+    "TAOCP.iverson_true": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Iverson.lean",
+      "line": 21,
+      "axioms": [
+        "propext"
+      ],
+      "type": "∀ {R : Type u_1} [inst : Zero R] [inst_1 : One R] {P : Prop} [inst_2 : Decidable P], P → TAOCP.iverson P = 1"
+    },
+    "TAOCP.kmod": {
+      "kind": "def",
+      "file": "TAOCP/Notation/Floor.lean",
+      "line": 19,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "{K : Type u_1} → [inst : Field K] → [inst_1 : LinearOrder K] → [FloorRing K] → K → K → K"
+    },
+    "TAOCP.kmod_def": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Floor.lean",
+      "line": 26,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {K : Type u_1} [inst : Field K] [inst_1 : LinearOrder K] [inst_2 : FloorRing K] (x y : K),\n  TAOCP.kmod x y = x - y * ↑⌊x / y⌋"
+    },
+    "TAOCP.kmod_intCast_natCast": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Floor.lean",
+      "line": 32,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {K : Type u_1} [inst : Field K] [inst_1 : LinearOrder K] [inst_2 : FloorRing K] [IsStrictOrderedRing K] (a : ℤ)\n  (d : ℕ), TAOCP.kmod ↑a ↑d = ↑(a % ↑d)"
+    },
+    "TAOCP.kmod_zero": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Floor.lean",
+      "line": 22,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {K : Type u_1} [inst : Field K] [inst_1 : LinearOrder K] [inst_2 : FloorRing K] (x : K), TAOCP.kmod x 0 = x"
+    },
+    "TAOCP.stirling1": {
+      "kind": "def",
+      "file": "TAOCP/Notation/Stirling.lean",
+      "line": 15,
+      "axioms": [],
+      "type": "ℕ → ℕ → ℕ"
+    },
+    "TAOCP.stirling1_eq": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Stirling.lean",
+      "line": 21,
+      "axioms": [],
+      "type": "∀ (n k : ℕ), TAOCP.stirling1 n k = n.stirlingFirst k"
+    },
+    "TAOCP.stirling1_succ_succ": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Stirling.lean",
+      "line": 25,
+      "axioms": [
+        "propext"
+      ],
+      "type": "∀ (n k : ℕ), TAOCP.stirling1 (n + 1) (k + 1) = n * TAOCP.stirling1 n (k + 1) + TAOCP.stirling1 n k"
+    },
+    "TAOCP.stirling2": {
+      "kind": "def",
+      "file": "TAOCP/Notation/Stirling.lean",
+      "line": 18,
+      "axioms": [],
+      "type": "ℕ → ℕ → ℕ"
+    },
+    "TAOCP.stirling2_eq": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Stirling.lean",
+      "line": 23,
+      "axioms": [],
+      "type": "∀ (n k : ℕ), TAOCP.stirling2 n k = n.stirlingSecond k"
+    },
+    "TAOCP.stirling2_succ_succ": {
+      "kind": "theorem",
+      "file": "TAOCP/Notation/Stirling.lean",
+      "line": 30,
+      "axioms": [
+        "propext"
+      ],
+      "type": "∀ (n k : ℕ), TAOCP.stirling2 (n + 1) (k + 1) = (k + 1) * TAOCP.stirling2 n (k + 1) + TAOCP.stirling2 n k"
+    },
+    "TAOCP.version": {
+      "kind": "def",
+      "file": "TAOCP/Basic.lean",
+      "line": 17,
+      "axioms": [],
+      "type": "String"
+    }
+  }
+}

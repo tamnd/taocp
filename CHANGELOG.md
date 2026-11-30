@@ -4,8 +4,11 @@ All changes that a reader can see are in this file. The format follows Keep a Ch
 
 ## Unreleased
 
+## v0.0.1 - 2026-11-30
+
 ### Changed
 
+- `records/lean.json` is the record of the build of taocp-lean v0.0.1 at commit 68ab364.
 - The research notes in `docs/spec/research/sources/` link to the publisher tables of contents and paraphrase the quotes, so the leak guard passes on all files.
 - Spec 11.3: the companion volumes of the handbook explain every definition, theorem, algorithm, program and cost analysis of the book, each with a worked example, a full proof and its Lean declaration. `thb check` checks that each node of these kinds has a `Node:` line. The parts of a section are `###` headings, as in the sibling handbooks.
 
