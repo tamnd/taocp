@@ -102,11 +102,16 @@ reviewed_by: []
 ---
 ```
 
-**The seven parts of a companion section.** A section with `kind: companion` has these `##` headings, in this order. `thb check` faults a missing heading or a wrong order.
+**The seven parts of a companion section.** A section with `kind: companion` starts with one `##` heading, the title of the section. The seven parts follow as `###` headings, in this order, as in the sibling handbooks. `thb check` faults a missing heading or a wrong order.
 
 1. **Overview.** What the section of TAOCP does, in one paragraph, and why it matters for the rest of the book. Which earlier sections it uses.
 2. **The ideas.** The key ideas in the handbook's own words, with small examples that a reader can do by hand. The handbook may take a different order or a different proof from Knuth's, and then it says so.
-3. **Results and proofs.** Each numbered result of the section that the map has as a node: the statement in the handbook's own words and notation, a full proof, and a `Node:` line.
+3. **Definitions, results and proofs.** Every definition, theorem, lemma, corollary and numbered equation of the section that the map has as a node, in the order of the section. Each item is a block with these parts:
+   - the statement in the handbook's own words and notation, with a number of the handbook and the reference to the book;
+   - the explanation: what the item says, why it is true or why the definition is made this way, and where the book uses it later;
+   - at least one worked example with numbers, done in full;
+   - for a theorem, lemma, corollary or equation, a full proof with each step of the calculation. The proof may differ from Knuth's proof, and then the text says so;
+   - the `Node:` line, directly after the statement.
 
    ```markdown
    **Theorem C1.1.2.6.3** (the addition formula, TAOCP eq. 1.2.6(9)). For every real $r$ and integer $k$, ...
@@ -114,8 +119,18 @@ reviewed_by: []
    Node: TA8XQ2V0CD · Lean: `TAOCP.S1_2_6.eq9` · status: proved
    ```
 
-   The builder fills in the status from `records/status.json` at build time. The writer never types it.
-4. **Algorithms and programs.** For each algorithm of the section: what it computes, the idea, the steps in the handbook's own pseudocode (never the step text of the book), a worked run on a small input, the proof of correctness with the invariant named, and the cost analysis with each step of the calculation. For each MIX or MMIX program: the register use, the invariant at each label, and the derivation of the running time. Each has a `Node:` line.
+   The builder fills in the status from `records/status.json` at build time. The writer never types it. When the Lean code has no declaration for the item yet, the line says `Lean: not yet stated`, and the builder replaces it when the map gets a declaration.
+4. **Algorithms and programs.** Every algorithm, MIX or MMIX program and cost analysis of the section that the map has as a node. Each item is a block with these parts:
+   - what the algorithm computes, its input and its output;
+   - the idea, in a few sentences;
+   - the steps in the handbook's own pseudocode, never the step text of the book;
+   - a worked run on a small input, as a table of the state after each step;
+   - the proof of correctness, with the invariant named and checked at each step, and the proof that the algorithm stops;
+   - the cost analysis, with the frequency of each step and each step of the calculation;
+   - for a program: the use of each register, the invariant at each label and the derivation of the running time;
+   - the `Node:` line, with the Lean definition of the algorithm and the Lean statements of its correctness and its cost.
+
+   An algorithm in the Lean code is a definition that runs. The block shows its Lean definition next to the pseudocode, so that a reader can compare the two step by step, and it shows the result of `#eval` on the input of the worked run.
 5. **The exercises.** A table of the section's exercises with number, rating, markers, kind (06.3), Lean status and a link to the Solutions volume, and a short guide: which exercises to do first, which ones teach a technique that later sections use, which ones are research problems. The table has no text of the exercises. It has the one-line `summary` of the map node at most.
 6. **Lean.** The Lean statements of the main results and algorithms, copied by the builder from `tamnd/taocp-lean` at the commit of `EDITION`, each with its status and the fidelity choices that a reader must know, for example "the byte size is any $b$ with $64 \le b \le 100$ (06.5)" or "the average is over the uniform distribution on permutations of $\{1, \dots, n\}$ (06.4)".
 7. **Notes and history.** Where the results come from, other proofs, later work, open questions, and the errata of the section that the project found or that Knuth lists (07.3, 14.4).
@@ -129,6 +144,8 @@ A section with `kind: prereq` (P volumes) has the five parts of the sibling hand
 - Algorithms are given in the handbook's own pseudocode and in Lean, not in Knuth's step format with his step texts.
 - Figures are drawn new from the data.
 - The leak guard of 08.6 runs on every file of the repository.
+
+**Coverage.** The handbook explains every item of the book, not only the exercises. `thb check` reads the nodes of the section from the map of `tamnd/taocp` at the commit of `EDITION`. Each node of kind `definition`, `theorem`, `algorithm`, `program` or `analysis` must have exactly one `Node:` line in the section. A missing node is a fault in a section with status `checked` or `reviewed`, and a warning in a section with status `drafted`. The report of `thb coverage` lists, for each volume, the number of nodes that the text explains and the number of nodes that it does not explain yet. A section that leaves a node out for a reason, for example because a later section treats it in full, says so in a line `Node: <id> · see <section>`.
 
 **Rules.**
 - The text never claims more than the status. If a node is `open`, `refuted` or `proved-mod`, the section says so in words. `thb check` searches for the word.
