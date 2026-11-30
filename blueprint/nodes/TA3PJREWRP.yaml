@@ -1,0 +1,11 @@
+tag: TA3PJREWRP
+ref: 1.2.1-thm-well-order
+kind: theorem
+title: Induction as an axiom of the integers
+volume: "1"
+section: 1.2.1
+pages: 11 to 20
+printing: V1 3rd ed.
+summary: Each positive integer is 1 or is reached from 1 by adding 1 again and again, and the book takes this as an axiom that makes Algorithm 1.2.1I valid. An equal form is the well-ordering principle, by which each nonempty set of positive integers has a least member.
+uses:
+  - TAJS0SHNZM

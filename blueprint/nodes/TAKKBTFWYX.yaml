@@ -1,0 +1,9 @@
+tag: TAKKBTFWYX
+ref: 1.2.11.1-def-omega
+kind: definition
+title: The Omega and Theta notations
+volume: "1"
+section: 1.2.11.1
+pages: 108 to 112
+printing: V1 3rd ed.
+summary: Omega gives a lower bound of the same shape as O, and Theta gives both bounds at once.

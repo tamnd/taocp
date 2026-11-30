@@ -1,0 +1,11 @@
+tag: TAKWDE9NQA
+ref: 1.2.1-ex-termination
+kind: example
+title: An algorithm that keeps its assertions and does not stop
+volume: "1"
+section: 1.2.1
+pages: 11 to 20
+printing: V1 3rd ed.
+summary: A variant of Algorithm 1.2.1E on the numbers u + v√2 keeps all its assertions and does not stop. Correctness and termination need two proofs.
+uses:
+  - TAEDPXG0VB

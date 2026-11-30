@@ -1,0 +1,11 @@
+tag: TA7GM8VP9M
+ref: 1.1-anal-tn
+kind: analysis
+title: The mean number of divisions of Algorithm 1.1E
+volume: "1"
+section: "1.1"
+pages: 1 to 9
+printing: V1 3rd ed.
+summary: T_n is the average number of divisions of Algorithm 1.1E when n is fixed and m varies. The question is posed in Section 1.1 and answered in Section 4.5.3.
+uses:
+  - TAAY27CDTK

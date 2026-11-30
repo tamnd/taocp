@@ -1,0 +1,11 @@
+tag: TAY9MWQ1B1
+ref: 1.2.1-thm-assertions
+kind: theorem
+title: The method of assertions
+volume: "1"
+section: 1.2.1
+pages: 11 to 20
+printing: V1 3rd ed.
+summary: Attach an assertion to each arrow of a flow chart. If each box keeps the assertions, every assertion holds in every run.
+uses:
+  - TAEDPXG0VB

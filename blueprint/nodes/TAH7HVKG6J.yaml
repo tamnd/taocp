@@ -1,0 +1,9 @@
+tag: TAH7HVKG6J
+ref: 1.2.4-def-floor
+kind: definition
+title: Floor and ceiling
+volume: "1"
+section: 1.2.4
+pages: 39 to 44
+printing: V1 3rd ed.
+summary: The floor of a real number x is the greatest integer at most x, and the ceiling is the least integer at least x.

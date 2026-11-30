@@ -155,14 +155,17 @@ The project maps released fascicles within three months (G6, 02.3). Drafts are m
 | Algorithm | `Algorithm <section><letter>` | `Algorithm 1.1E` | `TAOCP.S1_1.AlgE` |
 | Program | `Program <section><letter>` | `Program 1.3.2P` | `TAOCP.S1_3_2.ProgP` |
 | Theorem, lemma, corollary | `Theorem <section><letter>` | `Theorem 2.3.4.4A` | `TAOCP.S2_3_4_4.ThmA` |
+| Law | `Law <section><letter>` | `Law 1.2.4A` | `TAOCP.S1_2_4.lawA` |
+| Item that the book does not number | `<section>-<short kind>-<name>` | `1.1-def-algorithm`, `1.2.1-thm-induction`, `1.1-anal-tn` | `TAOCP.S1_2_1.induction`, or a declaration of the library |
 | Pre-fascicle exercise | `<section>-<n>@<draft date>` | `7.2.2.4-224@2026-04-10` | `TAOCP.Draft.S7_2_2_4.Ex224` |
 
 **Rules.**
 1. **Map node ids are stable; references can change.** A map node has an id `TA` plus 8 base32 characters (08.3). The reference is an attribute. If a later printing renumbers an exercise, the id stays and the reference changes, and the old reference is kept as an alias.
 2. **Equations are named by their number.** An equation with no number but a claim, such as a mean in the text of 1.2.10, gets the reference `<section>-text-<k>`, with $k$ in order of appearance. The indexer gives these numbers (06.8).
-3. **Letters for algorithms are per section.** Knuth reuses letters across sections (Algorithm 2.3.1T and Algorithm 2.3.2T are different), so the section is always part of the reference.
-4. **No exercise exists twice.** The F6 version of 7.2.2.2 is not a node. 4B's front matter exercises have one reference each (MPR-$n$), and the indexer refuses a duplicate.
-5. **The answer file has the exercise reference**, never its own number.
+3. **Items with no number get a name.** A definition, a named principle, an analysis or an example that the book gives in the text with no number gets the reference `<section>-<short kind>-<name>`. The short kinds are `def` (kind `definition`), `thm` (kind `theorem`, for a named principle such as induction or the method of assertions), `anal` (kind `analysis`) and `ex` (kind `example`). The name is letters, digits and hyphens, and keeps a letter of the book where it helps, as in `1.2.10-anal-algM` and `1.2.11.1-def-O`. The list of these items is `blueprint/unnumbered.yaml`, with a title, a summary and the uses of each item in the project's own words. `taocp book index` reads the list and makes one node per item, with the volume and the pages of its section. A name is kept once it is chosen. A new name keeps the old reference as an alias (rule 1). The handbook names these items on its Node lines in the same form, so that `thb coverage` counts them (11.3).
+4. **Letters for algorithms are per section.** Knuth reuses letters across sections (Algorithm 2.3.1T and Algorithm 2.3.2T are different), so the section is always part of the reference.
+5. **No exercise exists twice.** The F6 version of 7.2.2.2 is not a node. 4B's front matter exercises have one reference each (MPR-$n$), and the indexer refuses a duplicate.
+6. **The answer file has the exercise reference**, never its own number.
 
 ## 7.6 Research problems and the confirm list
 

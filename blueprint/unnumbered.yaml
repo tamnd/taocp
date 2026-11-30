@@ -1,0 +1,61 @@
+# The items that the book does not number, spec 07.5: definitions, named principles, analyses and examples.
+# Each item has a reference <section>-<short kind>-<name>, a title and a summary in the words of the project,
+# and the references of the items that it uses. `taocp book index` reads this list and makes one node per item.
+# A reference is kept once it is chosen. A new name for an item keeps the old reference as an alias of its node.
+
+- ref: 1.1-def-algorithm
+  title: The definition of an algorithm
+  summary: An algorithm is a finite set of rules with five properties. It stops, each step is exact, it has inputs, it has outputs, and each step can be done by hand.
+- ref: 1.1-anal-tn
+  title: The mean number of divisions of Algorithm 1.1E
+  summary: T_n is the average number of divisions of Algorithm 1.1E when n is fixed and m varies. The question is posed in Section 1.1 and answered in Section 4.5.3.
+  uses: [Algorithm 1.1E]
+- ref: 1.1-def-method
+  title: Computational methods
+  summary: A computational method is a quadruple of a set of states, a set of inputs, a set of outputs and a computational rule. An algorithm is a method that stops on every input.
+- ref: 1.2.1-thm-induction
+  title: The principle of induction
+  summary: A property of the positive integers holds for all of them when it holds for 1 and when each case follows from the earlier cases.
+- ref: 1.2.1-ex-partitions
+  title: A pattern of small cases that fails
+  summary: The numbers of partitions follow a pattern for small cases and then break it. A guess from small cases is not a proof.
+- ref: 1.2.1-thm-assertions
+  title: The method of assertions
+  summary: Attach an assertion to each arrow of a flow chart. If each box keeps the assertions, every assertion holds in every run.
+  uses: [Algorithm 1.2.1E]
+- ref: 1.2.1-ex-termination
+  title: An algorithm that keeps its assertions and does not stop
+  summary: A variant of Algorithm 1.2.1E on the numbers u + v√2 keeps all its assertions and does not stop. Correctness and termination need two proofs.
+  uses: [Algorithm 1.2.1E]
+- ref: 1.2.1-thm-well-order
+  title: Induction as an axiom of the integers
+  summary: Each positive integer is 1 or is reached from 1 by adding 1 again and again, and the book takes this as an axiom that makes Algorithm 1.2.1I valid. An equal form is the well-ordering principle, by which each nonempty set of positive integers has a least member.
+  uses: [Algorithm 1.2.1I]
+- ref: 1.2.2-def-numbers
+  title: Integers, rational numbers and real numbers
+  summary: The kinds of numbers of the book, and how each one is built from the earlier ones.
+- ref: 1.2.4-def-floor
+  title: Floor and ceiling
+  summary: The floor of a real number x is the greatest integer at most x, and the ceiling is the least integer at least x.
+- ref: 1.2.4-def-coprime
+  title: Greatest common divisors and relatively prime numbers
+  summary: The greatest common divisor of two integers, and the relation of two integers whose greatest common divisor is 1.
+- ref: 1.2.4-def-prime
+  title: Prime numbers and factorization
+  summary: A prime is an integer greater than 1 with no divisor other than 1 and itself. Each positive integer is a product of primes in one way.
+- ref: 1.2.5-def-permutation
+  title: Permutations and k-permutations
+  summary: A permutation of n objects is an arrangement of all of them in a row, and a k-permutation is an arrangement of k of them.
+- ref: 1.2.10-anal-algM
+  title: The running time of Algorithm 1.2.10M
+  summary: The running time of Algorithm 1.2.10M is a sum of step counts. All counts but one are fixed by n, and the analysis studies the count A.
+  uses: [Algorithm 1.2.10M]
+- ref: 1.2.10-def-notation
+  title: The notation for a random quantity
+  summary: The minimum, the average, the maximum and the standard deviation of a quantity, written as one quadruple.
+- ref: 1.2.11.1-def-O
+  title: The O notation
+  summary: O(f(n)) stands for a set of functions bounded by a constant times f(n) for large n. An equation with O states that one set is inside another.
+- ref: 1.2.11.1-def-omega
+  title: The Omega and Theta notations
+  summary: Omega gives a lower bound of the same shape as O, and Theta gives both bounds at once.

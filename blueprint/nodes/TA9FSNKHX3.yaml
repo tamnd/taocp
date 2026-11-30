@@ -1,0 +1,9 @@
+tag: TA9FSNKHX3
+ref: 1.1-def-method
+kind: definition
+title: Computational methods
+volume: "1"
+section: "1.1"
+pages: 1 to 9
+printing: V1 3rd ed.
+summary: A computational method is a quadruple of a set of states, a set of inputs, a set of outputs and a computational rule. An algorithm is a method that stops on every input.

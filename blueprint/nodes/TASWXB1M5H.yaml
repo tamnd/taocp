@@ -1,0 +1,9 @@
+tag: TASWXB1M5H
+ref: 1.2.5-def-permutation
+kind: definition
+title: Permutations and k-permutations
+volume: "1"
+section: 1.2.5
+pages: 45 to 52
+printing: V1 3rd ed.
+summary: A permutation of n objects is an arrangement of all of them in a row, and a k-permutation is an arrangement of k of them.
