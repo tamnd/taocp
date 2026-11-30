@@ -10,6 +10,7 @@ All changes that a reader can see are in this file. The format follows Keep a Ch
 - `blueprint/unnumbered.yaml`, the list of the 17 items of Sections 1.1 and 1.2 that the book does not number, and their nodes: 10 definitions, 3 theorems, 2 analyses and 2 examples. The nodes of Laws 1.2.4A to 1.2.4D, and the uses edges of the exercises of Section 1.2.4 to them.
 - `records/fidelity.json`, from `taocp fidelity run` on the first 20 stated exercises of Section 1.2: F1, F2 and F4 of each one, with no failed check. The trust page shows them.
 - Spec 08.3 and 08.4: the node fields `proposal` and `accepted`, and the flow of `taocp classify propose` and `taocp classify accept`.
+- The first run of experiment E3 (spec 13.4), in `lab/runs/e3-2026-11-30/`, with its spec `lab/specs/e3-s1-2-f2.yaml` and the brute-force references `lab/tester/s1_2.py`. It checks the small cases of the 20 stated exercises of Section 1.2: 27 checks agree and none disagrees. It catches the 6 planted wrong values of E-fidelity, also the 2 that the battery misses. A worker session wrote the references, not the `tester` role, so the run is not yet the two-sided check of spec 10.3.
 
 ### Changed
 

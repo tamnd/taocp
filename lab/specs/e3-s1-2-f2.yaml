@@ -1,0 +1,12 @@
+# Experiment E3 of spec 13.4: F2 for Target T. The run record is in lab/runs/.
+name: e3-s1-2-f2
+question: For each stated exercise of Section 1.2 of kind K1 to K4, compute the small cases from the question in words with an independent brute force, and compare them with the claim, or with the answer of the problem file.
+tool: python3 (the standard library only), lab/tester/s1_2.py
+inputs:
+  lean: { repository: tamnd/taocp-lean, commit: 783d66844e22e0cf167755e41f219bc3ce67fd0d }
+  section: "1.2"
+  kinds: [K1, K2, K3, K4]
+  mutants: the planted wrong answers of eval/e-fidelity.yaml of taocp-agent
+outputs: [one check for each exercise or part, with its range, the number of cases and the state agree or disagree, the result of each planted wrong answer]
+nodes: [TAXZC4KJTX, TARX3WGMKW, TA7JFRYPT5, TA0Q3C50WW, TA41DVRFE8, TAWV5BV6JG, TA928TB3BX, TAHC00G89R, TA66VN0AGY, TA69AN99RE, TANN8HS48A, TA7HY1JH0W, TACAPVPDQA, TADZRJMNYG, TAV0SEBSNB, TANQC3FPRD, TA6H6B0FSK, TA61D4YFS8, TAB4R4RA5P, TAA56PHM3E]
+limit: { core_hours: 1 }

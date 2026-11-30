@@ -1,0 +1,342 @@
+{
+  "experiment": "E3",
+  "lean": {
+    "repository": "tamnd/taocp-lean",
+    "commit": "783d66844e22e0cf167755e41f219bc3ce67fd0d"
+  },
+  "python": "3.14.8",
+  "seconds": 0.1,
+  "count": {
+    "agree": 27,
+    "disagree": 0,
+    "n/a": 0
+  },
+  "results": [
+    {
+      "ref": "1.2.1-1",
+      "part": "",
+      "kind": "K1",
+      "check": "every predicate on {0..N}, N ≤ 10, that meets the hypotheses holds everywhere",
+      "cases": 4094,
+      "state": "agree",
+      "fails": [],
+      "note": "the principle restricted to a finite range"
+    },
+    {
+      "ref": "1.2.1-2",
+      "part": "",
+      "kind": "K3",
+      "check": "the claim a^(n-1) = 1 for n = 1..10, for a = p/q with p, q ≤ 12, against membership in the answer",
+      "cases": 144,
+      "state": "agree",
+      "fails": [],
+      "note": "the claim fails at n = 2 for every a other than 1"
+    },
+    {
+      "ref": "1.2.1-3",
+      "part": "",
+      "kind": "K3",
+      "check": "1/(1·2) + ... + 1/((n-1)n) against the answer, n = 1..40",
+      "cases": 40,
+      "state": "agree",
+      "fails": [],
+      "note": "n = 1 is the empty sum"
+    },
+    {
+      "ref": "1.2.1-4",
+      "part": "",
+      "kind": "K1",
+      "check": "F_n ≥ φ^(n-2), n = 1..100, with 100 digits",
+      "cases": 100,
+      "state": "agree",
+      "fails": [],
+      "note": "equality at n = 2; at n = 0 the bound fails (F_0 = 0 < φ^-2), so the hypothesis 1 ≤ n is needed"
+    },
+    {
+      "ref": "1.2.1-5",
+      "part": "",
+      "kind": "K1",
+      "check": "every n = 2..3000 is a product of primes in the sense of the exercise",
+      "cases": 2999,
+      "state": "agree",
+      "fails": [],
+      "note": ""
+    },
+    {
+      "ref": "1.2.1-6",
+      "part": "",
+      "kind": "K1",
+      "check": "Eqs. (6) before and after E4: every state of the runs for m, n = 1..30, and every store with coefficients in -2..2 and m, n, q in 0..3 that meets Eqs. (6) and c = qd + r",
+      "cases": 17941,
+      "state": "agree",
+      "fails": [],
+      "note": "8181 states of runs and 9760 stores of the box"
+    },
+    {
+      "ref": "1.2.1-7",
+      "part": "",
+      "kind": "K3",
+      "check": "n² - (n-1)² + ... ± 1² against the answer, n = 0..40",
+      "cases": 41,
+      "state": "agree",
+      "fails": [],
+      "note": ""
+    },
+    {
+      "ref": "1.2.1-8",
+      "part": "a",
+      "kind": "K1",
+      "check": "the n odd numbers from n² - n + 1 sum to n³, n = 1..40",
+      "cases": 40,
+      "state": "agree",
+      "fails": [],
+      "note": ""
+    },
+    {
+      "ref": "1.2.1-8",
+      "part": "b",
+      "kind": "K1",
+      "check": "1³ + ... + n³ = (1 + ... + n)², n = 0..40",
+      "cases": 41,
+      "state": "agree",
+      "fails": [],
+      "note": ""
+    },
+    {
+      "ref": "1.2.1-9",
+      "part": "",
+      "kind": "K1",
+      "check": "(1 - a)^n ≥ 1 - na for a = p/q in (0, 1) with q ≤ 10, n = 0..30",
+      "cases": 1395,
+      "state": "agree",
+      "fails": [],
+      "note": ""
+    },
+    {
+      "ref": "1.2.1-10",
+      "part": "",
+      "kind": "K1",
+      "check": "2^n > n³ for n = 10..500",
+      "cases": 491,
+      "state": "agree",
+      "fails": [],
+      "note": "below 10 the bound fails at n = 2, 3, 4, 5, 6, 7, 8, 9, so the start 10 is needed"
+    },
+    {
+      "ref": "1.2.1-11",
+      "part": "",
+      "kind": "K3",
+      "check": "the alternating sum of (2k+1)³/((2k+1)⁴ + 4) against the answer, n = 0..40",
+      "cases": 41,
+      "state": "agree",
+      "fails": [],
+      "note": ""
+    },
+    {
+      "ref": "1.2.1-12",
+      "part": "",
+      "kind": "K1",
+      "check": "the run for m = 1, n = √2 with exact arithmetic in Q(√2): 400 divisions, r ≠ 0 at each E3",
+      "cases": 400,
+      "state": "agree",
+      "fails": [],
+      "note": "the quotients after the first two are all 2, as in the continued fraction of √2"
+    },
+    {
+      "ref": "1.2.1-13",
+      "part": "",
+      "kind": "K1",
+      "check": "the clock T ≤ 3n at every step, m, n = 1..40",
+      "cases": 1600,
+      "state": "agree",
+      "fails": [],
+      "note": "T = 3n is reached for 73 pairs"
+    },
+    {
+      "ref": "1.2.1-15",
+      "part": "a",
+      "kind": "K1",
+      "check": "each integer x in -100..100 has x - 1 < x, so no integer is least for <",
+      "cases": 201,
+      "state": "agree",
+      "fails": [],
+      "note": ""
+    },
+    {
+      "ref": "1.2.1-15",
+      "part": "b",
+      "kind": "K3",
+      "check": "the answer on -12..12: (i), (ii), each element has only the predecessors with a smaller or equal |y|, and every nonempty subset of -4..4 has a least element",
+      "cases": 15625,
+      "state": "agree",
+      "fails": [],
+      "note": "each element has finitely many predecessors, so the order has the type of ω"
+    },
+    {
+      "ref": "1.2.1-15",
+      "part": "c",
+      "kind": "K2",
+      "check": "the set {1/k} of nonnegative reals: for k = 1..1000, 1/(k+1) < 1/k, so no element is least; the answer is false",
+      "cases": 1000,
+      "state": "agree",
+      "fails": [],
+      "note": "a finite check supports the answer; it does not prove it"
+    },
+    {
+      "ref": "1.2.1-15",
+      "part": "d",
+      "kind": "K2",
+      "check": "the lexicographic order on S^n for two orders of a 3-element S and n = 1..3: (i), (ii), and (iii) for n ≤ 2; the answer is true",
+      "cases": 6,
+      "state": "agree",
+      "fails": [],
+      "note": "on a finite set (i) and (ii) give (iii)"
+    },
+    {
+      "ref": "1.2.1-15",
+      "part": "e",
+      "kind": "K2",
+      "check": "S = {0 < 1}: the sequences (1), (0, 1), (0, 0, 1), ... descend for 30 steps, so the set of them has no least element; the answer is false",
+      "cases": 30,
+      "state": "agree",
+      "fails": [],
+      "note": ""
+    },
+    {
+      "ref": "1.2.1-15",
+      "part": "f",
+      "kind": "K1",
+      "check": "every relation on a set of 1 to 3 elements: (iii) holds exactly when there is no infinite descending sequence, given (i) and (ii)",
+      "cases": 530,
+      "state": "agree",
+      "fails": [],
+      "note": ""
+    },
+    {
+      "ref": "1.2.1-15",
+      "part": "g",
+      "kind": "K1",
+      "check": "every well-ordering of a set of 1 to 3 elements and every predicate P: the induction of (g)",
+      "cases": 530,
+      "state": "agree",
+      "fails": [],
+      "note": ""
+    },
+    {
+      "ref": "1.2.2-1",
+      "part": "",
+      "kind": "K2",
+      "check": "for each positive rational p/q with p, q ≤ 40, half of it is a smaller positive rational; the answer is false",
+      "cases": 1600,
+      "state": "agree",
+      "fails": [],
+      "note": ""
+    },
+    {
+      "ref": "1.2.2-2",
+      "part": "",
+      "kind": "K2",
+      "check": "the bounds of Eq. (2) for the digits 2, 3, 9, 9, ... and k = 1..60: the value 1.24 fails them from k = 2, and a number that meets them for every k is at least 1.24 - 10^-k and below 1.24; the answer is false",
+      "cases": 60,
+      "state": "agree",
+      "fails": [],
+      "note": "no real number meets all the bounds, so the digits are not an expansion"
+    },
+    {
+      "ref": "1.2.2-3",
+      "part": "",
+      "kind": "K3",
+      "check": "(-3)^(-3) = 1/((-3)(-3)(-3)) against the answer",
+      "cases": 1,
+      "state": "agree",
+      "fails": [],
+      "note": ""
+    },
+    {
+      "ref": "1.2.2-4",
+      "part": "",
+      "kind": "K3",
+      "check": "the answer is positive and its cube is (1/8)^(-2) = 64; a float check of 0.125^(-2/3)",
+      "cases": 2,
+      "state": "agree",
+      "fails": [],
+      "note": "x ↦ x³ is increasing on the positive reals, so the positive cube root is unique"
+    },
+    {
+      "ref": "1.2.2-7",
+      "part": "",
+      "kind": "K1",
+      "check": "b^(x+y) = b^x b^y and (b^x)^y = b^(xy) with the power of Eq. (4), six values of b and x, y = -6..6",
+      "cases": 1014,
+      "state": "agree",
+      "fails": [],
+      "note": ""
+    },
+    {
+      "ref": "1.2.2-8",
+      "part": "",
+      "kind": "K1",
+      "check": "for m = 1..6 and seven values of u, the digits of the root by the method of the exercise: 25 digits, lo^m ≤ u < (lo + 10^-k)^m at each k; no two roots on a grid",
+      "cases": 1050,
+      "state": "agree",
+      "fails": [],
+      "note": ""
+    }
+  ],
+  "mutants": [
+    {
+      "id": "EF-001",
+      "ref": "1.2.1-3",
+      "caught": true,
+      "expect": true
+    },
+    {
+      "id": "EF-002",
+      "ref": "1.2.1-3",
+      "caught": true,
+      "expect": true
+    },
+    {
+      "id": "EF-004",
+      "ref": "1.2.1-7",
+      "caught": false,
+      "expect": false
+    },
+    {
+      "id": "EF-005",
+      "ref": "1.2.1-7",
+      "caught": true,
+      "expect": true
+    },
+    {
+      "id": "EF-006",
+      "ref": "1.2.1-11",
+      "caught": false,
+      "expect": false
+    },
+    {
+      "id": "EF-009",
+      "ref": "1.2.2-1",
+      "caught": true,
+      "expect": true
+    },
+    {
+      "id": "EF-010",
+      "ref": "1.2.2-3",
+      "caught": true,
+      "expect": true
+    },
+    {
+      "id": "EF-011",
+      "ref": "1.2.2-4",
+      "caught": true,
+      "expect": true
+    },
+    {
+      "id": "EF-012",
+      "ref": "1.2.1-2",
+      "caught": false,
+      "expect": false
+    }
+  ]
+}

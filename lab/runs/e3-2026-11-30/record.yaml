@@ -1,0 +1,16 @@
+# The record of a run of the computation lab (spec 13.3). taocp lab run does not exist yet (milestone S2), so a person or a worker writes this record by hand.
+id: e3-2026-11-30
+spec: lab/specs/e3-s1-2-f2.yaml
+spec_sha256: 045aff0629b6bfed8fa458f91a43294eacf62e1310e0c19ae97d5f6165b133a5
+program: lab/tester/s1_2.py
+program_sha256: 1f41770b7c69accd3286baf049633e2a4c7035d74e531e0f97c9e54e692ba458
+command: python3 -I lab/tester/s1_2.py -lean ../taocp-lean -mutants -out lab/runs/e3-2026-11-30/output.json
+lean: { repository: tamnd/taocp-lean, commit: 783d66844e22e0cf167755e41f219bc3ce67fd0d }
+machine: Apple M4, macOS 15, Python 3.14.8, no container
+seed: none, the cases are fixed
+time: 2026-11-30T11:57:07Z
+seconds: 0.1
+exit: 0
+outputs: [output.json]
+references_by: a worker session of the project (Claude Opus 5.5), not the tester role; see README.md
+summary: 27 checks on the 20 stated exercises of Section 1.2, 27 agree and 0 disagree. Of the 9 planted wrong answers of E-fidelity, the 6 with a wrong value are caught, and the 3 leaked answers agree, as expected.
