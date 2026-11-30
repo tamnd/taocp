@@ -1,0 +1,2 @@
+# The ledger of errata candidates (spec 14.4). Each entry has a node reference, a state (candidate, known, confirmed, sent, posted) and dates. Details stay out of this public file until rule 5 of errata/README.md allows them.
+entries: []

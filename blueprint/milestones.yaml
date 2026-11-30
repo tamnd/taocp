@@ -1,0 +1,62 @@
+# The milestones of spec 15. The issue is the tracking issue in tamnd/taocp. The weight sets the order of the work queue of taocp (spec 10.4). People set the weights.
+milestones:
+  - id: S0
+    title: Repositories, the map and the vocabulary started
+    target: 2026-12-31
+    release: v0.1.0
+    issue: 1
+    weight: 1.0
+  - id: S1
+    title: Vocabulary and the first statements
+    target: 2027-02-28
+    release: v0.2.0
+    issue: 2
+    weight: 1.0
+  - id: S2
+    title: Section 1.2 stated and the first measurement
+    target: 2027-04-30
+    release: v0.3.0
+    issue: 3
+    weight: 1.0
+  - id: S3
+    title: The pilots
+    target: 2027-07-31
+    release: v0.4.0
+    issue: 4
+    weight: 0.8
+  - id: S4
+    title: Volume 1 stated
+    target: 2027-10-31
+    release: v0.5.0
+    issue: 5
+    weight: 0.6
+  - id: S5
+    title: Volume 1 complete
+    target: 2027-12-31
+    release: v1.0.0
+    issue: 6
+    weight: 0.5
+  - id: S6
+    title: Volumes 2 and 3
+    target: 2028-06-30
+    release: v1.1.0
+    issue: 7
+    weight: 0.4
+  - id: S7
+    title: Volume 4A
+    target: 2028-12-31
+    release: v1.2.0
+    issue: 8
+    weight: 0.3
+  - id: S8
+    title: Volume 4B
+    target: 2029-06-30
+    release: v1.3.0
+    issue: 9
+    weight: 0.2
+  - id: S9
+    title: The whole edition and the living book
+    target: 2029-12-31
+    release: v2.0.0
+    issue: 10
+    weight: 0.1

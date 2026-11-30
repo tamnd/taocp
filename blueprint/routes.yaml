@@ -1,0 +1,52 @@
+# The routes of spec 04.1. The weights are the start values. They set the share of the agent budget (spec 10.6) and the weight of a route node in the work queue (spec 10.4). People set the weights, and they change at each milestone report.
+routes:
+  - id: R1
+    title: Foundations
+    weight: 1.0
+    scope: The notation, Section 1.2, and the library of sums, binomials, special numbers, generating functions and elementary number theory.
+    exit: S1
+  - id: R2
+    title: Algorithms and structures
+    weight: 0.9
+    scope: The algorithm model of spec 06.2, Floyd assertions, Chapter 2 (lists, trees, storage) and the clean functions.
+    exit: S2
+  - id: R3
+    title: Machines
+    weight: 0.7
+    scope: MIX, MIXAL, the program logic, MMIX, and the programs of Volumes 1 to 3.
+    exit: S3
+  - id: R4
+    title: Asymptotics
+    weight: 0.8
+    scope: The O toolkit, Euler-Maclaurin, the saddle point method, Mellin transforms, singularity analysis, and the HM exercises.
+    exit: S3
+  - id: R5
+    title: Seminumerical
+    weight: 0.6
+    scope: Chapters 3 and 4. Random numbers, the spectral test, arithmetic, multiple precision, gcd, factoring, polynomials and power series.
+    exit: S5
+  - id: R6
+    title: Sorting and searching
+    weight: 0.6
+    scope: Chapters 5 and 6.
+    exit: S6
+  - id: R7
+    title: Combinatorial
+    weight: 0.7
+    scope: Chapter 7. Boolean functions, bitwise tricks, BDDs, generation, backtracking, dancing links and SAT.
+    exit: S3
+  - id: R8
+    title: Computation and certificates
+    weight: 0.5
+    scope: Certificate formats, verified checkers, and the lab runs behind the K8 exercises (spec 06.7 and 13).
+    exit: S3
+  - id: R9
+    title: Research problems
+    weight: 0.2
+    scope: The K9 nodes, the exercises rated 46 to 50, and the open problems of the answers.
+    exit: none
+  - id: R10
+    title: Informal layer and errata
+    weight: 0.3
+    scope: The informal drafts of taocp-solver, the F3 comparisons with the answers of the book, and the errata batches.
+    exit: S1

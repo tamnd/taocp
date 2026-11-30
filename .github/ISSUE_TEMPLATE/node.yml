@@ -1,0 +1,23 @@
+name: Node
+description: Report a problem with a node of the map, or propose a lemma.
+labels: ["area/map"]
+body:
+  - type: input
+    id: ref
+    attributes:
+      label: Reference
+      description: The book reference of the node, for example "1.2.6-42", "1.1-algE" or "MPR-28".
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Say what is wrong or missing, in your own words. Do not copy text from the book. Use $...$ for math.
+    validations:
+      required: true
+  - type: input
+    id: lean
+    attributes:
+      label: Lean name
+      description: The Lean name of the statement, if it has one.

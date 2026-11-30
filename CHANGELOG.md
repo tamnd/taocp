@@ -1,0 +1,14 @@
+# Changelog
+
+All changes that a reader can see are in this file. The format follows Keep a Changelog. The four repositories of the project release the same version at the same time.
+
+## Unreleased
+
+### Added
+
+- The spec of the project in `docs/spec/`, with the research reports. In this public copy, report B section 1.8 gives the rating system in the project's words.
+- The milestones S0 to S9 in `blueprint/milestones.yaml` and the routes R1 to R10 in `blueprint/routes.yaml`.
+- The errata rules in `errata/README.md`.
+- The pages of the site in `site/` and the Worker configuration for taocp.tamnd.com.
+- The style check, the workflow lint and the scorecard.
+- The release script `scripts/release.sh`. It releases the four repositories at the same version, and refers each release PR to the first open milestone.

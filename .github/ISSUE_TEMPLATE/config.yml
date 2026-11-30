@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security report
+    url: https://github.com/tamnd/taocp/security/advisories/new
+    about: Report a security problem in private.
+  - name: A possible error in the book
+    url: https://github.com/tamnd/taocp/blob/main/errata/README.md
+    about: Read the errata rules first. Knuth does not read new reports until his updated errata are posted.
