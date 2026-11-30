@@ -11,6 +11,7 @@ All changes that a reader can see are in this file. The format follows Keep a Ch
 
 ### Added
 
+- The first nodes of the map in `blueprint/nodes/`, made by `taocp book index`: one node for each of the 5,372 exercises of Volumes 1 to 4B, and one node for each numbered equation, algorithm and theorem of Section 1.2. The 13 exercises and the equations (18) to (21) of Section 1.2.11.1 are new in this change. A node holds no text of the book.
 - `formalization.yaml` for the registration of spec 14.7. It lists the five units of TAOCP with the relationship `formalizes` and the endorsement state `none`, and Mathlib and CSLib.
 - The drafts of the letters of S0 in `docs/letters/`: the letter to Pearson about quotations (Q-04) and the letter to reviewers (Q-19).
 - The spec of the project in `docs/spec/`, with the research reports. In this public copy, report B section 1.8 gives the rating system in the project's words.
