@@ -4,6 +4,10 @@ All changes that a reader can see are in this file. The format follows Keep a Ch
 
 ## Unreleased
 
+### Changed
+
+- Spec 11.3: the companion volumes of the handbook explain every definition, theorem, algorithm, program and cost analysis of the book, each with a worked example, a full proof and its Lean declaration. `thb check` checks that each node of these kinds has a `Node:` line. The parts of a section are `###` headings, as in the sibling handbooks.
+
 ### Added
 
 - The drafts of the letters of S0 in `docs/letters/`: the letter to Pearson about quotations (Q-04) and the letter to reviewers (Q-19).
