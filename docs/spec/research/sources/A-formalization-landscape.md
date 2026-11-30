@@ -305,7 +305,7 @@ Takeaways for scale:
 - **US law, ideas vs. expression:** 17 U.S.C. §102(b) excludes "any idea, procedure, process, system, method of operation, concept, principle, or discovery" from copyright. The Copyright Office states that mathematical principles, formulas, algorithms and the like are not copyrightable, while their particular textual or code expression is.
   - Circular 31: https://www.copyright.gov/circs/circ31.pdf
   - Compendium (Third) §313.3(A): https://www.copyright.gov/comp3/docs/compendium-12-22-14.pdf
-- **TAOCP books:** the publisher notice is "Copyright © ... Pearson Education, Inc. All rights reserved. ... permission must be obtained from the publisher prior to any prohibited reproduction ...".
+- **TAOCP books:** the publisher notice reserves all rights to Pearson Education, and it says that any reproduction needs the permission of the publisher first.
   - Example: InformIT sample of Vol. 4 Fascicle 6, https://www.informit.com/content/images/9780134397603/samplepages/9780134397603.pdf
   - Also the Vol. 4 Fascicle 7 sample, https://ptgmedia.pearsoncmg.com/images/9780135328248/samplepages/9780135328248_Sample.pdf
 - **Knuth's own policy:** I found no explicit statement from Knuth or Pearson about reproducing exercises or answers in derivative works. His FAQ (https://www-cs-faculty.stanford.edu/~knuth/faq.html) has nothing on copyright, and his programs page (https://www-cs-faculty.stanford.edu/~knuth/programs.html) has no blanket license statement. Treat this as **no permission granted**.
