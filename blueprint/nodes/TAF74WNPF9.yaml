@@ -1,0 +1,12 @@
+tag: TAF74WNPF9
+ref: 1.2.11.1-11
+kind: exercise
+title: Exercise 1.2.11.1-11
+volume: "1"
+section: 1.2.11.1
+number: 11
+rating: M11
+pages: 108 to 112
+printing: V1 3rd ed.
+uses:
+  - TAC0KQZM1W
