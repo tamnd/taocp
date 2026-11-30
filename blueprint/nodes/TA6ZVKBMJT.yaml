@@ -1,0 +1,13 @@
+tag: TA6ZVKBMJT
+ref: 5.4.4-18
+kind: exercise
+title: Exercise 5.4.4-18
+volume: "3"
+section: 5.4.4
+number: 18
+rating: M38
+recommended: true
+pages: 299 to 310
+printing: V3 2nd ed.
+uses:
+  - TAC3Y12J65

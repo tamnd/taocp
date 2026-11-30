@@ -1,0 +1,12 @@
+tag: TA763JWZC0
+ref: 7.2.1.6-54
+kind: exercise
+title: Exercise 7.2.1.6-54
+volume: 4A
+section: 7.2.1.6
+number: 54
+rating: HM29
+pages: 441 to 485
+printing: V4A 1st ed.
+uses:
+  - TAM4F4YZ8Q

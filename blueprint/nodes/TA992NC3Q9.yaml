@@ -1,0 +1,12 @@
+tag: TA992NC3Q9
+ref: 7.2.1.6-102
+kind: exercise
+title: Exercise 7.2.1.6-102
+volume: 4A
+section: 7.2.1.6
+number: 102
+rating: "46"
+pages: 441 to 485
+printing: V4A 1st ed.
+flags:
+  - rating-check

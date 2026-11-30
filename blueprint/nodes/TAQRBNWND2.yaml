@@ -1,0 +1,13 @@
+tag: TAQRBNWND2
+ref: 6.3-18
+kind: exercise
+title: Exercise 6.3-18
+volume: "3"
+section: "6.3"
+number: 18
+rating: M21
+pages: 492 to 512
+printing: V3 2nd ed.
+uses:
+  - TA8R1B5JJ7
+  - TARTDZ68ZW

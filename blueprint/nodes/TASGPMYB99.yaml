@@ -1,0 +1,13 @@
+tag: TASGPMYB99
+ref: 4.5.2-29
+kind: exercise
+title: Exercise 4.5.2-29
+volume: "2"
+section: 4.5.2
+number: 29
+rating: HM46
+recommended: true
+pages: 333 to 356
+printing: V2 3rd ed.
+flags:
+  - rating-check

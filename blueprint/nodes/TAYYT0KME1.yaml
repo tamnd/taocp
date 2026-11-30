@@ -1,0 +1,12 @@
+tag: TAYYT0KME1
+ref: 6.5-20
+kind: exercise
+title: Exercise 6.5-20
+volume: "3"
+section: "6.5"
+number: 20
+rating: M47
+pages: 559 to 583
+printing: V3 2nd ed.
+flags:
+  - rating-check

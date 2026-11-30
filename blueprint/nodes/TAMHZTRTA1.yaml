@@ -1,0 +1,12 @@
+tag: TAMHZTRTA1
+ref: 4.6.4-12
+kind: exercise
+title: Exercise 4.6.4-12
+volume: "2"
+section: 4.6.4
+number: 12
+rating: M50
+pages: 485 to 524
+printing: V2 3rd ed.
+flags:
+  - rating-check

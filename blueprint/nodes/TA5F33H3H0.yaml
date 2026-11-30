@@ -1,0 +1,12 @@
+tag: TA5F33H3H0
+ref: 1.2.6-8
+kind: exercise
+title: Exercise 1.2.6-8
+volume: "1"
+section: 1.2.6
+number: 8
+rating: "00"
+pages: 53 to 74
+printing: V1 3rd ed.
+uses:
+  - TA7P7ECNEB

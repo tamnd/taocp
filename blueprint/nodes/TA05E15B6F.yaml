@@ -1,0 +1,12 @@
+tag: TA05E15B6F
+ref: 2.3-13
+kind: exercise
+title: Exercise 2.3-13
+volume: "1"
+section: "2.3"
+number: 13
+rating: "10"
+pages: 309 to 318
+printing: V1 3rd ed.
+uses:
+  - TAMBTTTNGM

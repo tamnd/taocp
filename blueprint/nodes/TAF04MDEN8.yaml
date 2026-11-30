@@ -1,0 +1,14 @@
+tag: TAF04MDEN8
+ref: 2.2.3-13
+kind: exercise
+title: Exercise 2.2.3-13
+volume: "1"
+section: 2.2.3
+number: 13
+rating: M48
+pages: 255 to 272
+printing: V1 3rd ed.
+uses:
+  - TAMEKRQBPT
+flags:
+  - rating-check

@@ -1,0 +1,12 @@
+tag: TAR5WHTDN1
+ref: 5.3.4-65
+kind: exercise
+title: Exercise 5.3.4-65
+volume: "3"
+section: 5.3.4
+number: 65
+rating: M38
+pages: 224 to 247
+printing: V3 2nd ed.
+uses:
+  - TA43Y5TWF5

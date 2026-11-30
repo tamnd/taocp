@@ -1,0 +1,12 @@
+tag: TAH83SFD90
+ref: 1.2.8-26
+kind: exercise
+title: Exercise 1.2.8-26
+volume: "1"
+section: 1.2.8
+number: 26
+rating: M20
+pages: 80 to 86
+printing: V1 3rd ed.
+uses:
+  - TAXN4EZT3Z

@@ -1,0 +1,13 @@
+tag: TAKCK12NDT
+ref: 7.2.2.1-62
+kind: exercise
+title: Exercise 7.2.2.1-62
+volume: 4B
+section: 7.2.2.1
+number: 62
+rating: "24"
+recommended: true
+pages: 65 to 184
+printing: V4B 1st ed.
+uses:
+  - TAJXFTH3KQ

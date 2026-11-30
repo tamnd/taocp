@@ -1,0 +1,13 @@
+tag: TA6NJ9V7WA
+ref: 5.4.9-6
+kind: exercise
+title: Exercise 5.4.9-6
+volume: "3"
+section: 5.4.9
+number: 6
+rating: "22"
+recommended: true
+pages: 357 to 379
+printing: V3 2nd ed.
+uses:
+  - TAZ25C2Y7C

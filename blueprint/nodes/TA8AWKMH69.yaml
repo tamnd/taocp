@@ -1,0 +1,12 @@
+tag: TA8AWKMH69
+ref: 7.2.1.1-102
+kind: exercise
+title: Exercise 7.2.1.1-102
+volume: 4A
+section: 7.2.1.1
+number: 102
+rating: HM28
+pages: 281 to 321
+printing: V4A 1st ed.
+uses:
+  - TADZZSCVFV

@@ -1,0 +1,12 @@
+tag: TAZ3663XR5
+ref: 7.2.2.2-108
+kind: exercise
+title: Exercise 7.2.2.2-108
+volume: 4B
+section: 7.2.2.2
+number: 108
+rating: "23"
+pages: 185 to 369
+printing: V4B 1st ed.
+uses:
+  - TA4B02YQSG

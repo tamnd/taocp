@@ -1,0 +1,12 @@
+tag: TAYJGFG4ME
+ref: MPR-104
+kind: exercise
+title: Exercise MPR-104
+volume: 4B
+section: MPR
+number: 104
+rating: M21
+pages: i to 30
+printing: V4B 1st ed.
+uses:
+  - TAMR1MF76Y

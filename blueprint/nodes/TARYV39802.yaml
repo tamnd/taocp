@@ -1,0 +1,12 @@
+tag: TARYV39802
+ref: 4.6.2-16
+kind: exercise
+title: Exercise 4.6.2-16
+volume: "2"
+section: 4.6.2
+number: 16
+rating: M30
+pages: 439 to 460
+printing: V2 3rd ed.
+uses:
+  - TA97CMATC6

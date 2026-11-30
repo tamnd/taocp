@@ -1,0 +1,12 @@
+tag: TAY9ZYHRQE
+ref: 1.2.10-15
+kind: exercise
+title: Exercise 1.2.10-15
+volume: "1"
+section: 1.2.10
+number: 15
+rating: HM23
+pages: 97 to 107
+printing: V1 3rd ed.
+uses:
+  - TA090DXY6M

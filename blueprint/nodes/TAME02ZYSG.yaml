@@ -1,0 +1,12 @@
+tag: TAME02ZYSG
+ref: 7.1.4-176
+kind: exercise
+title: Exercise 7.1.4-176
+volume: 4A
+section: 7.1.4
+number: 176
+rating: M35
+pages: 202 to 281
+printing: V4A 1st ed.
+uses:
+  - TARTGNK26V

@@ -1,0 +1,12 @@
+tag: TAN3BNC2FN
+ref: 7.2.1.1-48
+kind: exercise
+title: Exercise 7.2.1.1-48
+volume: 4A
+section: 7.2.1.1
+number: 48
+rating: HM48
+pages: 281 to 321
+printing: V4A 1st ed.
+flags:
+  - rating-check

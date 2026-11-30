@@ -1,0 +1,12 @@
+tag: TAJ5CM9AJ3
+ref: 1.4.3.2-5
+kind: exercise
+title: Exercise 1.4.3.2-5
+volume: "1"
+section: 1.4.3.2
+number: 5
+rating: "28"
+pages: 213 to 214
+printing: V1 3rd ed.
+uses:
+  - TA12D90TQB

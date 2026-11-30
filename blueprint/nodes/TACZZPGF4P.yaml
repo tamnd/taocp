@@ -1,0 +1,12 @@
+tag: TACZZPGF4P
+ref: 7.2.2.1-21
+kind: exercise
+title: Exercise 7.2.2.1-21
+volume: 4B
+section: 7.2.2.1
+number: 21
+rating: "22"
+pages: 65 to 184
+printing: V4B 1st ed.
+uses:
+  - TARK4DF2AS

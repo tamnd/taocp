@@ -1,0 +1,13 @@
+tag: TASK23QC0R
+ref: 1.2.3-15
+kind: exercise
+title: Exercise 1.2.3-15
+volume: "1"
+section: 1.2.3
+number: 15
+rating: M22
+recommended: true
+pages: 28 to 38
+printing: V1 3rd ed.
+uses:
+  - TA1ZHGJJ22

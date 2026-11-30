@@ -1,0 +1,13 @@
+tag: TAB0FGM7R5
+ref: 7.2.2.1-278
+kind: exercise
+title: Exercise 7.2.2.1-278
+volume: 4B
+section: 7.2.2.1
+number: 278
+rating: "22"
+recommended: true
+pages: 65 to 184
+printing: V4B 1st ed.
+uses:
+  - TAW468SFJZ

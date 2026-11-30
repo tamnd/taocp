@@ -1,0 +1,12 @@
+tag: TA7JHHVWGT
+ref: 5.3.1-9
+kind: exercise
+title: Exercise 5.3.1-9
+volume: "3"
+section: 5.3.1
+number: 9
+rating: M20
+pages: 181 to 197
+printing: V3 2nd ed.
+uses:
+  - TAPEVZ4FG7

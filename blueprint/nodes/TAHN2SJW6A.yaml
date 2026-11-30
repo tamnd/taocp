@@ -1,0 +1,12 @@
+tag: TAHN2SJW6A
+ref: 5.4.9-27
+kind: exercise
+title: Exercise 5.4.9-27
+volume: "3"
+section: 5.4.9
+number: 27
+rating: HM27
+pages: 357 to 379
+printing: V3 2nd ed.
+uses:
+  - TAHY3MSH7A

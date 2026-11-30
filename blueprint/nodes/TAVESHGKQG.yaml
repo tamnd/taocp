@@ -1,0 +1,14 @@
+tag: TAVESHGKQG
+ref: 4.5.4-20
+kind: exercise
+title: Exercise 4.5.4-20
+volume: "2"
+section: 4.5.4
+number: 20
+rating: M46
+pages: 379 to 417
+printing: V2 3rd ed.
+uses:
+  - TAMF9HC430
+flags:
+  - rating-check

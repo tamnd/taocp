@@ -1,0 +1,12 @@
+tag: TAG3K7M7YC
+ref: 6.5-7
+kind: exercise
+title: Exercise 6.5-7
+volume: "3"
+section: "6.5"
+number: 7
+rating: M24
+pages: 559 to 583
+printing: V3 2nd ed.
+uses:
+  - TATFDR364G

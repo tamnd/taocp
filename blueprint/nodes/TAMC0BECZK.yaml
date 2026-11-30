@@ -1,0 +1,12 @@
+tag: TAMC0BECZK
+ref: 5.1.2-19
+kind: exercise
+title: Exercise 5.1.2-19
+volume: "3"
+section: 5.1.2
+number: 19
+rating: HM28
+pages: 28 to 34
+printing: V3 2nd ed.
+uses:
+  - TAPDR07237

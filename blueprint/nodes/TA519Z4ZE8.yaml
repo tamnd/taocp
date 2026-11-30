@@ -1,0 +1,13 @@
+tag: TA519Z4ZE8
+ref: 7.2.1.6-21
+kind: exercise
+title: Exercise 7.2.1.6-21
+volume: 4A
+section: 7.2.1.6
+number: 21
+rating: "26"
+recommended: true
+pages: 441 to 485
+printing: V4A 1st ed.
+uses:
+  - TAER5YD4G0

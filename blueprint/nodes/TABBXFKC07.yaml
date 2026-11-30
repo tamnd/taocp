@@ -1,0 +1,12 @@
+tag: TABBXFKC07
+ref: 3.4.1-19
+kind: exercise
+title: Exercise 3.4.1-19
+volume: "2"
+section: 3.4.1
+number: 19
+rating: "22"
+pages: 119 to 142
+printing: V2 3rd ed.
+uses:
+  - TASJMFQ57E

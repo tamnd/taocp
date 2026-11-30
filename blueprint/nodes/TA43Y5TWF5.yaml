@@ -1,0 +1,12 @@
+tag: TA43Y5TWF5
+ref: 5.3.4-64
+kind: exercise
+title: Exercise 5.3.4-64
+volume: "3"
+section: 5.3.4
+number: 64
+rating: "24"
+pages: 224 to 247
+printing: V3 2nd ed.
+uses:
+  - TAT705S3D7

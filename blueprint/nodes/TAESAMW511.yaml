@@ -1,0 +1,12 @@
+tag: TAESAMW511
+ref: 4.5.4-33
+kind: exercise
+title: Exercise 4.5.4-33
+volume: "2"
+section: 4.5.4
+number: 33
+rating: M50
+pages: 379 to 417
+printing: V2 3rd ed.
+flags:
+  - rating-check

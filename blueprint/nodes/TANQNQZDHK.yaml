@@ -1,0 +1,12 @@
+tag: TANQNQZDHK
+ref: 5.3.2-21
+kind: exercise
+title: Exercise 5.3.2-21
+volume: "3"
+section: 5.3.2
+number: 21
+rating: M47
+pages: 198 to 206
+printing: V3 2nd ed.
+flags:
+  - rating-check

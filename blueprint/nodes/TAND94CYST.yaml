@@ -1,0 +1,12 @@
+tag: TAND94CYST
+ref: 4.5.4-13
+kind: exercise
+title: Exercise 4.5.4-13
+volume: "2"
+section: 4.5.4
+number: 13
+rating: HM25
+pages: 379 to 417
+printing: V2 3rd ed.
+uses:
+  - TAKYS7ZXJF

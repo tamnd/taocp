@@ -1,0 +1,12 @@
+tag: TANT9946DM
+ref: 7.2.2.2-275
+kind: exercise
+title: Exercise 7.2.2.2-275
+volume: 4B
+section: 7.2.2.2
+number: 275
+rating: "22"
+pages: 185 to 369
+printing: V4B 1st ed.
+uses:
+  - TAMG9GQKWG

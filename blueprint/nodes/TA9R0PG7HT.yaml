@@ -1,0 +1,12 @@
+tag: TA9R0PG7HT
+ref: 5.3.3-21
+kind: exercise
+title: Exercise 5.3.3-21
+volume: "3"
+section: 5.3.3
+number: 21
+rating: "32"
+pages: 207 to 223
+printing: V3 2nd ed.
+uses:
+  - TAP34NP6F5

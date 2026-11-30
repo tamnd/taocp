@@ -1,0 +1,12 @@
+tag: TAJN16QSCP
+ref: 1.2.8-38
+kind: exercise
+title: Exercise 1.2.8-38
+volume: "1"
+section: 1.2.8
+number: 38
+rating: "35"
+pages: 80 to 86
+printing: V1 3rd ed.
+uses:
+  - TA962H8VNS

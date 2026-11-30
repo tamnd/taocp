@@ -1,0 +1,12 @@
+tag: TAP8GTPMJ5
+ref: MPR-128
+kind: exercise
+title: Exercise MPR-128
+volume: 4B
+section: MPR
+number: 128
+rating: HM26
+pages: i to 30
+printing: V4B 1st ed.
+uses:
+  - TABEKMP1PR

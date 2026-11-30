@@ -1,0 +1,12 @@
+tag: TA577NMK29
+ref: 3.5-38
+kind: exercise
+title: Exercise 3.5-38
+volume: "2"
+section: "3.5"
+number: 38
+rating: M49
+pages: 150 to 183
+printing: V2 3rd ed.
+flags:
+  - rating-check

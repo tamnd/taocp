@@ -1,0 +1,12 @@
+tag: TA38P49NQS
+ref: 6.5-12
+kind: exercise
+title: Exercise 6.5-12
+volume: "3"
+section: "6.5"
+number: 12
+rating: M23
+pages: 559 to 583
+printing: V3 2nd ed.
+uses:
+  - TAT2RXH28K

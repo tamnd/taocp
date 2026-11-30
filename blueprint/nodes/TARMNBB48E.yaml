@@ -1,0 +1,12 @@
+tag: TARMNBB48E
+ref: 7.2.1.3-33
+kind: exercise
+title: Exercise 7.2.1.3-33
+volume: 4A
+section: 7.2.1.3
+number: 33
+rating: HM33
+pages: 355 to 390
+printing: V4A 1st ed.
+uses:
+  - TAZRGSNYR2

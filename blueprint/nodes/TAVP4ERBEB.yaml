@@ -1,0 +1,13 @@
+tag: TAVP4ERBEB
+ref: 7.2.2-25
+kind: exercise
+title: Exercise 7.2.2-25
+volume: 4B
+section: 7.2.2
+number: 25
+rating: "25"
+recommended: true
+pages: 31 to 64
+printing: V4B 1st ed.
+uses:
+  - TABTF63J9S

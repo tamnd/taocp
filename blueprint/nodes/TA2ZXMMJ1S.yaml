@@ -1,0 +1,12 @@
+tag: TA2ZXMMJ1S
+ref: 1.2.5-8
+kind: exercise
+title: Exercise 1.2.5-8
+volume: "1"
+section: 1.2.5
+number: 8
+rating: HM15
+pages: 45 to 52
+printing: V1 3rd ed.
+uses:
+  - TAXD28BRRQ

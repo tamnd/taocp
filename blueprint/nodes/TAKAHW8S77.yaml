@@ -1,0 +1,12 @@
+tag: TAKAHW8S77
+ref: 5.4.8-7
+kind: exercise
+title: Exercise 5.4.8-7
+volume: "3"
+section: 5.4.8
+number: 7
+rating: M40
+pages: 349 to 356
+printing: V3 2nd ed.
+uses:
+  - TAXNQA7HEP

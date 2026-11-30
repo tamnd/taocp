@@ -1,0 +1,12 @@
+tag: TATZ3F38NS
+ref: 5.1.4-31
+kind: exercise
+title: Exercise 5.1.4-31
+volume: "3"
+section: 5.1.4
+number: 31
+rating: HM30
+pages: 49 to 75
+printing: V3 2nd ed.
+uses:
+  - TA79APJWFD

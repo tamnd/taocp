@@ -1,0 +1,12 @@
+tag: TAJBEDFMXP
+ref: MPR-122
+kind: exercise
+title: Exercise MPR-122
+volume: 4B
+section: MPR
+number: 122
+rating: HM21
+pages: i to 30
+printing: V4B 1st ed.
+uses:
+  - TAKTKM7R4E

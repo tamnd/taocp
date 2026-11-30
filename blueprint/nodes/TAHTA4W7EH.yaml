@@ -1,0 +1,13 @@
+tag: TAHTA4W7EH
+ref: 5-24
+kind: exercise
+title: Exercise 5-24
+volume: "3"
+section: "5"
+number: 24
+rating: "30"
+recommended: true
+pages: 1 to 10
+printing: V3 2nd ed.
+uses:
+  - TA6E0TZ23Z

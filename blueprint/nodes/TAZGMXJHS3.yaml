@@ -1,0 +1,12 @@
+tag: TAZGMXJHS3
+ref: 3.6-13
+kind: exercise
+title: Exercise 3.6-13
+volume: "2"
+section: "3.6"
+number: 13
+rating: M25
+pages: 184 to 193
+printing: V2 3rd ed.
+uses:
+  - TAG9JB3398

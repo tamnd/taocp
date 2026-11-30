@@ -1,0 +1,14 @@
+tag: TA084JSP70
+ref: 3.3.2-35
+kind: exercise
+title: Exercise 3.3.2-35
+volume: "2"
+section: 3.3.2
+number: 35
+rating: HM42
+recommended: true
+pages: 61 to 80
+printing: V2 3rd ed.
+uses:
+  - TASMTPMQ8Z
+  - TAP474C6C3

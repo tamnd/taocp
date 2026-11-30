@@ -1,0 +1,13 @@
+tag: TAQ49YTWVM
+ref: 7.1.4-147
+kind: exercise
+title: Exercise 7.1.4-147
+volume: 4A
+section: 7.1.4
+number: 147
+rating: "27"
+recommended: true
+pages: 202 to 281
+printing: V4A 1st ed.
+uses:
+  - TAYBH8MK7Z

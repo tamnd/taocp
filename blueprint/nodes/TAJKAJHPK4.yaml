@@ -1,0 +1,13 @@
+tag: TAJKAJHPK4
+ref: 5.2.2-56
+kind: exercise
+title: Exercise 5.2.2-56
+volume: "3"
+section: 5.2.2
+number: 56
+rating: M19
+pages: 105 to 139
+printing: V3 2nd ed.
+uses:
+  - TAF5BW9XVG
+  - TA5T49PK1E

@@ -1,0 +1,14 @@
+tag: TAM1EPATH5
+ref: 7.2.1.6-108
+kind: exercise
+title: Exercise 7.2.1.6-108
+volume: 4A
+section: 7.2.1.6
+number: 108
+rating: HM40
+pages: 441 to 485
+printing: V4A 1st ed.
+uses:
+  - TAQ4YF65KP
+  - TAFTCJ2BXE
+  - TAM05B7FN2

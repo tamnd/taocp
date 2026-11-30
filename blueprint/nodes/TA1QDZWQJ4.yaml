@@ -1,0 +1,14 @@
+tag: TA1QDZWQJ4
+ref: 3.3.1-16
+kind: exercise
+title: Exercise 3.3.1-16
+volume: "2"
+section: 3.3.1
+number: 16
+rating: HM35
+recommended: true
+pages: 43 to 60
+printing: V2 3rd ed.
+uses:
+  - TAVXP8DT56
+  - TAADTS71HC

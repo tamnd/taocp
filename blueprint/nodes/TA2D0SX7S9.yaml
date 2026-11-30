@@ -1,0 +1,12 @@
+tag: TA2D0SX7S9
+ref: 5.4.6-11
+kind: exercise
+title: Exercise 5.4.6-11
+volume: "3"
+section: 5.4.6
+number: 11
+rating: "23"
+pages: 317 to 342
+printing: V3 2nd ed.
+uses:
+  - TAB46SCQTH

@@ -1,0 +1,12 @@
+tag: TA9D7SSPP3
+ref: 1.2.6-52
+kind: exercise
+title: Exercise 1.2.6-52
+volume: "1"
+section: 1.2.6
+number: 52
+rating: HM11
+pages: 53 to 74
+printing: V1 3rd ed.
+uses:
+  - TAC6E39R6A

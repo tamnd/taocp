@@ -1,0 +1,13 @@
+tag: TA3G9HRYP2
+ref: 6.3-25
+kind: exercise
+title: Exercise 6.3-25
+volume: "3"
+section: "6.3"
+number: 25
+rating: M21
+recommended: true
+pages: 492 to 512
+printing: V3 2nd ed.
+uses:
+  - TA179D7MH2

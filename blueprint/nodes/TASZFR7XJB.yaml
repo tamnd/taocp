@@ -1,0 +1,12 @@
+tag: TASZFR7XJB
+ref: 5.3.4-67
+kind: exercise
+title: Exercise 5.3.4-67
+volume: "3"
+section: 5.3.4
+number: 67
+rating: M48
+pages: 224 to 247
+printing: V3 2nd ed.
+flags:
+  - rating-check

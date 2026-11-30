@@ -1,0 +1,13 @@
+tag: TAF9HF6BGK
+ref: 7.2.1.6-113
+kind: exercise
+title: Exercise 7.2.1.6-113
+volume: 4A
+section: 7.2.1.6
+number: 113
+rating: "20"
+recommended: true
+pages: 441 to 485
+printing: V4A 1st ed.
+uses:
+  - TA2ZEQY8ZT

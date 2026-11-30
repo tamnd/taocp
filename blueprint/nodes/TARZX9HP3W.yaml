@@ -1,0 +1,13 @@
+tag: TARZX9HP3W
+ref: 7.2.2.1-89
+kind: exercise
+title: Exercise 7.2.2.1-89
+volume: 4B
+section: 7.2.2.1
+number: 89
+rating: "21"
+pages: 65 to 184
+printing: V4B 1st ed.
+uses:
+  - TA7XA691QB
+  - TAJK2MH6VQ

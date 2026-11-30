@@ -1,0 +1,12 @@
+tag: TAY3QWZNDZ
+ref: 6.3-9
+kind: exercise
+title: Exercise 6.3-9
+volume: "3"
+section: "6.3"
+number: 9
+rating: "21"
+pages: 492 to 512
+printing: V3 2nd ed.
+uses:
+  - TAXNMYST78

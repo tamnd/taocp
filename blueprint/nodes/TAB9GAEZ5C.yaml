@@ -1,0 +1,12 @@
+tag: TAB9GAEZ5C
+ref: 2.2.3-24
+kind: exercise
+title: Exercise 2.2.3-24
+volume: "1"
+section: 2.2.3
+number: 24
+rating: "24"
+pages: 255 to 272
+printing: V1 3rd ed.
+uses:
+  - TANP3219BT

@@ -1,0 +1,12 @@
+tag: TA7HY1JH0W
+ref: 1.2.1-12
+kind: exercise
+title: Exercise 1.2.1-12
+volume: "1"
+section: 1.2.1
+number: 12
+rating: M25
+pages: 11 to 20
+printing: V1 3rd ed.
+uses:
+  - TAEDPXG0VB

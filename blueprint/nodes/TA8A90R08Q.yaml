@@ -1,0 +1,13 @@
+tag: TA8A90R08Q
+ref: 4.5.4-27
+kind: exercise
+title: Exercise 4.5.4-27
+volume: "2"
+section: 4.5.4
+number: 27
+rating: M30
+recommended: true
+pages: 379 to 417
+printing: V2 3rd ed.
+uses:
+  - TAWQKXD8N2

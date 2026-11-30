@@ -1,0 +1,13 @@
+tag: TA9M45Z451
+ref: 1.2.4-19
+kind: exercise
+title: Exercise 1.2.4-19
+volume: "1"
+section: 1.2.4
+number: 19
+rating: M10
+recommended: true
+pages: 39 to 44
+printing: V1 3rd ed.
+uses:
+  - TAEDPXG0VB

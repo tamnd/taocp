@@ -1,0 +1,13 @@
+tag: TACRGHZ8QH
+ref: 4.2.2-13
+kind: exercise
+title: Exercise 4.2.2-13
+volume: "2"
+section: 4.2.2
+number: 13
+rating: M25
+recommended: true
+pages: 229 to 245
+printing: V2 3rd ed.
+uses:
+  - TA1NSEPYJ0

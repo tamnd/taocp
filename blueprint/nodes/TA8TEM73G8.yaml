@@ -1,0 +1,12 @@
+tag: TA8TEM73G8
+ref: 4.5.2-30
+kind: exercise
+title: Exercise 4.5.2-30
+volume: "2"
+section: 4.5.2
+number: 30
+rating: HM39
+pages: 333 to 356
+printing: V2 3rd ed.
+uses:
+  - TASGPMYB99

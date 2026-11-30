@@ -1,0 +1,13 @@
+tag: TA2HE7BTJ9
+ref: 6.2.4-8
+kind: exercise
+title: Exercise 6.2.4-8
+volume: "3"
+section: 6.2.4
+number: 8
+rating: HM47
+recommended: true
+pages: 483 to 491
+printing: V3 2nd ed.
+flags:
+  - rating-check

@@ -1,0 +1,12 @@
+tag: TAM6H1G1WN
+ref: 7.2.2.2-101
+kind: exercise
+title: Exercise 7.2.2.2-101
+volume: 4B
+section: 7.2.2.2
+number: 101
+rating: "31"
+pages: 185 to 369
+printing: V4B 1st ed.
+uses:
+  - TAYGEBNBYD

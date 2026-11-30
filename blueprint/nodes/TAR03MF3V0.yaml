@@ -1,0 +1,13 @@
+tag: TAR03MF3V0
+ref: 5.3.1-11
+kind: exercise
+title: Exercise 5.3.1-11
+volume: "3"
+section: 5.3.1
+number: 11
+rating: HM22
+pages: 181 to 197
+printing: V3 2nd ed.
+uses:
+  - TABVVK38TP
+  - TA5NTE8J9B

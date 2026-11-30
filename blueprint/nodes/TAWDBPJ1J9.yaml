@@ -1,0 +1,13 @@
+tag: TAWDBPJ1J9
+ref: 7.1.3-159
+kind: exercise
+title: Exercise 7.1.3-159
+volume: 4A
+section: 7.1.3
+number: 159
+rating: M34
+pages: 133 to 202
+printing: V4A 1st ed.
+uses:
+  - TAS02N7267
+  - TADXMK7R8K

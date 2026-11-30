@@ -1,0 +1,12 @@
+tag: TA3D76XS1B
+ref: 5.1.2-23
+kind: exercise
+title: Exercise 5.1.2-23
+volume: "3"
+section: 5.1.2
+number: 23
+rating: M23
+pages: 28 to 34
+printing: V3 2nd ed.
+uses:
+  - TA673NF3C2

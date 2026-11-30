@@ -1,0 +1,16 @@
+tag: TA5Y9VQMDN
+ref: 1.2.3-22
+kind: exercise
+title: Exercise 1.2.3-22
+volume: "1"
+section: 1.2.3
+number: 22
+rating: "20"
+recommended: true
+pages: 28 to 38
+printing: V1 3rd ed.
+uses:
+  - TARPT5ZEHK
+  - TA09P1QYVS
+  - TAS2J49EG5
+  - TAK6H7XXM8

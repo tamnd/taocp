@@ -1,0 +1,12 @@
+tag: TAPRPNBNH3
+ref: MPR-124
+kind: exercise
+title: Exercise MPR-124
+volume: 4B
+section: MPR
+number: 124
+rating: HM22
+pages: i to 30
+printing: V4B 1st ed.
+uses:
+  - TAKTKM7R4E

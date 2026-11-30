@@ -1,0 +1,12 @@
+tag: TA848TC788
+ref: 2.5-42
+kind: exercise
+title: Exercise 2.5-42
+volume: "1"
+section: "2.5"
+number: 42
+rating: M40
+pages: 435 to 456
+printing: V1 3rd ed.
+uses:
+  - TAMT6W2KSV

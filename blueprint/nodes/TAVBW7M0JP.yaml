@@ -1,0 +1,12 @@
+tag: TAVBW7M0JP
+ref: 3.1-15
+kind: exercise
+title: Exercise 3.1-15
+volume: "2"
+section: "3.1"
+number: 15
+rating: M15
+pages: 1 to 9
+printing: V2 3rd ed.
+uses:
+  - TAFYDAQEHN

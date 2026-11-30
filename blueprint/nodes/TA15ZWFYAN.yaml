@@ -1,0 +1,12 @@
+tag: TA15ZWFYAN
+ref: 3.2.2-9
+kind: exercise
+title: Exercise 3.2.2-9
+volume: "2"
+section: 3.2.2
+number: 9
+rating: M24
+pages: 27 to 40
+printing: V2 3rd ed.
+uses:
+  - TAAVHBKGWB

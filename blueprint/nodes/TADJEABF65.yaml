@@ -1,0 +1,12 @@
+tag: TADJEABF65
+ref: 7.2.1.2-33
+kind: exercise
+title: Exercise 7.2.1.2-33
+volume: 4A
+section: 7.2.1.2
+number: 33
+rating: "25"
+pages: 321 to 355
+printing: V4A 1st ed.
+uses:
+  - TAYTZRHMEC

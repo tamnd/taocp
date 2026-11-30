@@ -1,0 +1,12 @@
+tag: TA4JTYD0SS
+ref: 2.4-14
+kind: exercise
+title: Exercise 2.4-14
+volume: "1"
+section: "2.4"
+number: 14
+rating: "28"
+pages: 424 to 434
+printing: V1 3rd ed.
+uses:
+  - TAW9VXH0TX

@@ -1,0 +1,12 @@
+tag: TAW77KQZF1
+ref: 5.4.1-23
+kind: exercise
+title: Exercise 5.4.1-23
+volume: "3"
+section: 5.4.1
+number: 23
+rating: HM35
+pages: 252 to 266
+printing: V3 2nd ed.
+uses:
+  - TA5FTE70V9

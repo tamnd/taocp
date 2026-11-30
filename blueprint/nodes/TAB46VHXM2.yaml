@@ -1,0 +1,13 @@
+tag: TAB46VHXM2
+ref: 1.2.9-9
+kind: exercise
+title: Exercise 1.2.9-9
+volume: "1"
+section: 1.2.9
+number: 9
+rating: M11
+pages: 87 to 96
+printing: V1 3rd ed.
+uses:
+  - TAT8F54AWF
+  - TAZJA16JA6

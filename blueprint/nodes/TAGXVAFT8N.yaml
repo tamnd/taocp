@@ -1,0 +1,13 @@
+tag: TAGXVAFT8N
+ref: 4.5.3-15
+kind: exercise
+title: Exercise 4.5.3-15
+volume: "2"
+section: 4.5.3
+number: 15
+rating: M31
+recommended: true
+pages: 357 to 378
+printing: V2 3rd ed.
+uses:
+  - TAMZB9K1FW

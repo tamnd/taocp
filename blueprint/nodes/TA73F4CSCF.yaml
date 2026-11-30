@@ -1,0 +1,12 @@
+tag: TA73F4CSCF
+ref: 4.6.3-29
+kind: exercise
+title: Exercise 4.6.3-29
+volume: "2"
+section: 4.6.3
+number: 29
+rating: M49
+pages: 461 to 484
+printing: V2 3rd ed.
+flags:
+  - rating-check

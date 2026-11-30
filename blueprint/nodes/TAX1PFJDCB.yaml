@@ -1,0 +1,12 @@
+tag: TAX1PFJDCB
+ref: MPR-3
+kind: exercise
+title: Exercise MPR-3
+volume: 4B
+section: MPR
+number: 3
+rating: "22"
+pages: i to 30
+printing: V4B 1st ed.
+uses:
+  - TAGZYH2ME5

@@ -1,0 +1,12 @@
+tag: TAA3E8XP99
+ref: 5.3.4-61
+kind: exercise
+title: Exercise 5.3.4-61
+volume: "3"
+section: 5.3.4
+number: 61
+rating: "34"
+pages: 224 to 247
+printing: V3 2nd ed.
+uses:
+  - TA56H7YN3A

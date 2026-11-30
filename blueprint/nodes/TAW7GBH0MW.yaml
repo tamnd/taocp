@@ -1,0 +1,12 @@
+tag: TAW7GBH0MW
+ref: 1.2.2-28
+kind: exercise
+title: Exercise 1.2.2-28
+volume: "1"
+section: 1.2.2
+number: 28
+rating: M30
+pages: 21 to 27
+printing: V1 3rd ed.
+uses:
+  - TA22N8B797

@@ -1,0 +1,12 @@
+tag: TAG1QEH2Z5
+ref: 1.2.7-3
+kind: exercise
+title: Exercise 1.2.7-3
+volume: "1"
+section: 1.2.7
+number: 3
+rating: M21
+pages: 75 to 79
+printing: V1 3rd ed.
+uses:
+  - TAGR725SD7

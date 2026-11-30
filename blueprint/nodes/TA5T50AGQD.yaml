@@ -1,0 +1,12 @@
+tag: TA5T50AGQD
+ref: 7.2.2.2-478
+kind: exercise
+title: Exercise 7.2.2.2-478
+volume: 4B
+section: 7.2.2.2
+number: 478
+rating: "23"
+pages: 185 to 369
+printing: V4B 1st ed.
+uses:
+  - TAQ0HCKTQX

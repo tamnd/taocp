@@ -1,0 +1,13 @@
+tag: TAF23NB1V2
+ref: 5.3.4-46
+kind: exercise
+title: Exercise 5.3.4-46
+volume: "3"
+section: 5.3.4
+number: 46
+rating: "30"
+recommended: true
+pages: 224 to 247
+printing: V3 2nd ed.
+uses:
+  - TARVK7Z0HM

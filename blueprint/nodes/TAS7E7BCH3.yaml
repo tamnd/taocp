@@ -1,0 +1,12 @@
+tag: TAS7E7BCH3
+ref: 7.2.2-55
+kind: exercise
+title: Exercise 7.2.2-55
+volume: 4B
+section: 7.2.2
+number: 55
+rating: M30
+pages: 31 to 64
+printing: V4B 1st ed.
+uses:
+  - TA336WEF0P

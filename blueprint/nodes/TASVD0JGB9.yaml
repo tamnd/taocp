@@ -1,0 +1,12 @@
+tag: TASVD0JGB9
+ref: 7.1.2-66
+kind: exercise
+title: Exercise 7.1.2-66
+volume: 4A
+section: 7.1.2
+number: 66
+rating: "20"
+pages: 97 to 132
+printing: V4A 1st ed.
+uses:
+  - TA236RB9RB

@@ -1,0 +1,13 @@
+tag: TAFQDWG0AE
+ref: 7-140
+kind: exercise
+title: Exercise 7-140
+volume: 4A
+section: "7"
+number: 140
+rating: M30
+pages: i to 46
+printing: V4A 1st ed.
+uses:
+  - TA240021A1
+  - TATB4TT1QS

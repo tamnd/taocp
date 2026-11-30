@@ -1,0 +1,12 @@
+tag: TA3NM4J3BR
+ref: 1.2.8-41
+kind: exercise
+title: Exercise 1.2.8-41
+volume: "1"
+section: 1.2.8
+number: 41
+rating: M25
+pages: 80 to 86
+printing: V1 3rd ed.
+uses:
+  - TA76GT2437

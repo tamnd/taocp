@@ -1,0 +1,12 @@
+tag: TADX28KSN4
+ref: 1.2.2-5
+kind: exercise
+title: Exercise 1.2.2-5
+volume: "1"
+section: 1.2.2
+number: 5
+rating: "05"
+pages: 21 to 27
+printing: V1 3rd ed.
+uses:
+  - TA6FMM8TYB

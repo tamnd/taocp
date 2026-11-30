@@ -1,0 +1,13 @@
+tag: TA04YFPQDY
+ref: 7-64
+kind: exercise
+title: Exercise 7-64
+volume: 4A
+section: "7"
+number: 64
+rating: M21
+recommended: true
+pages: i to 46
+printing: V4A 1st ed.
+uses:
+  - TAWDQV5HM1

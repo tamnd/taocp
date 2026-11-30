@@ -1,0 +1,12 @@
+tag: TAJQ432H69
+ref: 6.4-77
+kind: exercise
+title: Exercise 6.4-77
+volume: "3"
+section: "6.4"
+number: 77
+rating: M22
+pages: 513 to 558
+printing: V3 2nd ed.
+uses:
+  - TADH06GN8Q

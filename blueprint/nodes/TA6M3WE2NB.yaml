@@ -1,0 +1,12 @@
+tag: TA6M3WE2NB
+ref: 4.5.3-35
+kind: exercise
+title: Exercise 4.5.3-35
+volume: "2"
+section: 4.5.3
+number: 35
+rating: HM41
+pages: 357 to 378
+printing: V2 3rd ed.
+uses:
+  - TA1F74NP8Z

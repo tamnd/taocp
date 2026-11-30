@@ -1,0 +1,12 @@
+tag: TANR2H36TV
+ref: 5.1.4-43
+kind: exercise
+title: Exercise 5.1.4-43
+volume: "3"
+section: 5.1.4
+number: 43
+rating: "35"
+pages: 49 to 75
+printing: V3 2nd ed.
+uses:
+  - TARVDH6PYT

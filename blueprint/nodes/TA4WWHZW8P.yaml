@@ -1,0 +1,13 @@
+tag: TA4WWHZW8P
+ref: 7.1.1-32
+kind: exercise
+title: Exercise 7.1.1-32
+volume: 4A
+section: 7.1.1
+number: 32
+rating: M29
+recommended: true
+pages: 47 to 96
+printing: V4A 1st ed.
+uses:
+  - TA6P2YYWCV

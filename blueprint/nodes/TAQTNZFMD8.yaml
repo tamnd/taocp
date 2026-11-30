@@ -1,0 +1,12 @@
+tag: TAQTNZFMD8
+ref: 7.1.4-267
+kind: exercise
+title: Exercise 7.1.4-267
+volume: 4A
+section: 7.1.4
+number: 267
+rating: HM32
+pages: 202 to 281
+printing: V4A 1st ed.
+uses:
+  - TAGJ72WZT8

@@ -1,0 +1,12 @@
+tag: TAZQE9C9YF
+ref: 3.3.4-16
+kind: exercise
+title: Exercise 3.3.4-16
+volume: "2"
+section: 3.3.4
+number: 16
+rating: M30
+pages: 93 to 118
+printing: V2 3rd ed.
+uses:
+  - TAHJJ18HQN

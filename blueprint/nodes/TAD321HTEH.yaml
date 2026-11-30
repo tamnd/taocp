@@ -1,0 +1,12 @@
+tag: TAD321HTEH
+ref: 6.4-45
+kind: exercise
+title: Exercise 6.4-45
+volume: "3"
+section: "6.4"
+number: 45
+rating: M43
+pages: 513 to 558
+printing: V3 2nd ed.
+uses:
+  - TA8TEW0QGV

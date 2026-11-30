@@ -1,0 +1,12 @@
+tag: TANWKXF9VY
+ref: 6.4-53
+kind: exercise
+title: Exercise 6.4-53
+volume: "3"
+section: "6.4"
+number: 53
+rating: HM20
+pages: 513 to 558
+printing: V3 2nd ed.
+uses:
+  - TAFRGB1VQ7

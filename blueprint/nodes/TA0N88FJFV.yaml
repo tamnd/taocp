@@ -1,0 +1,13 @@
+tag: TA0N88FJFV
+ref: 7.1.2-5
+kind: exercise
+title: Exercise 7.1.2-5
+volume: 4A
+section: 7.1.2
+number: 5
+rating: "21"
+recommended: true
+pages: 97 to 132
+printing: V4A 1st ed.
+uses:
+  - TAG5KABSXG

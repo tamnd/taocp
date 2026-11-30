@@ -1,0 +1,12 @@
+tag: TA2QMCVMPX
+ref: 7.1.4-37
+kind: exercise
+title: Exercise 7.1.4-37
+volume: 4A
+section: 7.1.4
+number: 37
+rating: M20
+pages: 202 to 281
+printing: V4A 1st ed.
+uses:
+  - TA0RMF30D0

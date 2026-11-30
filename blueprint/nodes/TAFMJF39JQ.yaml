@@ -1,0 +1,12 @@
+tag: TAFMJF39JQ
+ref: 1.2.6-34
+kind: exercise
+title: Exercise 1.2.6-34
+volume: "1"
+section: 1.2.6
+number: 34
+rating: M23
+pages: 53 to 74
+printing: V1 3rd ed.
+uses:
+  - TAC6E39R6A

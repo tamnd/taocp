@@ -1,0 +1,13 @@
+tag: TA5KD51GH8
+ref: 7.2.2-45
+kind: exercise
+title: Exercise 7.2.2-45
+volume: 4B
+section: 7.2.2
+number: 45
+rating: "28"
+recommended: true
+pages: 31 to 64
+printing: V4B 1st ed.
+uses:
+  - TA7D4MYHC3

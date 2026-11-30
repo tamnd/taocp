@@ -1,0 +1,12 @@
+tag: TAC48WT25H
+ref: 5.2.2-32
+kind: exercise
+title: Exercise 5.2.2-32
+volume: "3"
+section: 5.2.2
+number: 32
+rating: M10
+pages: 105 to 139
+printing: V3 2nd ed.
+uses:
+  - TAP7GAGXF9

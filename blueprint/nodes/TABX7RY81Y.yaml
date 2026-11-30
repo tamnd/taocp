@@ -1,0 +1,13 @@
+tag: TABX7RY81Y
+ref: 2.3-11
+kind: exercise
+title: Exercise 2.3-11
+volume: "1"
+section: "2.3"
+number: 11
+rating: HM32
+recommended: true
+pages: 309 to 318
+printing: V1 3rd ed.
+uses:
+  - TASB3QSWAQ

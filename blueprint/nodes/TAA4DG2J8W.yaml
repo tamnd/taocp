@@ -1,0 +1,12 @@
+tag: TAA4DG2J8W
+ref: 2.3-7
+kind: exercise
+title: Exercise 2.3-7
+volume: "1"
+section: "2.3"
+number: 7
+rating: "23"
+pages: 309 to 318
+printing: V1 3rd ed.
+uses:
+  - TAZC9E7Q7R

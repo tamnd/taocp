@@ -1,0 +1,13 @@
+tag: TAQAT71WRT
+ref: 7.1.4-239
+kind: exercise
+title: Exercise 7.1.4-239
+volume: 4A
+section: 7.1.4
+number: 239
+rating: "21"
+recommended: true
+pages: 202 to 281
+printing: V4A 1st ed.
+uses:
+  - TAX0SEP9X7

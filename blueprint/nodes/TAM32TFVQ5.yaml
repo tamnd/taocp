@@ -1,0 +1,14 @@
+tag: TAM32TFVQ5
+ref: 5.3.4-50
+kind: exercise
+title: Exercise 5.3.4-50
+volume: "3"
+section: 5.3.4
+number: 50
+rating: HM46
+pages: 224 to 247
+printing: V3 2nd ed.
+uses:
+  - TAHK5B0WC6
+flags:
+  - rating-check

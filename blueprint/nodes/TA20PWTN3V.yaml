@@ -1,0 +1,12 @@
+tag: TA20PWTN3V
+ref: 7.2.1.3-34
+kind: exercise
+title: Exercise 7.2.1.3-34
+volume: 4A
+section: 7.2.1.3
+number: 34
+rating: M32
+pages: 355 to 390
+printing: V4A 1st ed.
+uses:
+  - TARMNBB48E

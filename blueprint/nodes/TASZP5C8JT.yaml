@@ -1,0 +1,12 @@
+tag: TASZP5C8JT
+ref: 7.2.2.2-211
+kind: exercise
+title: Exercise 7.2.2.2-211
+volume: 4B
+section: 7.2.2.2
+number: 211
+rating: "30"
+pages: 185 to 369
+printing: V4B 1st ed.
+uses:
+  - TAY659HRXV

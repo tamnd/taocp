@@ -1,0 +1,12 @@
+tag: TA5KZG1EXB
+ref: 2.3.1-26
+kind: exercise
+title: Exercise 2.3.1-26
+volume: "1"
+section: 2.3.1
+number: 26
+rating: M24
+pages: 319 to 334
+printing: V1 3rd ed.
+uses:
+  - TAEMGYXP6D

@@ -1,0 +1,12 @@
+tag: TAJC54BEK0
+ref: 6.3-43
+kind: exercise
+title: Exercise 6.3-43
+volume: "3"
+section: "6.3"
+number: 43
+rating: HM42
+pages: 492 to 512
+printing: V3 2nd ed.
+uses:
+  - TABTRZJV2T

@@ -1,0 +1,12 @@
+tag: TAKDDE5FDX
+ref: 2.2.3-27
+kind: exercise
+title: Exercise 2.2.3-27
+volume: "1"
+section: 2.2.3
+number: 27
+rating: "25"
+pages: 255 to 272
+printing: V1 3rd ed.
+uses:
+  - TA2643BYMF

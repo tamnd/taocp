@@ -1,0 +1,13 @@
+tag: TATZ5B258Y
+ref: 3.3.3-25
+kind: exercise
+title: Exercise 3.3.3-25
+volume: "2"
+section: 3.3.3
+number: 25
+rating: M25
+pages: 81 to 92
+printing: V2 3rd ed.
+uses:
+  - TAAAQ02CGE
+  - TABHE80TP3

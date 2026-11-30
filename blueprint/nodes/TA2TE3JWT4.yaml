@@ -1,0 +1,12 @@
+tag: TA2TE3JWT4
+ref: 7.2.1.6-26
+kind: exercise
+title: Exercise 7.2.1.6-26
+volume: 4A
+section: 7.2.1.6
+number: 26
+rating: M31
+pages: 441 to 485
+printing: V4A 1st ed.
+uses:
+  - TAH48HV9E3

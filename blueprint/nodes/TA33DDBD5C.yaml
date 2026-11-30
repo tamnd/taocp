@@ -1,0 +1,13 @@
+tag: TA33DDBD5C
+ref: 5.3.4-33
+kind: exercise
+title: Exercise 5.3.4-33
+volume: "3"
+section: 5.3.4
+number: 33
+rating: M22
+recommended: true
+pages: 224 to 247
+printing: V3 2nd ed.
+uses:
+  - TAKE3P40GF

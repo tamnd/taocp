@@ -1,0 +1,14 @@
+tag: TA1RJSGXBN
+ref: 1.2.10-1
+kind: exercise
+title: Exercise 1.2.10-1
+volume: "1"
+section: 1.2.10
+number: 1
+rating: "10"
+pages: 97 to 107
+printing: V1 3rd ed.
+uses:
+  - TAS16HR5JE
+  - TA17B4ZV4M
+  - TA2D92P953

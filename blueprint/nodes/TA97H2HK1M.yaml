@@ -1,0 +1,12 @@
+tag: TA97H2HK1M
+ref: 7.2.2-59
+kind: exercise
+title: Exercise 7.2.2-59
+volume: 4B
+section: 7.2.2
+number: 59
+rating: "26"
+pages: 31 to 64
+printing: V4B 1st ed.
+uses:
+  - TASXKM21D1

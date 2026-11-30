@@ -1,0 +1,12 @@
+tag: TA8R1B5JJ7
+ref: 6.3-17
+kind: exercise
+title: Exercise 6.3-17
+volume: "3"
+section: "6.3"
+number: 17
+rating: M25
+pages: 492 to 512
+printing: V3 2nd ed.
+uses:
+  - TA01PVXXVG

@@ -1,0 +1,13 @@
+tag: TAX8G0V3EQ
+ref: 1.2.3-33
+kind: exercise
+title: Exercise 1.2.3-33
+volume: "1"
+section: 1.2.3
+number: 33
+rating: M30
+recommended: true
+pages: 28 to 38
+printing: V1 3rd ed.
+uses:
+  - TAD1102KX3

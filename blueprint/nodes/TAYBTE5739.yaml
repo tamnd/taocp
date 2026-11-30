@@ -1,0 +1,12 @@
+tag: TAYBTE5739
+ref: 7.2.2.2-358
+kind: exercise
+title: Exercise 7.2.2.2-358
+volume: 4B
+section: 7.2.2.2
+number: 358
+rating: M20
+pages: 185 to 369
+printing: V4B 1st ed.
+uses:
+  - TAST097G64

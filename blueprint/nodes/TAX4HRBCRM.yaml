@@ -1,0 +1,12 @@
+tag: TAX4HRBCRM
+ref: 7.1.4-194
+kind: exercise
+title: Exercise 7.1.4-194
+volume: 4A
+section: 7.1.4
+number: 194
+rating: M25
+pages: 202 to 281
+printing: V4A 1st ed.
+uses:
+  - TA057TP754

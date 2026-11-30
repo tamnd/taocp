@@ -1,0 +1,13 @@
+tag: TAY57BVBHT
+ref: 1.2.6-65
+kind: exercise
+title: Exercise 1.2.6-65
+volume: "1"
+section: 1.2.6
+number: 65
+rating: HM35
+pages: 53 to 74
+printing: V1 3rd ed.
+uses:
+  - TANT3EY8C6
+  - TA7NQT3SKN

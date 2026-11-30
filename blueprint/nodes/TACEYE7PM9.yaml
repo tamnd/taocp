@@ -1,0 +1,13 @@
+tag: TACEYE7PM9
+ref: 3.2.2-12
+kind: exercise
+title: Exercise 3.2.2-12
+volume: "2"
+section: 3.2.2
+number: 12
+rating: M28
+recommended: true
+pages: 27 to 40
+printing: V2 3rd ed.
+uses:
+  - TAAXRAJ8FR

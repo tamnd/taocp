@@ -1,0 +1,12 @@
+tag: TA9KSJ7CVM
+ref: 2.3.4.5-10
+kind: exercise
+title: Exercise 2.3.4.5-10
+volume: "1"
+section: 2.3.4.5
+number: 10
+rating: M26
+pages: 399 to 406
+printing: V1 3rd ed.
+uses:
+  - TAJSPSY2NF

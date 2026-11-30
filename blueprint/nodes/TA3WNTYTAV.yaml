@@ -1,0 +1,13 @@
+tag: TA3WNTYTAV
+ref: 5.2-13
+kind: exercise
+title: Exercise 5.2-13
+volume: "3"
+section: "5.2"
+number: 13
+rating: "27"
+recommended: true
+pages: 76 to 81
+printing: V3 2nd ed.
+uses:
+  - TANQFMX4AQ

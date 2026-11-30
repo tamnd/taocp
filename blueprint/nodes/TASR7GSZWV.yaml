@@ -1,0 +1,12 @@
+tag: TASR7GSZWV
+ref: 4.7-16
+kind: exercise
+title: Exercise 4.7-16
+volume: "2"
+section: "4.7"
+number: 16
+rating: HM21
+pages: 525 to 537
+printing: V2 3rd ed.
+uses:
+  - TA13BZHBQ2

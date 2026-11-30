@@ -1,0 +1,14 @@
+tag: TA8R4QTA46
+ref: 7.2.1.1-53
+kind: exercise
+title: Exercise 7.2.1.1-53
+volume: 4A
+section: 7.2.1.1
+number: 53
+rating: M46
+pages: 281 to 321
+printing: V4A 1st ed.
+uses:
+  - TAD47GCMQ8
+flags:
+  - rating-check

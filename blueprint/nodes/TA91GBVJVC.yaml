@@ -1,0 +1,13 @@
+tag: TA91GBVJVC
+ref: 3.2.1.1-9
+kind: exercise
+title: Exercise 3.2.1.1-9
+volume: "2"
+section: 3.2.1.1
+number: 9
+rating: M25
+recommended: true
+pages: 12 to 16
+printing: V2 3rd ed.
+uses:
+  - TAMG16DT07

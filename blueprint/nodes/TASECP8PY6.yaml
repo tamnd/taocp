@@ -1,0 +1,12 @@
+tag: TASECP8PY6
+ref: 1.2.4-25
+kind: exercise
+title: Exercise 1.2.4-25
+volume: "1"
+section: 1.2.4
+number: 25
+rating: M02
+pages: 39 to 44
+printing: V1 3rd ed.
+uses:
+  - TA7ZYT4MF2

@@ -1,0 +1,12 @@
+tag: TAED9MAX96
+ref: 6.4-30
+kind: exercise
+title: Exercise 6.4-30
+volume: "3"
+section: "6.4"
+number: 30
+rating: M38
+pages: 513 to 558
+printing: V3 2nd ed.
+uses:
+  - TAE70M84VQ

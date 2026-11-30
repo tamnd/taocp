@@ -1,0 +1,13 @@
+tag: TA9EGE6HGQ
+ref: 4.6.1-26
+kind: exercise
+title: Exercise 4.6.1-26
+volume: "2"
+section: 4.6.1
+number: 26
+rating: M26
+recommended: true
+pages: 421 to 438
+printing: V2 3rd ed.
+uses:
+  - TAJAB95Y45

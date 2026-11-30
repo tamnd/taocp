@@ -1,0 +1,12 @@
+tag: TATQ230DQS
+ref: 7.2.1.6-109
+kind: exercise
+title: Exercise 7.2.1.6-109
+volume: 4A
+section: 7.2.1.6
+number: 109
+rating: M46
+pages: 441 to 485
+printing: V4A 1st ed.
+flags:
+  - rating-check

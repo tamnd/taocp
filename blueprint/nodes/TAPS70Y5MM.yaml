@@ -1,0 +1,12 @@
+tag: TAPS70Y5MM
+ref: 7.2.1.1-97
+kind: exercise
+title: Exercise 7.2.1.1-97
+volume: 4A
+section: 7.2.1.1
+number: 97
+rating: M29
+pages: 281 to 321
+printing: V4A 1st ed.
+uses:
+  - TASX93V2HM

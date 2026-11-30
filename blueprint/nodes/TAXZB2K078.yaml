@@ -1,0 +1,12 @@
+tag: TAXZB2K078
+ref: 1.2.3-10
+kind: exercise
+title: Exercise 1.2.3-10
+volume: "1"
+section: 1.2.3
+number: 10
+rating: "05"
+pages: 28 to 38
+printing: V1 3rd ed.
+uses:
+  - TA1ZHGJJ22

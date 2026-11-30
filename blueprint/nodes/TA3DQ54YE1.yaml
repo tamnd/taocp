@@ -1,0 +1,13 @@
+tag: TA3DQ54YE1
+ref: 1.2.5-14
+kind: exercise
+title: Exercise 1.2.5-14
+volume: "1"
+section: 1.2.5
+number: 14
+rating: M28
+recommended: true
+pages: 45 to 52
+printing: V1 3rd ed.
+uses:
+  - TAV9ZWQVNR

@@ -1,0 +1,14 @@
+tag: TAM5VZ73BB
+ref: 3.1-19
+kind: exercise
+title: Exercise 3.1-19
+volume: "2"
+section: "3.1"
+number: 19
+rating: HM47
+pages: 1 to 9
+printing: V2 3rd ed.
+uses:
+  - TAFYDAQEHN
+flags:
+  - rating-check

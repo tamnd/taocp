@@ -1,0 +1,12 @@
+tag: TA79AQ1PJC
+ref: 7.1.2-59
+kind: exercise
+title: Exercise 7.1.2-59
+volume: 4A
+section: 7.1.2
+number: 59
+rating: "29"
+pages: 97 to 132
+printing: V4A 1st ed.
+uses:
+  - TA3XYDT2XQ

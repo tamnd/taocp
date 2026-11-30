@@ -1,0 +1,12 @@
+tag: TA9FEPBV34
+ref: 7-15
+kind: exercise
+title: Exercise 7-15
+volume: 4A
+section: "7"
+number: 15
+rating: "50"
+pages: i to 46
+printing: V4A 1st ed.
+flags:
+  - rating-check

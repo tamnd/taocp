@@ -1,0 +1,14 @@
+tag: TAQ3HSNT61
+ref: 7.1.4-36
+kind: exercise
+title: Exercise 7.1.4-36
+volume: 4A
+section: 7.1.4
+number: 36
+rating: "25"
+pages: 202 to 281
+printing: V4A 1st ed.
+uses:
+  - TA6WWDQW99
+  - TAA1453QFV
+  - TAJ7QGESA8

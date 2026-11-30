@@ -1,0 +1,12 @@
+tag: TA8EYP428E
+ref: 5.2.1-16
+kind: exercise
+title: Exercise 5.2.1-16
+volume: "3"
+section: 5.2.1
+number: 16
+rating_raw: M2
+pages: 82 to 104
+printing: V3 2nd ed.
+flags:
+  - rating-check

@@ -1,0 +1,12 @@
+tag: TAF7N4CEP6
+ref: 7.1.4-171
+kind: exercise
+title: Exercise 7.1.4-171
+volume: 4A
+section: 7.1.4
+number: 171
+rating: M26
+pages: 202 to 281
+printing: V4A 1st ed.
+uses:
+  - TASK0B50CM

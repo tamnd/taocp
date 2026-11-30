@@ -1,0 +1,13 @@
+tag: TA5N92J9YE
+ref: 5.4.7-3
+kind: exercise
+title: Exercise 5.4.7-3
+volume: "3"
+section: 5.4.7
+number: 3
+rating: M35
+pages: 343 to 348
+printing: V3 2nd ed.
+uses:
+  - TA8GNXSZMW
+  - TAHEW5H18H

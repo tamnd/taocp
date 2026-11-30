@@ -1,0 +1,12 @@
+tag: TAB6GYW69Z
+ref: 6.3-38
+kind: exercise
+title: Exercise 6.3-38
+volume: "3"
+section: "6.3"
+number: 38
+rating: M40
+pages: 492 to 512
+printing: V3 2nd ed.
+uses:
+  - TA6YSC691D

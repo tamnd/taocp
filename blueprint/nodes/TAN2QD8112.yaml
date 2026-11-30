@@ -1,0 +1,12 @@
+tag: TAN2QD8112
+ref: 1.2.3-43
+kind: exercise
+title: Exercise 1.2.3-43
+volume: "1"
+section: 1.2.3
+number: 43
+rating: M24
+pages: 28 to 38
+printing: V1 3rd ed.
+uses:
+  - TAX8G0V3EQ

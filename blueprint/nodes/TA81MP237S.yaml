@@ -1,0 +1,12 @@
+tag: TA81MP237S
+ref: 5.2.3-26
+kind: exercise
+title: Exercise 5.2.3-26
+volume: "3"
+section: 5.2.3
+number: 26
+rating: M30
+pages: 140 to 158
+printing: V3 2nd ed.
+uses:
+  - TAH7GXZSZ3

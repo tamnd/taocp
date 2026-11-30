@@ -1,0 +1,12 @@
+tag: TANK0X1XKY
+ref: 6.5-13
+kind: exercise
+title: Exercise 6.5-13
+volume: "3"
+section: "6.5"
+number: 13
+rating: M25
+pages: 559 to 583
+printing: V3 2nd ed.
+uses:
+  - TAG4AEM92H

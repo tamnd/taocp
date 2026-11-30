@@ -1,0 +1,12 @@
+tag: TAKE3P40GF
+ref: 5.3.4-31
+kind: exercise
+title: Exercise 5.3.4-31
+volume: "3"
+section: 5.3.4
+number: 31
+rating: M24
+pages: 224 to 247
+printing: V3 2nd ed.
+uses:
+  - TAGCE3JF48

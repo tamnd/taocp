@@ -1,0 +1,13 @@
+tag: TABEKMP1PR
+ref: 3.3.2-10
+kind: exercise
+title: Exercise 3.3.2-10
+volume: "2"
+section: 3.3.2
+number: 10
+rating: M23
+pages: 61 to 80
+printing: V2 3rd ed.
+uses:
+  - TA151VEKF4
+  - TA8DYBH3Q6

@@ -1,0 +1,12 @@
+tag: TA3BFM6TR4
+ref: 7.2.1.6-30
+kind: exercise
+title: Exercise 7.2.1.6-30
+volume: 4A
+section: 7.2.1.6
+number: 30
+rating: M26
+pages: 441 to 485
+printing: V4A 1st ed.
+uses:
+  - TATXX8ZQRF

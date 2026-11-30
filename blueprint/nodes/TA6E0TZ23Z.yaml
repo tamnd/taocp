@@ -1,0 +1,14 @@
+tag: TA6E0TZ23Z
+ref: 2.2.3-25
+kind: exercise
+title: Exercise 2.2.3-25
+volume: "1"
+section: 2.2.3
+number: 25
+rating: "47"
+pages: 255 to 272
+printing: V1 3rd ed.
+uses:
+  - TAB9GAEZ5C
+flags:
+  - rating-check

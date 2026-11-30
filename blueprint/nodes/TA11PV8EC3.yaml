@@ -1,0 +1,12 @@
+tag: TA11PV8EC3
+ref: 4.6.3-8
+kind: exercise
+title: Exercise 4.6.3-8
+volume: "2"
+section: 4.6.3
+number: 8
+rating: M21
+pages: 461 to 484
+printing: V2 3rd ed.
+uses:
+  - TANHG820JP

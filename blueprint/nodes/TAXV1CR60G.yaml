@@ -1,0 +1,12 @@
+tag: TAXV1CR60G
+ref: 7.1.3-86
+kind: exercise
+title: Exercise 7.1.3-86
+volume: 4A
+section: 7.1.3
+number: 86
+rating: M27
+pages: 133 to 202
+printing: V4A 1st ed.
+uses:
+  - TADNYHSEX7

@@ -1,0 +1,12 @@
+tag: TAGWKXCB6C
+ref: 1.2.6-4
+kind: exercise
+title: Exercise 1.2.6-4
+volume: "1"
+section: 1.2.6
+number: 4
+rating: "10"
+pages: 53 to 74
+printing: V1 3rd ed.
+uses:
+  - TA02KFZK27

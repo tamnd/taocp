@@ -1,0 +1,13 @@
+tag: TARD1TRXCF
+ref: 7.2.1.3-50
+kind: exercise
+title: Exercise 7.2.1.3-50
+volume: 4A
+section: 7.2.1.3
+number: 50
+rating: HM25
+recommended: true
+pages: 355 to 390
+printing: V4A 1st ed.
+uses:
+  - TA7KS6BRVD

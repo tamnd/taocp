@@ -1,0 +1,12 @@
+tag: TAPXWT3AXJ
+ref: 4.6.3-31
+kind: exercise
+title: Exercise 4.6.3-31
+volume: "2"
+section: 4.6.3
+number: 31
+rating: M46
+pages: 461 to 484
+printing: V2 3rd ed.
+flags:
+  - rating-check

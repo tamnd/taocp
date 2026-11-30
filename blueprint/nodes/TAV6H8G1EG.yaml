@@ -1,0 +1,12 @@
+tag: TAV6H8G1EG
+ref: 1.2.6-45
+kind: exercise
+title: Exercise 1.2.6-45
+volume: "1"
+section: 1.2.6
+number: 45
+rating: HM21
+pages: 53 to 74
+printing: V1 3rd ed.
+uses:
+  - TAB42JETD9

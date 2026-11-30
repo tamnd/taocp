@@ -1,0 +1,12 @@
+tag: TAEDK2KYZA
+ref: MPR-28
+kind: exercise
+title: Exercise MPR-28
+volume: 4B
+section: MPR
+number: 28
+rating: HM28
+pages: i to 30
+printing: V4B 1st ed.
+uses:
+  - TAJSTT5QMB

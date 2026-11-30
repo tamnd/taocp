@@ -1,0 +1,13 @@
+tag: TA6YSC691D
+ref: 6.3-37
+kind: exercise
+title: Exercise 6.3-37
+volume: "3"
+section: "6.3"
+number: 37
+rating: M22
+recommended: true
+pages: 492 to 512
+printing: V3 2nd ed.
+uses:
+  - TA8WHC0QC0

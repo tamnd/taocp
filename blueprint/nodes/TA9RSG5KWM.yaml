@@ -1,0 +1,12 @@
+tag: TA9RSG5KWM
+ref: 5.4.4-21
+kind: exercise
+title: Exercise 5.4.4-21
+volume: "3"
+section: 5.4.4
+number: 21
+rating: "18"
+pages: 299 to 310
+printing: V3 2nd ed.
+uses:
+  - TA08QE0C2H

@@ -1,0 +1,12 @@
+tag: TANCRWPC3G
+ref: 2.3.4.4-28
+kind: exercise
+title: Exercise 2.3.4.4-28
+volume: "1"
+section: 2.3.4.4
+number: 28
+rating: M22
+pages: 387 to 398
+printing: V1 3rd ed.
+uses:
+  - TAH9NY8XVA

@@ -1,0 +1,13 @@
+tag: TAMSQ54RRG
+ref: 5.2.4-23
+kind: exercise
+title: Exercise 5.2.4-23
+volume: "3"
+section: 5.2.4
+number: 23
+rating: M30
+pages: 159 to 170
+printing: V3 2nd ed.
+uses:
+  - TA9C2P1XM0
+  - TAA14EYMBP

@@ -1,0 +1,12 @@
+tag: TA9R52Q1K5
+ref: 7.1.4-93
+kind: exercise
+title: Exercise 7.1.4-93
+volume: 4A
+section: 7.1.4
+number: 93
+rating: "36"
+pages: 202 to 281
+printing: V4A 1st ed.
+uses:
+  - TA2JQGT21H

@@ -1,0 +1,13 @@
+tag: TAVCJD62GX
+ref: 4.6.2-40
+kind: exercise
+title: Exercise 4.6.2-40
+volume: "2"
+section: 4.6.2
+number: 40
+rating: M20
+recommended: true
+pages: 439 to 460
+printing: V2 3rd ed.
+uses:
+  - TAW1RCX8K3

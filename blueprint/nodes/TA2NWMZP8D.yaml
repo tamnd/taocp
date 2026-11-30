@@ -1,0 +1,13 @@
+tag: TA2NWMZP8D
+ref: 7.1.1-122
+kind: exercise
+title: Exercise 7.1.1-122
+volume: 4A
+section: 7.1.1
+number: 122
+rating: M25
+pages: 47 to 96
+printing: V4A 1st ed.
+uses:
+  - TA1GBBWH5R
+  - TAF7NWM1J8

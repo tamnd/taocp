@@ -1,0 +1,13 @@
+tag: TAMD8GP9NB
+ref: 7.2.1.5-56
+kind: exercise
+title: Exercise 7.2.1.5-56
+volume: 4A
+section: 7.2.1.5
+number: 56
+rating: HM26
+recommended: true
+pages: 415 to 440
+printing: V4A 1st ed.
+uses:
+  - TA7DBCQJTN

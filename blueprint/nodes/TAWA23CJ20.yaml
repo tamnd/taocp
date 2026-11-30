@@ -1,0 +1,12 @@
+tag: TAWA23CJ20
+ref: 7.2.1.3-30
+kind: exercise
+title: Exercise 7.2.1.3-30
+volume: 4A
+section: 7.2.1.3
+number: 30
+rating: M32
+pages: 355 to 390
+printing: V4A 1st ed.
+uses:
+  - TAEAG145RM

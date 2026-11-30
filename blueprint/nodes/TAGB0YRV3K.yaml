@@ -1,0 +1,12 @@
+tag: TAGB0YRV3K
+ref: 1.2.6-50
+kind: exercise
+title: Exercise 1.2.6-50
+volume: "1"
+section: 1.2.6
+number: 50
+rating: M20
+pages: 53 to 74
+printing: V1 3rd ed.
+uses:
+  - TAC6E39R6A

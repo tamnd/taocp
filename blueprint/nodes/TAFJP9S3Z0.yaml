@@ -1,0 +1,12 @@
+tag: TAFJP9S3Z0
+ref: 1.2.6-32
+kind: exercise
+title: Exercise 1.2.6-32
+volume: "1"
+section: 1.2.6
+number: 32
+rating: M20
+pages: 53 to 74
+printing: V1 3rd ed.
+uses:
+  - TAHQZSJ0KG

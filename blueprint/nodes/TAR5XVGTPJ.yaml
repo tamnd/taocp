@@ -1,0 +1,12 @@
+tag: TAR5XVGTPJ
+ref: 7.1.2-78
+kind: exercise
+title: Exercise 7.1.2-78
+volume: 4A
+section: 7.1.2
+number: 78
+rating: "26"
+pages: 97 to 132
+printing: V4A 1st ed.
+uses:
+  - TAB19JDZ72

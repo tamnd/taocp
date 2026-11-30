@@ -1,0 +1,12 @@
+tag: TAVQH86YGF
+ref: 1.2.7-9
+kind: exercise
+title: Exercise 1.2.7-9
+volume: "1"
+section: 1.2.7
+number: 9
+rating: M18
+pages: 75 to 79
+printing: V1 3rd ed.
+uses:
+  - TA179D7MH2

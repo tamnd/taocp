@@ -1,0 +1,12 @@
+tag: TAA3R14NRS
+ref: 2.5-32
+kind: exercise
+title: Exercise 2.5-32
+volume: "1"
+section: "2.5"
+number: 32
+rating: HM46
+pages: 435 to 456
+printing: V1 3rd ed.
+flags:
+  - rating-check

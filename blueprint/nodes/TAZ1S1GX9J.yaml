@@ -1,0 +1,13 @@
+tag: TAZ1S1GX9J
+ref: 7.2.1.4-56
+kind: exercise
+title: Exercise 7.2.1.4-56
+volume: 4A
+section: 7.2.1.4
+number: 56
+rating: M32
+recommended: true
+pages: 390 to 415
+printing: V4A 1st ed.
+uses:
+  - TAG4C65APS

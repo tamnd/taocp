@@ -1,0 +1,12 @@
+tag: TANE7HJX8W
+ref: 3.4.2-6
+kind: exercise
+title: Exercise 3.4.2-6
+volume: "2"
+section: 3.4.2
+number: 6
+rating: M24
+pages: 143 to 149
+printing: V2 3rd ed.
+uses:
+  - TA3CFG9RQ1

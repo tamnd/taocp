@@ -1,0 +1,12 @@
+tag: TA5NNJC96J
+ref: 1.2.4-21
+kind: exercise
+title: Exercise 1.2.4-21
+volume: "1"
+section: 1.2.4
+number: 21
+rating: M22
+pages: 39 to 44
+printing: V1 3rd ed.
+uses:
+  - TA41DVRFE8

@@ -1,0 +1,12 @@
+tag: TACSJ1PQ36
+ref: MPR-106
+kind: exercise
+title: Exercise MPR-106
+volume: 4B
+section: MPR
+number: 106
+rating: M25
+pages: i to 30
+printing: V4B 1st ed.
+uses:
+  - TAMR1MF76Y

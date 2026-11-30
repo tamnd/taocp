@@ -1,0 +1,13 @@
+tag: TAFT7G3ZX4
+ref: 2.2.2-5
+kind: exercise
+title: Exercise 2.2.2-5
+volume: "1"
+section: 2.2.2
+number: 5
+rating: "35"
+pages: 245 to 254
+printing: V1 3rd ed.
+uses:
+  - TA1N1ESBWW
+  - TAZ1BE69PQ

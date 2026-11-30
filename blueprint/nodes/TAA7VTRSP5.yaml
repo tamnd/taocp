@@ -1,0 +1,12 @@
+tag: TAA7VTRSP5
+ref: 4.6.4-32
+kind: exercise
+title: Exercise 4.6.4-32
+volume: "2"
+section: 4.6.4
+number: 32
+rating_raw: M2
+pages: 485 to 524
+printing: V2 3rd ed.
+flags:
+  - rating-check

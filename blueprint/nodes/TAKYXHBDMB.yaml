@@ -1,0 +1,12 @@
+tag: TAKYXHBDMB
+ref: 6.4-60
+kind: exercise
+title: Exercise 6.4-60
+volume: "3"
+section: "6.4"
+number: 60
+rating: M47
+pages: 513 to 558
+printing: V3 2nd ed.
+flags:
+  - rating-check

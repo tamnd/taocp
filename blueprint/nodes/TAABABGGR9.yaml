@@ -1,0 +1,12 @@
+tag: TAABABGGR9
+ref: 7.2.2.1-37
+kind: exercise
+title: Exercise 7.2.2.1-37
+volume: 4B
+section: 7.2.2.1
+number: 37
+rating: M46
+pages: 65 to 184
+printing: V4B 1st ed.
+flags:
+  - rating-check

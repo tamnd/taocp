@@ -1,0 +1,12 @@
+tag: TAZEXJJPSC
+ref: 7.2.1.6-47
+kind: exercise
+title: Exercise 7.2.1.6-47
+volume: 4A
+section: 7.2.1.6
+number: 47
+rating: M27
+pages: 441 to 485
+printing: V4A 1st ed.
+uses:
+  - TAM4F4YZ8Q

@@ -1,0 +1,13 @@
+tag: TAMZN8X0Z2
+ref: 4.2.4-14
+kind: exercise
+title: Exercise 4.2.4-14
+volume: "2"
+section: 4.2.4
+number: 14
+rating: HM30
+recommended: true
+pages: 253 to 264
+printing: V2 3rd ed.
+uses:
+  - TAW4P08KVF

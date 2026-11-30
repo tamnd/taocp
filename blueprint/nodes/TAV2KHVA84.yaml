@@ -1,0 +1,12 @@
+tag: TAV2KHVA84
+ref: 7.2.2.2-437
+kind: exercise
+title: Exercise 7.2.2.2-437
+volume: 4B
+section: 7.2.2.2
+number: 437
+rating: M21
+pages: 185 to 369
+printing: V4B 1st ed.
+uses:
+  - TA73T2DV88

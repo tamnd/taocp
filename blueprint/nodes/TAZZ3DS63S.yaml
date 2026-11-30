@@ -1,0 +1,12 @@
+tag: TAZZ3DS63S
+ref: 2.2.2-11
+kind: exercise
+title: Exercise 2.2.2-11
+volume: "1"
+section: 2.2.2
+number: 11
+rating: M30
+pages: 245 to 254
+printing: V1 3rd ed.
+uses:
+  - TAWPWWRR9H

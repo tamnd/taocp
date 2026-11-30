@@ -1,0 +1,13 @@
+tag: TAD16C4DK3
+ref: 7.2.2.1-126
+kind: exercise
+title: Exercise 7.2.2.1-126
+volume: 4B
+section: 7.2.2.1
+number: 126
+rating: "29"
+pages: 65 to 184
+printing: V4B 1st ed.
+uses:
+  - TA3G9G4ZR1
+  - TAS00BTZX3

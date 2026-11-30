@@ -1,0 +1,12 @@
+tag: TA09Y3YQ6H
+ref: 6.2.2-33
+kind: exercise
+title: Exercise 6.2.2-33
+volume: "3"
+section: 6.2.2
+number: 33
+rating_raw: M1
+pages: 430 to 458
+printing: V3 2nd ed.
+flags:
+  - rating-check

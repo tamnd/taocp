@@ -1,0 +1,13 @@
+tag: TAJNVVP3NF
+ref: 3.3.2-27
+kind: exercise
+title: Exercise 3.3.2-27
+volume: "2"
+section: 3.3.2
+number: 27
+rating: HM26
+recommended: true
+pages: 61 to 80
+printing: V2 3rd ed.
+uses:
+  - TANSD1H7BD

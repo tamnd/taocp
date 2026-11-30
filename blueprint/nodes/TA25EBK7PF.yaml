@@ -1,0 +1,12 @@
+tag: TA25EBK7PF
+ref: 2.5-34
+kind: exercise
+title: Exercise 2.5-34
+volume: "1"
+section: "2.5"
+number: 34
+rating: "29"
+pages: 435 to 456
+printing: V1 3rd ed.
+uses:
+  - TA3YHR71KV

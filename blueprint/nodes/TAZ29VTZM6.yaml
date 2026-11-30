@@ -1,0 +1,12 @@
+tag: TAZ29VTZM6
+ref: 7.2.1.6-117
+kind: exercise
+title: Exercise 7.2.1.6-117
+volume: 4A
+section: 7.2.1.6
+number: 117
+rating: "21"
+pages: 441 to 485
+printing: V4A 1st ed.
+uses:
+  - TAWGXHF8PY

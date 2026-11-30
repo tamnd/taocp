@@ -1,0 +1,12 @@
+tag: TA5T49PK1E
+ref: 5.2.2-29
+kind: exercise
+title: Exercise 5.2.2-29
+volume: "3"
+section: 5.2.2
+number: 29
+rating: HM40
+pages: 105 to 139
+printing: V3 2nd ed.
+uses:
+  - TASX3NG2W3

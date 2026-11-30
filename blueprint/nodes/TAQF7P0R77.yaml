@@ -1,0 +1,12 @@
+tag: TAQF7P0R77
+ref: MPR-38
+kind: exercise
+title: Exercise MPR-38
+volume: 4B
+section: MPR
+number: 38
+rating: M26
+pages: i to 30
+printing: V4B 1st ed.
+uses:
+  - TA1KE3WWMN

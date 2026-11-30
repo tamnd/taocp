@@ -1,0 +1,15 @@
+tag: TAHWEAB6TH
+ref: 4.7-21
+kind: exercise
+title: Exercise 4.7-21
+volume: "2"
+section: "4.7"
+number: 21
+rating: HM27
+recommended: true
+pages: 525 to 537
+printing: V2 3rd ed.
+uses:
+  - TA04QHBYA2
+  - TAT1JHV93G
+  - TA2CK985V6

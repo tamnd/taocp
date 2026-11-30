@@ -1,0 +1,12 @@
+tag: TA2EDPDJZQ
+ref: MPR-99
+kind: exercise
+title: Exercise MPR-99
+volume: 4B
+section: MPR
+number: 99
+rating: HM30
+pages: i to 30
+printing: V4B 1st ed.
+uses:
+  - TAHGBP2FC8

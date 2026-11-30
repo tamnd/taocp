@@ -1,0 +1,13 @@
+tag: TA4C1V3ESS
+ref: 7.2.2.1-412
+kind: exercise
+title: Exercise 7.2.2.1-412
+volume: 4B
+section: 7.2.2.1
+number: 412
+rating: "22"
+recommended: true
+pages: 65 to 184
+printing: V4B 1st ed.
+uses:
+  - TA8WQZ70FM

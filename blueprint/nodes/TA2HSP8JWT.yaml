@@ -1,0 +1,12 @@
+tag: TA2HSP8JWT
+ref: 5.4.2-31
+kind: exercise
+title: Exercise 5.4.2-31
+volume: "3"
+section: 5.4.2
+number: 31
+rating: M22
+pages: 267 to 287
+printing: V3 2nd ed.
+uses:
+  - TAQ2AK20PW

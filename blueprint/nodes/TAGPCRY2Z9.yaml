@@ -1,0 +1,12 @@
+tag: TAGPCRY2Z9
+ref: 1.2.5-18
+kind: exercise
+title: Exercise 1.2.5-18
+volume: "1"
+section: 1.2.5
+number: 18
+rating: M20
+pages: 45 to 52
+printing: V1 3rd ed.
+uses:
+  - TAN6XMDQ7Y

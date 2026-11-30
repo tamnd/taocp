@@ -1,0 +1,12 @@
+tag: TAQ3E9482D
+ref: 1.2.9-7
+kind: exercise
+title: Exercise 1.2.9-7
+volume: "1"
+section: 1.2.9
+number: 7
+rating: M15
+pages: 87 to 96
+printing: V1 3rd ed.
+uses:
+  - TAYSX7K3S7
