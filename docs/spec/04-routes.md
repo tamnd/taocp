@@ -172,11 +172,11 @@ Target T is Section 1.2, Mathematical Preliminaries, complete:
 - every definition of 1.2 is in `TAOCP/Notation` or the library, with a bridge to Mathlib when Mathlib has it;
 - every numbered equation of 1.2 that claims something is `proved`;
 - Algorithm 1.2.1E and Algorithm 1.2.10M are `proved`, with counts and the mean and variance of 1.2.10;
-- each of the 374 exercises of 1.2 is `proved`, `refuted`, `open` or `informal`, with every `informal` class signed by two people.
+- each of the 387 exercises of 1.2 is `proved`, `refuted`, `open` or `informal`, with every `informal` class signed by two people.
 
 Why Section 1.2:
 1. Every later section uses it. Nothing in the book can be done well before it.
-2. It has the largest exercise count of any first-level section of Volume 1 (374 of 861), across all kinds K1 to K9. So it tests the classification and the fidelity battery on a real mix.
+2. It has the largest exercise count of any first-level section of Volume 1 (387 of 874), across all kinds K1 to K9. So it tests the classification and the fidelity battery on a real mix.
 3. Its mathematics is in Mathlib or close to it. The cost per exercise measured on it (S2) is a fair base for the plan of the rest.
 4. It needs R4 for its HM exercises. So Target T also forces the asymptotic toolkit early, which the later volumes need.
 

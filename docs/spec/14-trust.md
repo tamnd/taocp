@@ -13,7 +13,7 @@ This document is the trust report that the site shows at `/trust/`, in the form 
 |---|---|---|---|
 | Q0 | Is the source the one that the site describes? | the site build records the commits of `tamnd/taocp-lean` and `tamnd/taocp` and the printing pins of 07.3; `taocp site check` refuses a mismatch | CI |
 | Q1 | Does it build? | `lake build` of `TAOCP` at the pinned toolchain from a clean cache on a project machine | `trust` workflow (09.7) |
-| Q2 | Which axioms does each solution use? | `#print axioms` and the constant walk of `taocp index`: `propext`, `Classical.choice`, `Quot.sound` for `proved`; plus `Lean.ofReduceBool` or `Lean.trustCompiler` for `proved-native`, and only in files of `manifests/native.yaml` | `build` and `trust` workflows |
+| Q2 | Which axioms does each solution use? | `#print axioms` and the constant walk of `taocp index`: `propext`, `Classical.choice`, `Quot.sound` for `proved`; plus `Lean.ofReduceBool`, `Lean.trustCompiler` or an auxiliary axiom of `native_decide` for `proved-native`, and only in files of `manifests/native.yaml` | `build` and `trust` workflows |
 | Q3 | Do two more kernels accept it? | `lean4checker --fresh`, then the replay in lean4lean and nanoda by `lake comparator --paranoid`; native proofs cannot be replayed, so Q9 replaces Q3 for them | `trust` workflow, weekly |
 | Q4 | Does each solution prove the pinned statement? | `lake comparator` against `Problems/` and `Open/` with the hash manifests (09.6) | `trust` workflow |
 | Q5 | Does the statement say what the book says? | the fidelity battery F1 to F7 (06.6), with the F6 signatures | `records/fidelity.json` |

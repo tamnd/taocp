@@ -32,7 +32,7 @@ The templates, the CSS and the search start as a copy of the `site/` package of 
 
 The home page has three parts:
 - **The project in one paragraph.** Every theorem, algorithm, program and exercise of TAOCP, stated in Lean and checked by the Lean kernel; and a handbook that teaches it.
-- **One status line, computed from the records.** For example: "exercises: N of 5,359 stated faithfully, P proved, R refuted, O open, I informal; theorems and algorithms: T of U proved; Section 1.2: complete".
+- **One status line, computed from the records.** For example: "exercises: N of 5,372 stated faithfully, P proved, R refuted, O open, I informal; theorems and algorithms: T of U proved; Section 1.2: complete".
 - **Doors**:
 
 | Door | For | Goes to |

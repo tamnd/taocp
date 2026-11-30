@@ -16,8 +16,8 @@ Five repositories:
 - `tamnd/taocp-handbook`: *The TAOCP Handbook*. It has nine prerequisite volumes (P0 to P8, about 3,600 pages), nine companion volumes (C1 to C9, about 4,500 pages) and five Solutions volumes (X1 to X5, about 5,300 pages).
 
 Together they work toward six levels (02.3):
-- G1: map and state the whole book (5,359 exercises, the algorithms, programs, theorems and claimed equations), with each statement through the fidelity battery;
-- G2: the pilots, Section 1.2 (374 exercises) and Section 7.1.3, complete, with the MIX machine and its program logic;
+- G1: map and state the whole book (5,372 exercises, the algorithms, programs, theorems and claimed equations), with each statement through the fidelity battery;
+- G2: the pilots, Section 1.2 (387 exercises) and Section 7.1.3, complete, with the MIX machine and its program logic;
 - G3: every theorem and algorithm proved with its cost;
 - G4: every exercise with an answer proved or refuted, and the Solutions volumes released;
 - G5: a research problem of the book solved, as a bet;
@@ -82,7 +82,7 @@ About 127 exercises are rated 46 to 50. Some are still open, and no plan can pro
 4. **Knuth's step format is the faithful form of an algorithm.** `TAOCP.Algorithm.CompMethod` and the `knuth_algorithm` elaborator state each algorithm as Knuth writes it, with its step counts. A clean functional version is a second form with a refinement theorem (06.2).
 5. **Both machines, MIX first.** MIX has the byte size as a parameter ($64 \le b \le 100$), so no proof depends on one byte size. MMIX is written on `BitVec 64` from the published specification, never from MMIXware, whose licence forbids changed copies. MMIXware runs unchanged as an oracle (06.5, 13.1, Q-08).
 6. **The pin is Lean v4.36.0 with Mathlib v4.36.0 (`fc4f59e577`),** the latest release at the start. The sibling projects are on v4.35.0. The next bump follows the monthly `bump` workflow (09.3, Q-14).
-7. **Two pilots before the volumes.** Target T is Section 1.2 (374 exercises). The second pilot is Section 7.1.3. The S2 cost measurement and the S3 pilot report set the plan for S4 to S9 (04.12, 15).
+7. **Two pilots before the volumes.** Target T is Section 1.2 (387 exercises). The second pilot is Section 7.1.3. The S2 cost measurement and the S3 pilot report set the plan for S4 to S9 (04.12, 15).
 8. **Knuth's process comes first.** No error report goes to Knuth during his moratorium. The confirm list is answered only by his instructions. Afterwards he gets one batch per volume, each item proved in Lean and read by two people. Nothing is public until 90 days after it is sent, or until Knuth posts it (14.4).
 9. **`taocp` is the command of `taocp-agent`.** The binary of `tamnd/taocp-solver`, now called `taocp`, is renamed `taocp-solver` in its next release, with a `taocp` alias that prints a notice for 90 days. `taocp-solver` becomes a library of the agent for the `drafter` role (08.1, 10.3, Q-07).
 10. **Model judgements are never a status.** A "verified" mark of `taocp-solver` is a hint, not a result (14.1).
@@ -100,7 +100,7 @@ About 127 exercises are rated 46 to 50. Some are still open, and no plan can pro
 4. **Index the book.** Run `taocp book index` on the private files:
    - fix the defects of 7.1 (the Volume 2 volume field; MPR-$n$ and 7-$n$; the ratings that do not parse);
    - read every rating of 41 or more and the printing of each volume from the PDFs (07.3);
-   - write the 5,359 exercise nodes and the items of Section 1.2.
+   - write the 5,372 exercise nodes and the items of Section 1.2.
 5. **Start the vocabulary.** `TAOCP/Notation`, `TAOCP/Base/Check.lean` (05) and `TAOCP/Algorithm/CompMethod.lean` should build at the pin. State the first 20 exercises of Section 1.2 and run F1 to F4.
 6. **Deploy the first site pages.** `/book/`, `/map/` and `/trust/`.
 7. **Send letters.**
