@@ -50,7 +50,10 @@ A node is one YAML file in `blueprint/nodes/`. Its name is a stable tag: `TA` an
 tag: TA7K2Q9XME
 ref: "1.2.6-ex42"            # section, item, part; "1.2.6-eq21", "1.1-algE", "1.3.2-progM"
 kind: exercise               # definition | theorem | algorithm | program | analysis | exercise | exercise-part | open | informal | example | certificate | lemma
-exkind: K3                   # exercises only, 06.3
+exkind: K3                   # exercises only, 06.3; set only when enough people accept it
+proposal:                    # the classifier's answer; never the kind of the node
+  { exkind: K3, reason: "A closed form of a sum, with one answer to prove.", by: "classifier@1 claude-haiku-5-5", date: "2026-12-01" }
+accepted: { exkind: K3, by: [<name>] }   # the people who accept the kind; two for informal
 volume: 1
 section: "1.2.6"
 number: 42
@@ -102,7 +105,7 @@ The new parts are the book reference and the `summary` rule.
 ## 8.4 The flows
 
 1. **Index the book.** `taocp book index` runs only on a machine with `tamnd/taocp-book`. It reads the section and exercise files and writes or updates one node per item in `tamnd/taocp` with `ref`, `kind`, `rating`, `printing` and the `uses` edges it can find by pattern (3.8). It writes no text of the book. The `summary` is empty until the `reader` role writes one in its own words and a person accepts it.
-2. **Classify.** The `classifier` role proposes `exkind` for each exercise and part. A person accepts. `informal` needs two people (06.3).
+2. **Classify.** `taocp classify propose` runs the `classifier` role on each exercise and part that has no kind, and writes its answer to the field `proposal`. A person accepts with `taocp classify accept`, which adds the name to the field `accepted`. The kind becomes `exkind` when one person accepts it, or two people for `informal` (06.3). `taocp check` refuses an `exkind` with too few names.
 3. **State.** The `stater` role writes the problem file (06.8). The `tester` role writes the brute-force reference for F2, from the English, without seeing the Lean statement. The fidelity battery runs.
 4. **Prove.** The `prover` role works on the solution file. For K5 and K6 the `programmer` role writes the algorithm or program first. For K8 the lab writes the certificate. `taocp index` computes the status.
 5. **Check against the book.** F3 compares the `answer` with Knuth's answer. A disagreement starts the errata flow (04.11).
