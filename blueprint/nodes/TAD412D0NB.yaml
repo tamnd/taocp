@@ -1,0 +1,12 @@
+tag: TAD412D0NB
+ref: 7.1.2-21
+kind: exercise
+title: Exercise 7.1.2-21
+volume: 4A
+section: 7.1.2
+number: 21
+rating: "46"
+pages: 97 to 132
+printing: V4A 1st ed.
+flags:
+  - rating-check

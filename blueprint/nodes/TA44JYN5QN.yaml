@@ -1,0 +1,12 @@
+tag: TA44JYN5QN
+ref: 5.3.4-2
+kind: exercise
+title: Exercise 5.3.4-2
+volume: "3"
+section: 5.3.4
+number: 2
+rating: "22"
+pages: 224 to 247
+printing: V3 2nd ed.
+uses:
+  - TARMQ0CY3K

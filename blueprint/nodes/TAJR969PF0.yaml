@@ -1,0 +1,13 @@
+tag: TAJR969PF0
+ref: MPR-57
+kind: exercise
+title: Exercise MPR-57
+volume: 4B
+section: MPR
+number: 57
+rating: M21
+recommended: true
+pages: i to 30
+printing: V4B 1st ed.
+uses:
+  - TA4KH8G8S9

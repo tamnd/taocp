@@ -1,0 +1,13 @@
+tag: TATYSMBB12
+ref: 5.3.3-27
+kind: exercise
+title: Exercise 5.3.3-27
+volume: "3"
+section: 5.3.3
+number: 27
+rating: M34
+recommended: true
+pages: 207 to 223
+printing: V3 2nd ed.
+uses:
+  - TAG583RRTW

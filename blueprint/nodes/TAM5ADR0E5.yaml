@@ -1,0 +1,13 @@
+tag: TAM5ADR0E5
+ref: 4.6.2-22
+kind: exercise
+title: Exercise 4.6.2-22
+volume: "2"
+section: 4.6.2
+number: 22
+rating: M24
+recommended: true
+pages: 439 to 460
+printing: V2 3rd ed.
+uses:
+  - TAF46WMP0F

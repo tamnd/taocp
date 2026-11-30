@@ -1,0 +1,12 @@
+tag: TA9JBYX05C
+ref: 3.3.4-5
+kind: exercise
+title: Exercise 3.3.4-5
+volume: "2"
+section: 3.3.4
+number: 5
+rating: M30
+pages: 93 to 118
+printing: V2 3rd ed.
+uses:
+  - TA8M44E6NF

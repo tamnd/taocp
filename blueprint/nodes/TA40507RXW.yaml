@@ -1,0 +1,12 @@
+tag: TA40507RXW
+ref: 5.2.2-52
+kind: exercise
+title: Exercise 5.2.2-52
+volume: "3"
+section: 5.2.2
+number: 52
+rating: HM35
+pages: 105 to 139
+printing: V3 2nd ed.
+uses:
+  - TAF7M9E49P

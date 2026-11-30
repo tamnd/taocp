@@ -1,0 +1,12 @@
+tag: TA3Z3QSKVD
+ref: 7.2.2.1-125
+kind: exercise
+title: Exercise 7.2.2.1-125
+volume: 4B
+section: 7.2.2.1
+number: 125
+rating: M20
+pages: 65 to 184
+printing: V4B 1st ed.
+uses:
+  - TA3G9G4ZR1

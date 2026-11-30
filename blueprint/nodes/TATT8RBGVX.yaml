@@ -1,0 +1,15 @@
+tag: TATT8RBGVX
+ref: 7.2.2.1-263
+kind: exercise
+title: Exercise 7.2.2.1-263
+volume: 4B
+section: 7.2.2.1
+number: 263
+rating: "24"
+pages: 65 to 184
+printing: V4B 1st ed.
+uses:
+  - TAD16C4DK3
+  - TA0BCMNCFD
+  - TAACKVEVHH
+  - TAQPY858RK

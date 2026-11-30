@@ -1,0 +1,14 @@
+tag: TATAZM80B3
+ref: 7.2.2.1-417
+kind: exercise
+title: Exercise 7.2.2.1-417
+volume: 4B
+section: 7.2.2.1
+number: 417
+rating: M46
+pages: 65 to 184
+printing: V4B 1st ed.
+uses:
+  - TAPW4C6FFV
+flags:
+  - rating-check

@@ -1,0 +1,12 @@
+tag: TA56K1K46R
+ref: 6.2.4-2
+kind: exercise
+title: Exercise 6.2.4-2
+volume: "3"
+section: 6.2.4
+number: 2
+rating: "15"
+pages: 483 to 491
+printing: V3 2nd ed.
+uses:
+  - TA9M2Y7EJW

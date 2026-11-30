@@ -1,0 +1,12 @@
+tag: TACSZT3NTB
+ref: 7.2.2.1-96
+kind: exercise
+title: Exercise 7.2.2.1-96
+volume: 4B
+section: 7.2.2.1
+number: 96
+rating: M46
+pages: 65 to 184
+printing: V4B 1st ed.
+flags:
+  - rating-check

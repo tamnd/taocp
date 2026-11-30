@@ -1,0 +1,12 @@
+tag: TA82VA4EHT
+ref: MPR-115
+kind: exercise
+title: Exercise MPR-115
+volume: 4B
+section: MPR
+number: 115
+rating: M21
+pages: i to 30
+printing: V4B 1st ed.
+uses:
+  - TACGNDGE0A

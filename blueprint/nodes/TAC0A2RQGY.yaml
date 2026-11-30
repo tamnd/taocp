@@ -1,0 +1,12 @@
+tag: TAC0A2RQGY
+ref: 5.3.4-43
+kind: exercise
+title: Exercise 5.3.4-43
+volume: "3"
+section: 5.3.4
+number: 43
+rating: "48"
+pages: 224 to 247
+printing: V3 2nd ed.
+flags:
+  - rating-check

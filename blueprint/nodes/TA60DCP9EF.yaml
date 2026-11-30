@@ -1,0 +1,12 @@
+tag: TA60DCP9EF
+ref: 3.2.2-35
+kind: exercise
+title: Exercise 3.2.2-35
+volume: "2"
+section: 3.2.2
+number: 35
+rating: HM35
+pages: 27 to 40
+printing: V2 3rd ed.
+uses:
+  - TA4HAJ5TF9

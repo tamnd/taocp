@@ -1,0 +1,12 @@
+tag: TAX2HSMNNV
+ref: 1.2.5-20
+kind: exercise
+title: Exercise 1.2.5-20
+volume: "1"
+section: 1.2.5
+number: 20
+rating: HM21
+pages: 45 to 52
+printing: V1 3rd ed.
+uses:
+  - TA9DYYEFBP

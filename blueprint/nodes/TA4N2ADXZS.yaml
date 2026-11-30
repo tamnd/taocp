@@ -1,0 +1,12 @@
+tag: TA4N2ADXZS
+ref: 2.3.4.3-5
+kind: exercise
+title: Exercise 2.3.4.3-5
+volume: "1"
+section: 2.3.4.3
+number: 5
+rating: M40
+pages: 383 to 386
+printing: V1 3rd ed.
+uses:
+  - TANRW1JDCA

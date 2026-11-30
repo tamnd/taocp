@@ -1,0 +1,14 @@
+tag: TATXX8ZQRF
+ref: 7.2.1.6-27
+kind: exercise
+title: Exercise 7.2.1.6-27
+volume: 4A
+section: 7.2.1.6
+number: 27
+rating: M35
+recommended: true
+pages: 441 to 485
+printing: V4A 1st ed.
+uses:
+  - TA2TE3JWT4
+  - TAAHZABKF8

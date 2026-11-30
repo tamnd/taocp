@@ -1,0 +1,12 @@
+tag: TA4NETR7J1
+ref: 7.2.2-14
+kind: exercise
+title: Exercise 7.2.2-14
+volume: 4B
+section: 7.2.2
+number: 14
+rating: M25
+pages: 31 to 64
+printing: V4B 1st ed.
+uses:
+  - TAP6Q7PCJ9

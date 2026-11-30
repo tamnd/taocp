@@ -1,0 +1,12 @@
+tag: TAGX9T3ZK3
+ref: 7.1.1-92
+kind: exercise
+title: Exercise 7.1.1-92
+volume: 4A
+section: 7.1.1
+number: 92
+rating: "46"
+pages: 47 to 96
+printing: V4A 1st ed.
+flags:
+  - rating-check

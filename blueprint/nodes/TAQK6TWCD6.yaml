@@ -1,0 +1,14 @@
+tag: TAQK6TWCD6
+ref: 1.2.6-18
+kind: exercise
+title: Exercise 1.2.6-18
+volume: "1"
+section: 1.2.6
+number: 18
+rating: M15
+pages: 53 to 74
+printing: V1 3rd ed.
+uses:
+  - TAP8HSPY9S
+  - TAK5XM05A4
+  - TA7P7ECNEB

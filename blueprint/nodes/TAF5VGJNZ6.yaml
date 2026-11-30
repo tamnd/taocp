@@ -1,0 +1,12 @@
+tag: TAF5VGJNZ6
+ref: 7.2.2.1-147
+kind: exercise
+title: Exercise 7.2.2.1-147
+volume: 4B
+section: 7.2.2.1
+number: 147
+rating: "30"
+pages: 65 to 184
+printing: V4B 1st ed.
+uses:
+  - TAMVZFG7M4

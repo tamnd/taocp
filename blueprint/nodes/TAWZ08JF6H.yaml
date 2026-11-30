@@ -1,0 +1,12 @@
+tag: TAWZ08JF6H
+ref: 5.2.5-9
+kind: exercise
+title: Exercise 5.2.5-9
+volume: "3"
+section: 5.2.5
+number: 9
+rating: "20"
+pages: 171 to 179
+printing: V3 2nd ed.
+uses:
+  - TADSNH2PY3

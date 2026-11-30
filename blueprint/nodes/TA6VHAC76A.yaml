@@ -1,0 +1,12 @@
+tag: TA6VHAC76A
+ref: 1.2.8-6
+kind: exercise
+title: Exercise 1.2.8-6
+volume: "1"
+section: 1.2.8
+number: 6
+rating: HM10
+pages: 80 to 86
+printing: V1 3rd ed.
+uses:
+  - TASB15C6AK

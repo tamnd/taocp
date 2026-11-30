@@ -1,0 +1,14 @@
+tag: TA8G5HB8NF
+ref: 4.6.4-67
+kind: exercise
+title: Exercise 4.6.4-67
+volume: "2"
+section: 4.6.4
+number: 67
+rating: HM40
+pages: 485 to 524
+printing: V2 3rd ed.
+uses:
+  - TAH8EDKSW3
+  - TAT1FZSW0B
+  - TA5TNG3SNP

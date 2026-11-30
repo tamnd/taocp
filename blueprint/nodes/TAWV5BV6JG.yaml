@@ -1,0 +1,12 @@
+tag: TAWV5BV6JG
+ref: 1.2.1-6
+kind: exercise
+title: Exercise 1.2.1-6
+volume: "1"
+section: 1.2.1
+number: 6
+rating: "20"
+pages: 11 to 20
+printing: V1 3rd ed.
+uses:
+  - TA93Q8DJED

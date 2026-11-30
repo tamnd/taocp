@@ -1,0 +1,13 @@
+tag: TAZEHKBJ7B
+ref: 7.1.4-142
+kind: exercise
+title: Exercise 7.1.4-142
+volume: 4A
+section: 7.1.4
+number: 142
+rating: HM32
+recommended: true
+pages: 202 to 281
+printing: V4A 1st ed.
+uses:
+  - TA4G29NSNM

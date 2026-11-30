@@ -1,0 +1,13 @@
+tag: TAF96Y93DW
+ref: 4.7-28
+kind: exercise
+title: Exercise 4.7-28
+volume: "2"
+section: "4.7"
+number: 28
+rating: M26
+recommended: true
+pages: 525 to 537
+printing: V2 3rd ed.
+uses:
+  - TAB676KMNV

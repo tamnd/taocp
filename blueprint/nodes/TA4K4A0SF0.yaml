@@ -1,0 +1,13 @@
+tag: TA4K4A0SF0
+ref: 5.2.5-1
+kind: exercise
+title: Exercise 5.2.5-1
+volume: "3"
+section: 5.2.5
+number: 1
+rating: "20"
+recommended: true
+pages: 171 to 179
+printing: V3 2nd ed.
+uses:
+  - TA3WNTYTAV

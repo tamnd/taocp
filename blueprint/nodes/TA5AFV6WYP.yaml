@@ -1,0 +1,12 @@
+tag: TA5AFV6WYP
+ref: 7.2.2.2-384
+kind: exercise
+title: Exercise 7.2.2.2-384
+volume: 4B
+section: 7.2.2.2
+number: 384
+rating: "25"
+pages: 185 to 369
+printing: V4B 1st ed.
+uses:
+  - TAPQ6T2YB7

@@ -1,0 +1,12 @@
+tag: TAPH1RVZS9
+ref: 4.2.4-15
+kind: exercise
+title: Exercise 4.2.4-15
+volume: "2"
+section: 4.2.4
+number: 15
+rating: HM28
+pages: 253 to 264
+printing: V2 3rd ed.
+uses:
+  - TAMZN8X0Z2

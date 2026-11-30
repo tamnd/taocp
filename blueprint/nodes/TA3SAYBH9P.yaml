@@ -1,0 +1,12 @@
+tag: TA3SAYBH9P
+ref: 6.3-26
+kind: exercise
+title: Exercise 6.3-26
+volume: "3"
+section: "6.3"
+number: 26
+rating: "23"
+pages: 492 to 512
+printing: V3 2nd ed.
+uses:
+  - TAJSP2AAD3

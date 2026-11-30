@@ -1,0 +1,12 @@
+tag: TA88B3W8K5
+ref: 4.5.2-12
+kind: exercise
+title: Exercise 4.5.2-12
+volume: "2"
+section: 4.5.2
+number: 12
+rating: M24
+pages: 333 to 356
+printing: V2 3rd ed.
+uses:
+  - TAPDR07237

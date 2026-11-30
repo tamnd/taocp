@@ -1,0 +1,13 @@
+tag: TA7ZWZB1C1
+ref: 3.3.3-9
+kind: exercise
+title: Exercise 3.3.3-9
+volume: "2"
+section: 3.3.3
+number: 9
+rating: M40
+pages: 81 to 92
+printing: V2 3rd ed.
+uses:
+  - TA6VCGSY92
+  - TASQFHZN3P

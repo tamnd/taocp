@@ -1,0 +1,12 @@
+tag: TAHBKN6E1S
+ref: 1.2.2-14
+kind: exercise
+title: Exercise 1.2.2-14
+volume: "1"
+section: 1.2.2
+number: 14
+rating: "15"
+pages: 21 to 27
+printing: V1 3rd ed.
+uses:
+  - TAD8ZTHRVQ

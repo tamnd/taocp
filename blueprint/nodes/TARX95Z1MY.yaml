@@ -1,0 +1,12 @@
+tag: TARX95Z1MY
+ref: 1.2.10-9
+kind: exercise
+title: Exercise 1.2.10-9
+volume: "1"
+section: 1.2.10
+number: 9
+rating: M25
+pages: 97 to 107
+printing: V1 3rd ed.
+uses:
+  - TAA066Q3GY

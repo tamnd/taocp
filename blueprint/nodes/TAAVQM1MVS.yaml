@@ -1,0 +1,13 @@
+tag: TAAVQM1MVS
+ref: 1.2.10-14
+kind: exercise
+title: Exercise 1.2.10-14
+volume: "1"
+section: 1.2.10
+number: 14
+rating: HM30
+pages: 97 to 107
+printing: V1 3rd ed.
+uses:
+  - TA090DXY6M
+  - TA9C24E238

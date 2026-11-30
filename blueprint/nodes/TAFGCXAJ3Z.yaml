@@ -1,0 +1,12 @@
+tag: TAFGCXAJ3Z
+ref: 5.3.4-25
+kind: exercise
+title: Exercise 5.3.4-25
+volume: "3"
+section: 5.3.4
+number: 25
+rating: M30
+pages: 224 to 247
+printing: V3 2nd ed.
+uses:
+  - TA8GFECX9D

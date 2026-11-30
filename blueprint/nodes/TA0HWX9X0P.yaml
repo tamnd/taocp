@@ -1,0 +1,12 @@
+tag: TA0HWX9X0P
+ref: 2.2.2-13
+kind: exercise
+title: Exercise 2.2.2-13
+volume: "1"
+section: 2.2.2
+number: 13
+rating: HM42
+pages: 245 to 254
+printing: V1 3rd ed.
+uses:
+  - TA6GDJ1N4D

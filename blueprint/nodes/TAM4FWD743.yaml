@@ -1,0 +1,12 @@
+tag: TAM4FWD743
+ref: 7.1.1-105
+kind: exercise
+title: Exercise 7.1.1-105
+volume: 4A
+section: 7.1.1
+number: 105
+rating: M25
+pages: 47 to 96
+printing: V4A 1st ed.
+uses:
+  - TAG5KABSXG

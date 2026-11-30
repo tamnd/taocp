@@ -1,0 +1,12 @@
+tag: TAYR2R3TYN
+ref: 1.2.7-20
+kind: exercise
+title: Exercise 1.2.7-20
+volume: "1"
+section: 1.2.7
+number: 20
+rating: HM22
+pages: 75 to 79
+printing: V1 3rd ed.
+uses:
+  - TA179D7MH2

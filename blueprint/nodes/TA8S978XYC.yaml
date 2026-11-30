@@ -1,0 +1,12 @@
+tag: TA8S978XYC
+ref: 1.4.3.2-6
+kind: exercise
+title: Exercise 1.4.3.2-6
+volume: "1"
+section: 1.4.3.2
+number: 6
+rating: "40"
+pages: 213 to 214
+printing: V1 3rd ed.
+uses:
+  - TA12D90TQB

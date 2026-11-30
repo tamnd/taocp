@@ -1,0 +1,12 @@
+tag: TA03GAP1SW
+ref: 6.2.2-37
+kind: exercise
+title: Exercise 6.2.2-37
+volume: "3"
+section: 6.2.2
+number: 37
+rating: HM26
+pages: 430 to 458
+printing: V3 2nd ed.
+uses:
+  - TANSD1H7BD

@@ -1,0 +1,12 @@
+tag: TA974XDE6A
+ref: 5.3.3-26
+kind: exercise
+title: Exercise 5.3.3-26
+volume: "3"
+section: 5.3.3
+number: 26
+rating: M32
+pages: 207 to 223
+printing: V3 2nd ed.
+uses:
+  - TA1WSAG1BY

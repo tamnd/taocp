@@ -1,0 +1,12 @@
+tag: TAFEN9YJT9
+ref: 5.3.1-32
+kind: exercise
+title: Exercise 5.3.1-32
+volume: "3"
+section: 5.3.1
+number: 32
+rating: M42
+pages: 181 to 197
+printing: V3 2nd ed.
+uses:
+  - TA9QX4WZPC

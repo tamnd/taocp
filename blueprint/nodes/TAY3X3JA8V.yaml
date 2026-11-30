@@ -1,0 +1,14 @@
+tag: TAY3X3JA8V
+ref: 1.2.4-28
+kind: exercise
+title: Exercise 1.2.4-28
+volume: "1"
+section: 1.2.4
+number: 28
+rating: M25
+recommended: true
+pages: 39 to 44
+printing: V1 3rd ed.
+uses:
+  - TA9M45Z451
+  - TA7ZYT4MF2

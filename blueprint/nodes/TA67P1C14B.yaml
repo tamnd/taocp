@@ -1,0 +1,12 @@
+tag: TA67P1C14B
+ref: 6.2.2-48
+kind: exercise
+title: Exercise 6.2.2-48
+volume: "3"
+section: 6.2.2
+number: 48
+rating: M47
+pages: 430 to 458
+printing: V3 2nd ed.
+flags:
+  - rating-check

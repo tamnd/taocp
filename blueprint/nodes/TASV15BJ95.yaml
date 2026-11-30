@@ -1,0 +1,13 @@
+tag: TASV15BJ95
+ref: 7.1.3-35
+kind: exercise
+title: Exercise 7.1.3-35
+volume: 4A
+section: 7.1.3
+number: 35
+rating: M26
+recommended: true
+pages: 133 to 202
+printing: V4A 1st ed.
+uses:
+  - TAPASMX2JV

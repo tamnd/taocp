@@ -1,0 +1,15 @@
+tag: TAD3PR7YFP
+ref: 5.1.1-21
+kind: exercise
+title: Exercise 5.1.1-21
+volume: "3"
+section: 5.1.1
+number: 21
+rating: M25
+recommended: true
+pages: 11 to 27
+printing: V3 2nd ed.
+uses:
+  - TAM6K20G58
+  - TAV939H8H4
+  - TAPNQKCW3N

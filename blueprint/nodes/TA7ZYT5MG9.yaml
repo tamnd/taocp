@@ -1,0 +1,12 @@
+tag: TA7ZYT5MG9
+ref: 1.2.3-18
+kind: exercise
+title: Exercise 1.2.3-18
+volume: "1"
+section: 1.2.3
+number: 18
+rating: M20
+pages: 28 to 38
+printing: V1 3rd ed.
+uses:
+  - TAP3JGY2XE

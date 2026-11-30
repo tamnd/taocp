@@ -1,0 +1,12 @@
+tag: TA5N3742M1
+ref: 2.2.6-10
+kind: exercise
+title: Exercise 2.2.6-10
+volume: "1"
+section: 2.2.6
+number: 10
+rating: "26"
+pages: 299 to 308
+printing: V1 3rd ed.
+uses:
+  - TA4DCC906G

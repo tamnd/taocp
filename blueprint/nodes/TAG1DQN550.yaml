@@ -1,0 +1,14 @@
+tag: TAG1DQN550
+ref: 5.4.9-8
+kind: exercise
+title: Exercise 5.4.9-8
+volume: "3"
+section: 5.4.9
+number: 8
+rating: "49"
+pages: 357 to 379
+printing: V3 2nd ed.
+uses:
+  - TA5FQD8R96
+flags:
+  - rating-check

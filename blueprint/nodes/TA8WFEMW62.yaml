@@ -1,0 +1,12 @@
+tag: TA8WFEMW62
+ref: 7.2.2.1-85
+kind: exercise
+title: Exercise 7.2.2.1-85
+volume: 4B
+section: 7.2.2.1
+number: 85
+rating: "28"
+pages: 65 to 184
+printing: V4B 1st ed.
+uses:
+  - TAYKJGVNVX

@@ -1,0 +1,12 @@
+tag: TAB91KFWNC
+ref: 5.4.9-31
+kind: exercise
+title: Exercise 5.4.9-31
+volume: "3"
+section: 5.4.9
+number: 31
+rating: HM48
+pages: 357 to 379
+printing: V3 2nd ed.
+flags:
+  - rating-check

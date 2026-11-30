@@ -1,0 +1,12 @@
+tag: TAEJ00GW7X
+ref: 1.3.3-30
+kind: exercise
+title: Exercise 1.3.3-30
+volume: "1"
+section: 1.3.3
+number: 30
+rating: M24
+pages: 159 to 186
+printing: V1 3rd ed.
+uses:
+  - TAV9EVASQ9

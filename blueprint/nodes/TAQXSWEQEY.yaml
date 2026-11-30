@@ -1,0 +1,12 @@
+tag: TAQXSWEQEY
+ref: 4.6.1-19
+kind: exercise
+title: Exercise 4.6.1-19
+volume: "2"
+section: 4.6.1
+number: 19
+rating: M39
+pages: 421 to 438
+printing: V2 3rd ed.
+uses:
+  - TABFYS39X4

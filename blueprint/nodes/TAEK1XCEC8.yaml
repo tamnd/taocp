@@ -1,0 +1,12 @@
+tag: TAEK1XCEC8
+ref: 2.5-30
+kind: exercise
+title: Exercise 2.5-30
+volume: "1"
+section: "2.5"
+number: 30
+rating: M48
+pages: 435 to 456
+printing: V1 3rd ed.
+flags:
+  - rating-check

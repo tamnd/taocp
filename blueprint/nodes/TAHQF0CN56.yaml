@@ -1,0 +1,12 @@
+tag: TAHQF0CN56
+ref: 6.4-36
+kind: exercise
+title: Exercise 6.4-36
+volume: "3"
+section: "6.4"
+number: 36
+rating: M23
+pages: 513 to 558
+printing: V3 2nd ed.
+uses:
+  - TARSQ3DRKR

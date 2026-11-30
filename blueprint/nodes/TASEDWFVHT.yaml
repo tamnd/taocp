@@ -1,0 +1,14 @@
+tag: TASEDWFVHT
+ref: 5.4.4-16
+kind: exercise
+title: Exercise 5.4.4-16
+volume: "3"
+section: 5.4.4
+number: 16
+rating: M46
+pages: 299 to 310
+printing: V3 2nd ed.
+uses:
+  - TAT8RABQS3
+flags:
+  - rating-check

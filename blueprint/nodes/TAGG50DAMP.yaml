@@ -1,0 +1,12 @@
+tag: TAGG50DAMP
+ref: 1.2.4-46
+kind: exercise
+title: Exercise 1.2.4-46
+volume: "1"
+section: 1.2.4
+number: 46
+rating: M29
+pages: 39 to 44
+printing: V1 3rd ed.
+uses:
+  - TAD3RT4MYX

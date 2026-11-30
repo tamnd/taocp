@@ -1,0 +1,12 @@
+tag: TAVEES6DKE
+ref: 4.6.2-13
+kind: exercise
+title: Exercise 4.6.2-13
+volume: "2"
+section: 4.6.2
+number: 13
+rating: M25
+pages: 439 to 460
+printing: V2 3rd ed.
+uses:
+  - TA9J74AM88

@@ -1,0 +1,12 @@
+tag: TAP76GPEGJ
+ref: 5.4.2-26
+kind: exercise
+title: Exercise 5.4.2-26
+volume: "3"
+section: 5.4.2
+number: 26
+rating: M21
+pages: 267 to 287
+printing: V3 2nd ed.
+uses:
+  - TAZKWJH9DT

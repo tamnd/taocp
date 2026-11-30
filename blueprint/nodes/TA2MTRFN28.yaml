@@ -1,0 +1,12 @@
+tag: TA2MTRFN28
+ref: 5.3.2-13
+kind: exercise
+title: Exercise 5.3.2-13
+volume: "3"
+section: 5.3.2
+number: 13
+rating: M42
+pages: 198 to 206
+printing: V3 2nd ed.
+uses:
+  - TAGAAP7DP5

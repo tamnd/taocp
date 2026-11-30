@@ -1,0 +1,12 @@
+tag: TAFKQE2J9N
+ref: 3.2.1.2-14
+kind: exercise
+title: Exercise 3.2.1.2-14
+volume: "2"
+section: 3.2.1.2
+number: 14
+rating: M15
+pages: 17 to 22
+printing: V2 3rd ed.
+uses:
+  - TA9XE92TQ6

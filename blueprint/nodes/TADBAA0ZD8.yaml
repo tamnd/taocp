@@ -1,0 +1,13 @@
+tag: TADBAA0ZD8
+ref: 3.1-7
+kind: exercise
+title: Exercise 3.1-7
+volume: "2"
+section: "3.1"
+number: 7
+rating: M21
+recommended: true
+pages: 1 to 9
+printing: V2 3rd ed.
+uses:
+  - TABGFEBY0H

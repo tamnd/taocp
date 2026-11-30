@@ -1,0 +1,13 @@
+tag: TART8Q3G4C
+ref: 1.2.2-11
+kind: exercise
+title: Exercise 1.2.2-11
+volume: "1"
+section: 1.2.2
+number: 11
+rating: "10"
+recommended: true
+pages: 21 to 27
+printing: V1 3rd ed.
+uses:
+  - TAAS2MV9XW

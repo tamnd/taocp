@@ -1,0 +1,13 @@
+tag: TAA74D03ES
+ref: 5.2.2-26
+kind: exercise
+title: Exercise 5.2.2-26
+volume: "3"
+section: 5.2.2
+number: 26
+rating: M24
+recommended: true
+pages: 105 to 139
+printing: V3 2nd ed.
+uses:
+  - TA3ZR6PPJ6

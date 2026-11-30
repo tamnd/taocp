@@ -1,0 +1,12 @@
+tag: TAAFQ5D7A8
+ref: 5.2.5-15
+kind: exercise
+title: Exercise 5.2.5-15
+volume: "3"
+section: 5.2.5
+number: 15
+rating: "22"
+pages: 171 to 179
+printing: V3 2nd ed.
+uses:
+  - TAC3Y12J65

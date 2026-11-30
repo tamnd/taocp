@@ -1,0 +1,12 @@
+tag: TA5S3PT3F4
+ref: MPR-140
+kind: exercise
+title: Exercise MPR-140
+volume: 4B
+section: MPR
+number: 140
+rating: HM31
+pages: i to 30
+printing: V4B 1st ed.
+uses:
+  - TA2D92P953

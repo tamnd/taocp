@@ -1,0 +1,12 @@
+tag: TA1KMVQ71C
+ref: 1.2.6-6
+kind: exercise
+title: Exercise 1.2.6-6
+volume: "1"
+section: 1.2.6
+number: 6
+rating: "10"
+pages: 53 to 74
+printing: V1 3rd ed.
+uses:
+  - TA32KRG1YP

@@ -1,0 +1,13 @@
+tag: TAPNXWWZ62
+ref: 5.3.1-10
+kind: exercise
+title: Exercise 5.3.1-10
+volume: "3"
+section: 5.3.1
+number: 10
+rating: M25
+recommended: true
+pages: 181 to 197
+printing: V3 2nd ed.
+uses:
+  - TAPEVZ4FG7

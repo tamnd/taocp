@@ -1,0 +1,12 @@
+tag: TA5CGSNR8S
+ref: 7-66
+kind: exercise
+title: Exercise 7-66
+volume: 4A
+section: "7"
+number: 66
+rating: M30
+pages: i to 46
+printing: V4A 1st ed.
+uses:
+  - TAWMED340H

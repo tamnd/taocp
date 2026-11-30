@@ -1,0 +1,12 @@
+tag: TA7B2CPYWJ
+ref: 7.2.1.6-17
+kind: exercise
+title: Exercise 7.2.1.6-17
+volume: 4A
+section: 7.2.1.6
+number: 17
+rating: M16
+pages: 441 to 485
+printing: V4A 1st ed.
+uses:
+  - TABPP9REP9

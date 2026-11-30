@@ -1,0 +1,12 @@
+tag: TA4S0849Q9
+ref: 7-4
+kind: exercise
+title: Exercise 7-4
+volume: 4A
+section: "7"
+number: 4
+rating: M30
+pages: i to 46
+printing: V4A 1st ed.
+uses:
+  - TA559629MA

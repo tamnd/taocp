@@ -1,0 +1,13 @@
+tag: TA0DM9Q5W9
+ref: 7.2.1.6-28
+kind: exercise
+title: Exercise 7.2.1.6-28
+volume: 4A
+section: 7.2.1.6
+number: 28
+rating: M26
+pages: 441 to 485
+printing: V4A 1st ed.
+uses:
+  - TA2TE3JWT4
+  - TATXX8ZQRF

@@ -1,0 +1,12 @@
+tag: TAS7NHSV5P
+ref: 7.1.1-58
+kind: exercise
+title: Exercise 7.1.1-58
+volume: 4A
+section: 7.1.1
+number: 58
+rating: "37"
+pages: 47 to 96
+printing: V4A 1st ed.
+uses:
+  - TA33A61EMA

@@ -1,0 +1,13 @@
+tag: TANPNJX1AA
+ref: 1.2.11.3-3
+kind: exercise
+title: Exercise 1.2.11.3-3
+volume: "1"
+section: 1.2.11.3
+number: 3
+rating: M20
+pages: 117 to 124
+printing: V1 3rd ed.
+uses:
+  - TADV1EVMP5
+  - TAHHR66KSW

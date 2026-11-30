@@ -1,0 +1,12 @@
+tag: TAPPSA6VWH
+ref: 4.6.3-35
+kind: exercise
+title: Exercise 4.6.3-35
+volume: "2"
+section: 4.6.3
+number: 35
+rating: M27
+pages: 461 to 484
+printing: V2 3rd ed.
+uses:
+  - TA3EJ1JQSB

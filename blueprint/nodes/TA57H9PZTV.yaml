@@ -1,0 +1,12 @@
+tag: TA57H9PZTV
+ref: 5.2.2-37
+kind: exercise
+title: Exercise 5.2.2-37
+volume: "3"
+section: 5.2.2
+number: 37
+rating: M28
+pages: 105 to 139
+printing: V3 2nd ed.
+uses:
+  - TA01PVXXVG

@@ -1,0 +1,12 @@
+tag: TAW3CHWT3J
+ref: 3.3.4-10
+kind: exercise
+title: Exercise 3.3.4-10
+volume: "2"
+section: 3.3.4
+number: 10
+rating: M28
+pages: 93 to 118
+printing: V2 3rd ed.
+uses:
+  - TA8M44E6NF

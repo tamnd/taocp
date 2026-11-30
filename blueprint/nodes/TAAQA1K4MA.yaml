@@ -1,0 +1,12 @@
+tag: TAAQA1K4MA
+ref: 1.2.6-58
+kind: exercise
+title: Exercise 1.2.6-58
+volume: "1"
+section: 1.2.6
+number: 58
+rating: M23
+pages: 53 to 74
+printing: V1 3rd ed.
+uses:
+  - TA79DJC3AM

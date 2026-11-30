@@ -1,0 +1,13 @@
+tag: TAXN1N56JY
+ref: 1.2.6-51
+kind: exercise
+title: Exercise 1.2.6-51
+volume: "1"
+section: 1.2.6
+number: 51
+rating: M21
+pages: 53 to 74
+printing: V1 3rd ed.
+uses:
+  - TAGB0YRV3K
+  - TAC6E39R6A

@@ -1,0 +1,12 @@
+tag: TA3R11221Y
+ref: 4.6.4-62
+kind: exercise
+title: Exercise 4.6.4-62
+volume: "2"
+section: 4.6.4
+number: 62
+rating: M24
+pages: 485 to 524
+printing: V2 3rd ed.
+uses:
+  - TA5TNG3SNP

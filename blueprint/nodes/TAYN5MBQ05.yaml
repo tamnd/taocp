@@ -1,0 +1,14 @@
+tag: TAYN5MBQ05
+ref: 3.2.1.2-7
+kind: exercise
+title: Exercise 3.2.1.2-7
+volume: "2"
+section: 3.2.1.2
+number: 7
+rating: M23
+recommended: true
+pages: 17 to 22
+printing: V2 3rd ed.
+uses:
+  - TABGFEBY0H
+  - TA90Q66NKD

@@ -1,0 +1,14 @@
+tag: TAFBJNSFPM
+ref: 1.2.6-27
+kind: exercise
+title: Exercise 1.2.6-27
+volume: "1"
+section: 1.2.6
+number: 27
+rating: HM21
+pages: 53 to 74
+printing: V1 3rd ed.
+uses:
+  - TATFV71687
+  - TANZVZ6ZVD
+  - TA60MA975H

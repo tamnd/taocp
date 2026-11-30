@@ -1,0 +1,14 @@
+tag: TA66ENC2HF
+ref: 1.2.11.2-2
+kind: exercise
+title: Exercise 1.2.11.2-2
+volume: "1"
+section: 1.2.11.2
+number: 2
+rating: HM20
+pages: 111 to 117
+printing: V1 3rd ed.
+uses:
+  - TAZDCDM2GZ
+  - TAWQZ5D7S0
+  - TA1Z5A2RTV

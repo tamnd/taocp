@@ -1,0 +1,12 @@
+tag: TA4EJT5Z2V
+ref: 1.4.3.1-7
+kind: exercise
+title: Exercise 1.4.3.1-7
+volume: "1"
+section: 1.4.3.1
+number: 7
+rating: "32"
+pages: 203 to 212
+printing: V1 3rd ed.
+uses:
+  - TAD1GXEYPQ

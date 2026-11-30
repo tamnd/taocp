@@ -1,0 +1,14 @@
+tag: TAV9ZWQVNR
+ref: 1.2.5-12
+kind: exercise
+title: Exercise 1.2.5-12
+volume: "1"
+section: 1.2.5
+number: 12
+rating: M22
+recommended: true
+pages: 45 to 52
+printing: V1 3rd ed.
+uses:
+  - TA1JNY637Z
+  - TABMAWKDEM

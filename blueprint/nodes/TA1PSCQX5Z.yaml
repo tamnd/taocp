@@ -1,0 +1,13 @@
+tag: TA1PSCQX5Z
+ref: 3.3.4-11
+kind: exercise
+title: Exercise 3.3.4-11
+volume: "2"
+section: 3.3.4
+number: 11
+rating: HM30
+recommended: true
+pages: 93 to 118
+printing: V2 3rd ed.
+uses:
+  - TAW3CHWT3J

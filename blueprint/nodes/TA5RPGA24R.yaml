@@ -1,0 +1,12 @@
+tag: TA5RPGA24R
+ref: MPR-90
+kind: exercise
+title: Exercise MPR-90
+volume: 4B
+section: MPR
+number: 90
+rating: HM25
+pages: i to 30
+printing: V4B 1st ed.
+uses:
+  - TAC9XV0GX3

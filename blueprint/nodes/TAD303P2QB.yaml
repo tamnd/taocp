@@ -1,0 +1,13 @@
+tag: TAD303P2QB
+ref: MPR-88
+kind: exercise
+title: Exercise MPR-88
+volume: 4B
+section: MPR
+number: 88
+rating: HM30
+recommended: true
+pages: i to 30
+printing: V4B 1st ed.
+uses:
+  - TA527H8842

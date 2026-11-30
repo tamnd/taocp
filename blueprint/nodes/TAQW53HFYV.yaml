@@ -1,0 +1,12 @@
+tag: TAQW53HFYV
+ref: 1.2.10-4
+kind: exercise
+title: Exercise 1.2.10-4
+volume: "1"
+section: 1.2.10
+number: 4
+rating: M10
+pages: 97 to 107
+printing: V1 3rd ed.
+uses:
+  - TAP1SR9VC2

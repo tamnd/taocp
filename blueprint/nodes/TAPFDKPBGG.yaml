@@ -1,0 +1,12 @@
+tag: TAPFDKPBGG
+ref: 2.2.1-10
+kind: exercise
+title: Exercise 2.2.1-10
+volume: "1"
+section: 2.2.1
+number: 10
+rating: M25
+pages: 239 to 244
+printing: V1 3rd ed.
+uses:
+  - TAD1XYMSA0

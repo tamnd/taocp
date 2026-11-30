@@ -1,0 +1,13 @@
+tag: TABBZCAFHN
+ref: 5.3.4-38
+kind: exercise
+title: Exercise 5.3.4-38
+volume: "3"
+section: 5.3.4
+number: 38
+rating: "43"
+recommended: true
+pages: 224 to 247
+printing: V3 2nd ed.
+uses:
+  - TADR44ZZK0

@@ -1,0 +1,14 @@
+tag: TA1YBGJ1TN
+ref: 2.5-40
+kind: exercise
+title: Exercise 2.5-40
+volume: "1"
+section: "2.5"
+number: 40
+rating: HM50
+pages: 435 to 456
+printing: V1 3rd ed.
+uses:
+  - TA8ZTX3F2G
+flags:
+  - rating-check

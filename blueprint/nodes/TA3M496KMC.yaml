@@ -1,0 +1,12 @@
+tag: TA3M496KMC
+ref: 5.3.4-62
+kind: exercise
+title: Exercise 5.3.4-62
+volume: "3"
+section: 5.3.4
+number: 62
+rating: "49"
+pages: 224 to 247
+printing: V3 2nd ed.
+flags:
+  - rating-check

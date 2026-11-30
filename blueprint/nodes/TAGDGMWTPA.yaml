@@ -1,0 +1,16 @@
+tag: TAGDGMWTPA
+ref: 6.4-62
+kind: exercise
+title: Exercise 6.4-62
+volume: "3"
+section: "6.4"
+number: 62
+rating: M49
+pages: 513 to 558
+printing: V3 2nd ed.
+uses:
+  - TA8TEW0QGV
+  - TAM4MRGJZT
+  - TA5SD592P2
+flags:
+  - rating-check

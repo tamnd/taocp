@@ -1,0 +1,13 @@
+tag: TA891K82N5
+ref: 7.2.2.1-313
+kind: exercise
+title: Exercise 7.2.2.1-313
+volume: 4B
+section: 7.2.2.1
+number: 313
+rating: "29"
+recommended: true
+pages: 65 to 184
+printing: V4B 1st ed.
+uses:
+  - TA1JDP1TXT

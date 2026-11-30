@@ -1,0 +1,12 @@
+tag: TAASTHAA4K
+ref: 1.3.3-35
+kind: exercise
+title: Exercise 1.3.3-35
+volume: "1"
+section: 1.3.3
+number: 35
+rating: M30
+pages: 159 to 186
+printing: V1 3rd ed.
+uses:
+  - TATYEPK4XX

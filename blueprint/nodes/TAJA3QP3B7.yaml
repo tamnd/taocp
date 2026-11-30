@@ -1,0 +1,13 @@
+tag: TAJA3QP3B7
+ref: 6.2.3-21
+kind: exercise
+title: Exercise 6.2.3-21
+volume: "3"
+section: 6.2.3
+number: 21
+rating: "30"
+recommended: true
+pages: 459 to 482
+printing: V3 2nd ed.
+uses:
+  - TAXWTTZS2W

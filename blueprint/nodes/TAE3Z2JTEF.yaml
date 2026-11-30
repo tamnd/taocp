@@ -1,0 +1,12 @@
+tag: TAE3Z2JTEF
+ref: 7.2.2.1-380
+kind: exercise
+title: Exercise 7.2.2.1-380
+volume: 4B
+section: 7.2.2.1
+number: 380
+rating: "35"
+pages: 65 to 184
+printing: V4B 1st ed.
+uses:
+  - TAV1S27853

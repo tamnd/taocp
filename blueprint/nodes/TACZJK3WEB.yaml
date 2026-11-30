@@ -1,0 +1,13 @@
+tag: TACZJK3WEB
+ref: MPR-147
+kind: exercise
+title: Exercise MPR-147
+volume: 4B
+section: MPR
+number: 147
+rating: M34
+pages: i to 30
+printing: V4B 1st ed.
+uses:
+  - TA9TCEDJ67
+  - TAJCBCFAHS

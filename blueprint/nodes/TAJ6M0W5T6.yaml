@@ -1,0 +1,12 @@
+tag: TAJ6M0W5T6
+ref: 7.1.2-24
+kind: exercise
+title: Exercise 7.1.2-24
+volume: 4A
+section: 7.1.2
+number: 24
+rating: "47"
+pages: 97 to 132
+printing: V4A 1st ed.
+flags:
+  - rating-check

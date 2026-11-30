@@ -1,0 +1,12 @@
+tag: TA2JNYV2EY
+ref: 5.4.9-2
+kind: exercise
+title: Exercise 5.4.9-2
+volume: "3"
+section: 5.4.9
+number: 2
+rating: M30
+pages: 357 to 379
+printing: V3 2nd ed.
+uses:
+  - TAPK7X26NF

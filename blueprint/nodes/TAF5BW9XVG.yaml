@@ -1,0 +1,13 @@
+tag: TAF5BW9XVG
+ref: 5.2.2-55
+kind: exercise
+title: Exercise 5.2.2-55
+volume: "3"
+section: 5.2.2
+number: 55
+rating: "22"
+recommended: true
+pages: 105 to 139
+printing: V3 2nd ed.
+uses:
+  - TASX3NG2W3

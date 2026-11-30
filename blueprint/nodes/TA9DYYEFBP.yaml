@@ -1,0 +1,12 @@
+tag: TA9DYYEFBP
+ref: 1.2.5-19
+kind: exercise
+title: Exercise 1.2.5-19
+volume: "1"
+section: 1.2.5
+number: 19
+rating: HM22
+pages: 45 to 52
+printing: V1 3rd ed.
+uses:
+  - TAN3FDZEVK

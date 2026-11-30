@@ -1,0 +1,12 @@
+tag: TAGGWMH3ZA
+ref: 1.2.10-12
+kind: exercise
+title: Exercise 1.2.10-12
+volume: "1"
+section: 1.2.10
+number: 12
+rating: HM21
+pages: 97 to 107
+printing: V1 3rd ed.
+uses:
+  - TA0KR92SF6

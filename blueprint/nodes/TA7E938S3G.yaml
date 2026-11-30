@@ -1,0 +1,13 @@
+tag: TA7E938S3G
+ref: 1.2.8-17
+kind: exercise
+title: Exercise 1.2.8-17
+volume: "1"
+section: 1.2.8
+number: 17
+rating: M24
+pages: 80 to 86
+printing: V1 3rd ed.
+uses:
+  - TA7MXS9WSQ
+  - TA6QETC2S6

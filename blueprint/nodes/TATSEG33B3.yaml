@@ -1,0 +1,12 @@
+tag: TATSEG33B3
+ref: 5.2.2-48
+kind: exercise
+title: Exercise 5.2.2-48
+volume: "3"
+section: 5.2.2
+number: 48
+rating: HM24
+pages: 105 to 139
+printing: V3 2nd ed.
+uses:
+  - TARTDZ68ZW

@@ -1,0 +1,12 @@
+tag: TAM37XS827
+ref: 7.2.1.1-20
+kind: exercise
+title: Exercise 7.2.1.1-20
+volume: 4A
+section: 7.2.1.1
+number: 20
+rating: M36
+pages: 281 to 321
+printing: V4A 1st ed.
+uses:
+  - TACWGQSGYF

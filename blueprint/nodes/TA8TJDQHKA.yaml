@@ -1,0 +1,13 @@
+tag: TA8TJDQHKA
+ref: 4.6.2-32
+kind: exercise
+title: Exercise 4.6.2-32
+volume: "2"
+section: 4.6.2
+number: 32
+rating: M30
+recommended: true
+pages: 439 to 460
+printing: V2 3rd ed.
+uses:
+  - TAPDR07237

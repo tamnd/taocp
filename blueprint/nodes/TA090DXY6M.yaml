@@ -1,0 +1,12 @@
+tag: TA090DXY6M
+ref: 1.2.10-13
+kind: exercise
+title: Exercise 1.2.10-13
+volume: "1"
+section: 1.2.10
+number: 13
+rating: HM38
+pages: 97 to 107
+printing: V1 3rd ed.
+uses:
+  - TAYW2YGGYP

@@ -1,0 +1,12 @@
+tag: TA9A4TA168
+ref: 1.2.6-23
+kind: exercise
+title: Exercise 1.2.6-23
+volume: "1"
+section: 1.2.6
+number: 23
+rating: M13
+pages: 53 to 74
+printing: V1 3rd ed.
+uses:
+  - TA60MA975H

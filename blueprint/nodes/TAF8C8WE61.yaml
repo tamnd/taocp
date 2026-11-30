@@ -1,0 +1,13 @@
+tag: TAF8C8WE61
+ref: MPR-123
+kind: exercise
+title: Exercise MPR-123
+volume: 4B
+section: MPR
+number: 123
+rating: M20
+recommended: true
+pages: i to 30
+printing: V4B 1st ed.
+uses:
+  - TAKTKM7R4E

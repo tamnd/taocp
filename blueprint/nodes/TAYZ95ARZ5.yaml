@@ -1,0 +1,13 @@
+tag: TAYZ95ARZ5
+ref: 3.2.2-21
+kind: exercise
+title: Exercise 3.2.2-21
+volume: "2"
+section: 3.2.2
+number: 21
+rating: M35
+pages: 27 to 40
+printing: V2 3rd ed.
+uses:
+  - TAAADZ6ZQP
+  - TA0JK5Q46S

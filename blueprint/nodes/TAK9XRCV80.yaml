@@ -1,0 +1,12 @@
+tag: TAK9XRCV80
+ref: 4.5.2-31
+kind: exercise
+title: Exercise 4.5.2-31
+volume: "2"
+section: 4.5.2
+number: 31
+rating: HM46
+pages: 333 to 356
+printing: V2 3rd ed.
+flags:
+  - rating-check

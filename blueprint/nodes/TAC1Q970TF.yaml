@@ -1,0 +1,12 @@
+tag: TAC1Q970TF
+ref: 6.4-57
+kind: exercise
+title: Exercise 6.4-57
+volume: "3"
+section: "6.4"
+number: 57
+rating: M47
+pages: 513 to 558
+printing: V3 2nd ed.
+flags:
+  - rating-check

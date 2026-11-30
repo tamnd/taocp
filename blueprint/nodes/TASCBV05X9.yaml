@@ -1,0 +1,12 @@
+tag: TASCBV05X9
+ref: 5.4.9-30
+kind: exercise
+title: Exercise 5.4.9-30
+volume: "3"
+section: 5.4.9
+number: 30
+rating: HM30
+pages: 357 to 379
+printing: V3 2nd ed.
+uses:
+  - TAX8V2M1SG

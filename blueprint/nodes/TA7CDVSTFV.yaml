@@ -1,0 +1,12 @@
+tag: TA7CDVSTFV
+ref: 7.2.2.2-230
+kind: exercise
+title: Exercise 7.2.2.2-230
+volume: 4B
+section: 7.2.2.2
+number: 230
+rating: M22
+pages: 185 to 369
+printing: V4B 1st ed.
+uses:
+  - TADTPDJG2A

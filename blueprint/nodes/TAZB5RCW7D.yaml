@@ -1,0 +1,13 @@
+tag: TAZB5RCW7D
+ref: 7.1.4-232
+kind: exercise
+title: Exercise 7.1.4-232
+volume: 4A
+section: 7.1.4
+number: 232
+rating: "23"
+recommended: true
+pages: 202 to 281
+printing: V4A 1st ed.
+uses:
+  - TAE5A3XX1A

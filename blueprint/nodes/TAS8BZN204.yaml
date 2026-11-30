@@ -1,0 +1,13 @@
+tag: TAS8BZN204
+ref: 6.3-40
+kind: exercise
+title: Exercise 6.3-40
+volume: "3"
+section: "6.3"
+number: 40
+rating: "25"
+recommended: true
+pages: 492 to 512
+printing: V3 2nd ed.
+uses:
+  - TAS2JGZK22

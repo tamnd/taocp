@@ -1,0 +1,13 @@
+tag: TA57TSFZ17
+ref: 7.2.1.5-29
+kind: exercise
+title: Exercise 7.2.1.5-29
+volume: 4A
+section: 7.2.1.5
+number: 29
+rating: M26
+pages: 415 to 440
+printing: V4A 1st ed.
+uses:
+  - TAC8CNA6BG
+  - TAS8QDRENV

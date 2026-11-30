@@ -1,0 +1,12 @@
+tag: TAQV8EYHKQ
+ref: 1.2.6-19
+kind: exercise
+title: Exercise 1.2.6-19
+volume: "1"
+section: 1.2.6
+number: 19
+rating: M18
+pages: 53 to 74
+printing: V1 3rd ed.
+uses:
+  - TA4BKSTGJG

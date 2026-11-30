@@ -1,0 +1,12 @@
+tag: TAPEVZ4FG7
+ref: 5.3.1-7
+kind: exercise
+title: Exercise 5.3.1-7
+volume: "3"
+section: 5.3.1
+number: 7
+rating: "20"
+pages: 181 to 197
+printing: V3 2nd ed.
+uses:
+  - TABVVK38TP

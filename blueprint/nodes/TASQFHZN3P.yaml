@@ -1,0 +1,13 @@
+tag: TASQFHZN3P
+ref: 3.3.3-7
+kind: exercise
+title: Exercise 3.3.3-7
+volume: "2"
+section: 3.3.3
+number: 7
+rating: M34
+recommended: true
+pages: 81 to 92
+printing: V2 3rd ed.
+uses:
+  - TAD3RT4MYX

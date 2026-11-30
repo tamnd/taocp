@@ -1,0 +1,13 @@
+tag: TAD102V59A
+ref: 7.1.4-203
+kind: exercise
+title: Exercise 7.1.4-203
+volume: 4A
+section: 7.1.4
+number: 203
+rating: M24
+recommended: true
+pages: 202 to 281
+printing: V4A 1st ed.
+uses:
+  - TAE7CR673K

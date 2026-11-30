@@ -1,0 +1,12 @@
+tag: TA4C9ESHSF
+ref: 7.1.3-192
+kind: exercise
+title: Exercise 7.1.3-192
+volume: 4A
+section: 7.1.3
+number: 192
+rating: HM38
+pages: 133 to 202
+printing: V4A 1st ed.
+uses:
+  - TAW8ZEPBB5

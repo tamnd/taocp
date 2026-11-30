@@ -1,0 +1,12 @@
+tag: TA7B6WJ409
+ref: 6.4-35
+kind: exercise
+title: Exercise 6.4-35
+volume: "3"
+section: "6.4"
+number: 35
+rating: M24
+pages: 513 to 558
+printing: V3 2nd ed.
+uses:
+  - TARSQ3DRKR

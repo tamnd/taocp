@@ -1,0 +1,13 @@
+tag: TAT1FZSW0B
+ref: 4.6.4-66
+kind: exercise
+title: Exercise 4.6.4-66
+volume: "2"
+section: 4.6.4
+number: 66
+rating: HM35
+pages: 485 to 524
+printing: V2 3rd ed.
+uses:
+  - TAH8EDKSW3
+  - TAPAHK01RZ

@@ -1,0 +1,13 @@
+tag: TAKJTHF22S
+ref: 1.2.9-4
+kind: exercise
+title: Exercise 1.2.9-4
+volume: "1"
+section: 1.2.9
+number: 4
+rating: M01
+pages: 87 to 96
+printing: V1 3rd ed.
+uses:
+  - TARVM5FZ9C
+  - TA4DCTDG01

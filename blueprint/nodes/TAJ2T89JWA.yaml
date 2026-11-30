@@ -1,0 +1,12 @@
+tag: TAJ2T89JWA
+ref: 4.5.2-22
+kind: exercise
+title: Exercise 4.5.2-22
+volume: "2"
+section: 4.5.2
+number: 22
+rating: M28
+pages: 333 to 356
+printing: V2 3rd ed.
+uses:
+  - TAXCS8RSXQ

@@ -1,0 +1,12 @@
+tag: TAQCKVSGB2
+ref: 2.2.1-13
+kind: exercise
+title: Exercise 2.2.1-13
+volume: "1"
+section: 2.2.1
+number: 13
+rating: M48
+pages: 239 to 244
+printing: V1 3rd ed.
+flags:
+  - rating-check

@@ -1,0 +1,12 @@
+tag: TAKWVF6Y57
+ref: 1.2.8-42
+kind: exercise
+title: Exercise 1.2.8-42
+volume: "1"
+section: 1.2.8
+number: 42
+rating: M26
+pages: 80 to 86
+printing: V1 3rd ed.
+uses:
+  - TA76GT2437

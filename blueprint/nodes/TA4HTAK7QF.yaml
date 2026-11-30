@@ -1,0 +1,12 @@
+tag: TA4HTAK7QF
+ref: 3.2.2-26
+kind: exercise
+title: Exercise 3.2.2-26
+volume: "2"
+section: 3.2.2
+number: 26
+rating: M48
+pages: 27 to 40
+printing: V2 3rd ed.
+flags:
+  - rating-check

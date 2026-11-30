@@ -1,0 +1,12 @@
+tag: TAQX1X1VF8
+ref: MPR-136
+kind: exercise
+title: Exercise MPR-136
+volume: 4B
+section: MPR
+number: 136
+rating: HM50
+pages: i to 30
+printing: V4B 1st ed.
+flags:
+  - rating-check

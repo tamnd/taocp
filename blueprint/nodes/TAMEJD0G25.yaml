@@ -1,0 +1,12 @@
+tag: TAMEJD0G25
+ref: 6.2.2-17
+kind: exercise
+title: Exercise 6.2.2-17
+volume: "3"
+section: 6.2.2
+number: 17
+rating: "25"
+pages: 430 to 458
+printing: V3 2nd ed.
+uses:
+  - TAP8P9BABG

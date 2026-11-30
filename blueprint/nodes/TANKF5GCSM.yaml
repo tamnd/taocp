@@ -1,0 +1,15 @@
+tag: TANKF5GCSM
+ref: 6.4-61
+kind: exercise
+title: Exercise 6.4-61
+volume: "3"
+section: "6.4"
+number: 61
+rating: M46
+pages: 513 to 558
+printing: V3 2nd ed.
+uses:
+  - TAJXKN334T
+  - TAKYXHBDMB
+flags:
+  - rating-check

@@ -1,0 +1,12 @@
+tag: TAAAKRAE5J
+ref: 1.2.2-26
+kind: exercise
+title: Exercise 1.2.2-26
+volume: "1"
+section: 1.2.2
+number: 26
+rating: M27
+pages: 21 to 27
+printing: V1 3rd ed.
+uses:
+  - TA22N8B797

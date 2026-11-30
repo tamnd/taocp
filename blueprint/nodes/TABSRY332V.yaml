@@ -1,0 +1,14 @@
+tag: TABSRY332V
+ref: 1.2.10-10
+kind: exercise
+title: Exercise 1.2.10-10
+volume: "1"
+section: 1.2.10
+number: 10
+rating: M20
+pages: 97 to 107
+printing: V1 3rd ed.
+uses:
+  - TARX95Z1MY
+  - TAA066Q3GY
+  - TAC1E64T5F

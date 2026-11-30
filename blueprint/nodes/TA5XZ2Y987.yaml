@@ -1,0 +1,12 @@
+tag: TA5XZ2Y987
+ref: MPR-94
+kind: exercise
+title: Exercise MPR-94
+volume: 4B
+section: MPR
+number: 94
+rating: M20
+pages: i to 30
+printing: V4B 1st ed.
+uses:
+  - TABPDNCBTZ

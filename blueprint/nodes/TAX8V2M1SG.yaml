@@ -1,0 +1,13 @@
+tag: TAX8V2M1SG
+ref: 5.4.9-29
+kind: exercise
+title: Exercise 5.4.9-29
+volume: "3"
+section: 5.4.9
+number: 29
+rating: M30
+recommended: true
+pages: 357 to 379
+printing: V3 2nd ed.
+uses:
+  - TAHN2SJW6A

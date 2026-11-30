@@ -1,0 +1,13 @@
+tag: TAG5HZWZM2
+ref: 1.2.2-12
+kind: exercise
+title: Exercise 1.2.2-12
+volume: "1"
+section: 1.2.2
+number: 12
+rating: "02"
+pages: 21 to 27
+printing: V1 3rd ed.
+uses:
+  - TAT7EWGNPG
+  - TAJFAWPZ3F

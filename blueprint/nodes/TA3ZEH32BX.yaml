@@ -1,0 +1,12 @@
+tag: TA3ZEH32BX
+ref: 2.4-13
+kind: exercise
+title: Exercise 2.4-13
+volume: "1"
+section: "2.4"
+number: 13
+rating: "24"
+pages: 424 to 434
+printing: V1 3rd ed.
+uses:
+  - TAW9VXH0TX

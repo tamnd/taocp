@@ -1,0 +1,12 @@
+tag: TAXEGC2HPF
+ref: 4.6.4-72
+kind: exercise
+title: Exercise 4.6.4-72
+volume: "2"
+section: 4.6.4
+number: 72
+rating: M48
+pages: 485 to 524
+printing: V2 3rd ed.
+flags:
+  - rating-check

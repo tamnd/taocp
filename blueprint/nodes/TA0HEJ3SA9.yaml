@@ -1,0 +1,13 @@
+tag: TA0HEJ3SA9
+ref: 7.2.2.2-308
+kind: exercise
+title: Exercise 7.2.2.2-308
+volume: 4B
+section: 7.2.2.2
+number: 308
+rating: M29
+pages: 185 to 369
+printing: V4B 1st ed.
+uses:
+  - TASK0WS8PD
+  - TAK346RRV9

@@ -1,0 +1,12 @@
+tag: TAK7G0V3NE
+ref: 5.4.2-7
+kind: exercise
+title: Exercise 5.4.2-7
+volume: "3"
+section: 5.4.2
+number: 7
+rating: HM22
+pages: 267 to 287
+printing: V3 2nd ed.
+uses:
+  - TATT119Q7B

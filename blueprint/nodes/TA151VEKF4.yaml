@@ -1,0 +1,13 @@
+tag: TA151VEKF4
+ref: 3.3.2-8
+kind: exercise
+title: Exercise 3.3.2-8
+volume: "2"
+section: 3.3.2
+number: 8
+rating: M22
+recommended: true
+pages: 61 to 80
+printing: V2 3rd ed.
+uses:
+  - TAYPTWYHRJ

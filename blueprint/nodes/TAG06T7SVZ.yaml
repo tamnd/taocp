@@ -1,0 +1,13 @@
+tag: TAG06T7SVZ
+ref: 7.2.2.1-283
+kind: exercise
+title: Exercise 7.2.2.1-283
+volume: 4B
+section: 7.2.2.1
+number: 283
+rating: "22"
+pages: 65 to 184
+printing: V4B 1st ed.
+uses:
+  - TAVR39MEJP
+  - TAW90VZ205

@@ -1,0 +1,12 @@
+tag: TAMFCCDDMB
+ref: 7.1.4-185
+kind: exercise
+title: Exercise 7.1.4-185
+volume: 4A
+section: 7.1.4
+number: 185
+rating: M25
+pages: 202 to 281
+printing: V4A 1st ed.
+uses:
+  - TA3AS9M6G1

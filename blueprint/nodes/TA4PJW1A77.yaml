@@ -1,0 +1,12 @@
+tag: TA4PJW1A77
+ref: 1.2.6-46
+kind: exercise
+title: Exercise 1.2.6-46
+volume: "1"
+section: 1.2.6
+number: 46
+rating: M21
+pages: 53 to 74
+printing: V1 3rd ed.
+uses:
+  - TAX5X8WQPJ

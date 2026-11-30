@@ -1,0 +1,12 @@
+tag: TAE4B9CTA7
+ref: V2-NE-4
+kind: exercise
+title: Sample exercise 4 of the notes on the exercises of Volume 2
+volume: "2"
+section: V2-NE
+number: 4
+rating: M50
+pages: i to xiv
+printing: V2 3rd ed.
+flags:
+  - rating-check

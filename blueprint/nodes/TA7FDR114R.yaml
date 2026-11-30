@@ -1,0 +1,12 @@
+tag: TA7FDR114R
+ref: 4.5.4-31
+kind: exercise
+title: Exercise 4.5.4-31
+volume: "2"
+section: 4.5.4
+number: 31
+rating: M20
+pages: 379 to 417
+printing: V2 3rd ed.
+uses:
+  - TAMCVM8823

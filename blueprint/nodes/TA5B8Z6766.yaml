@@ -1,0 +1,13 @@
+tag: TA5B8Z6766
+ref: 7.2.2.2-271
+kind: exercise
+title: Exercise 7.2.2.2-271
+volume: 4B
+section: 7.2.2.2
+number: 271
+rating: "25"
+pages: 185 to 369
+printing: V4B 1st ed.
+uses:
+  - TAN7QCF2MX
+  - TAEQ90JQ47

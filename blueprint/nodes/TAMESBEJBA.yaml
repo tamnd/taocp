@@ -1,0 +1,13 @@
+tag: TAMESBEJBA
+ref: 1.2.10-2
+kind: exercise
+title: Exercise 1.2.10-2
+volume: "1"
+section: 1.2.10
+number: 2
+rating: HM16
+pages: 97 to 107
+printing: V1 3rd ed.
+uses:
+  - TAGKJ1H01A
+  - TAGZ4M2YDD

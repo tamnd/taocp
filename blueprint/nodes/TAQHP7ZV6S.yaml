@@ -1,0 +1,14 @@
+tag: TAQHP7ZV6S
+ref: 1.2.1-14
+kind: exercise
+title: Exercise 1.2.1-14
+volume: "1"
+section: 1.2.1
+number: 14
+rating: "50"
+pages: 11 to 20
+printing: V1 3rd ed.
+uses:
+  - TAEDPXG0VB
+flags:
+  - rating-check

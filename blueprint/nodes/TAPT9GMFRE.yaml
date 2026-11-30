@@ -1,0 +1,12 @@
+tag: TAPT9GMFRE
+ref: 3.3.2-20
+kind: exercise
+title: Exercise 3.3.2-20
+volume: "2"
+section: 3.3.2
+number: 20
+rating: HM41
+pages: 61 to 80
+printing: V2 3rd ed.
+uses:
+  - TAE6512B2S

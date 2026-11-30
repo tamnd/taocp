@@ -1,0 +1,12 @@
+tag: TAMSCY2JSK
+ref: 5.4.1-25
+kind: exercise
+title: Exercise 5.4.1-25
+volume: "3"
+section: 5.4.1
+number: 25
+rating: HM40
+pages: 252 to 266
+printing: V3 2nd ed.
+uses:
+  - TA67VJ39HZ

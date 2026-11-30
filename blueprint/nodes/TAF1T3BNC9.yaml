@@ -1,0 +1,12 @@
+tag: TAF1T3BNC9
+ref: 5.2.2-9
+kind: exercise
+title: Exercise 5.2.2-9
+volume: "3"
+section: 5.2.2
+number: 9
+rating: M48
+pages: 105 to 139
+printing: V3 2nd ed.
+flags:
+  - rating-check

@@ -1,0 +1,12 @@
+tag: TABS3DS5Z1
+ref: 2.5-22
+kind: exercise
+title: Exercise 2.5-22
+volume: "1"
+section: "2.5"
+number: 22
+rating: "21"
+pages: 435 to 456
+printing: V1 3rd ed.
+uses:
+  - TA5T2C1GNZ

@@ -1,0 +1,12 @@
+tag: TAR4DR83K3
+ref: 1.2.6-22
+kind: exercise
+title: Exercise 1.2.6-22
+volume: "1"
+section: 1.2.6
+number: 22
+rating: M20
+pages: 53 to 74
+printing: V1 3rd ed.
+uses:
+  - TA60MA975H

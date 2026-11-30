@@ -1,0 +1,13 @@
+tag: TARTDZ68ZW
+ref: 5.2.2-38
+kind: exercise
+title: Exercise 5.2.2-38
+volume: "3"
+section: 5.2.2
+number: 38
+rating: M30
+recommended: true
+pages: 105 to 139
+printing: V3 2nd ed.
+uses:
+  - TA01PVXXVG

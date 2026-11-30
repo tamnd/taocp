@@ -1,0 +1,12 @@
+tag: TAF00Q63X1
+ref: MPR-58
+kind: exercise
+title: Exercise MPR-58
+volume: 4B
+section: MPR
+number: 58
+rating: M22
+pages: i to 30
+printing: V4B 1st ed.
+uses:
+  - TA4KH8G8S9

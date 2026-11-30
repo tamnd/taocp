@@ -1,0 +1,12 @@
+tag: TADY7JRHKS
+ref: 7.2.2.1-438
+kind: exercise
+title: Exercise 7.2.2.1-438
+volume: 4B
+section: 7.2.2.1
+number: 438
+rating: "30"
+pages: 65 to 184
+printing: V4B 1st ed.
+uses:
+  - TATPN1N4C4

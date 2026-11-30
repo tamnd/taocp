@@ -1,0 +1,13 @@
+tag: TACGNDGE0A
+ref: MPR-114
+kind: exercise
+title: Exercise MPR-114
+volume: 4B
+section: MPR
+number: 114
+rating: M28
+recommended: true
+pages: i to 30
+printing: V4B 1st ed.
+uses:
+  - TAZEQVFTF7

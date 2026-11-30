@@ -1,0 +1,12 @@
+tag: TARAE5Q5V0
+ref: 7.2.1.1-62
+kind: exercise
+title: Exercise 7.2.1.1-62
+volume: 4A
+section: 7.2.1.1
+number: 62
+rating: "46"
+pages: 281 to 321
+printing: V4A 1st ed.
+flags:
+  - rating-check

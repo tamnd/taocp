@@ -1,0 +1,12 @@
+tag: TAXBMJHHHS
+ref: 7.1.3-50
+kind: exercise
+title: Exercise 7.1.3-50
+volume: 4A
+section: 7.1.3
+number: 50
+rating: M37
+pages: 133 to 202
+printing: V4A 1st ed.
+uses:
+  - TA6M26E303

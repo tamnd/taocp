@@ -1,0 +1,12 @@
+tag: TAB002M23Q
+ref: 7.2.2.2-476
+kind: exercise
+title: Exercise 7.2.2.2-476
+volume: 4B
+section: 7.2.2.2
+number: 476
+rating: M23
+pages: 185 to 369
+printing: V4B 1st ed.
+uses:
+  - TAETP1MC3B

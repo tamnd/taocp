@@ -1,0 +1,12 @@
+tag: TA2CH96JTH
+ref: 1.3.3-10
+kind: exercise
+title: Exercise 1.3.3-10
+volume: "1"
+section: 1.3.3
+number: 10
+rating: M28
+pages: 159 to 186
+printing: V1 3rd ed.
+uses:
+  - TAG736F9M9

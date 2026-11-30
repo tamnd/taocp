@@ -1,0 +1,12 @@
+tag: TAPK7X26NF
+ref: 5.2.1-14
+kind: exercise
+title: Exercise 5.2.1-14
+volume: "3"
+section: 5.2.1
+number: 14
+rating: M28
+pages: 82 to 104
+printing: V3 2nd ed.
+uses:
+  - TANZVZ6ZVD

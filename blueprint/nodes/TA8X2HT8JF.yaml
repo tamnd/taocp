@@ -1,0 +1,12 @@
+tag: TA8X2HT8JF
+ref: 4.5.2-33
+kind: exercise
+title: Exercise 4.5.2-33
+volume: "2"
+section: 4.5.2
+number: 33
+rating: M46
+pages: 333 to 356
+printing: V2 3rd ed.
+flags:
+  - rating-check

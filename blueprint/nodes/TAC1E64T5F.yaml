@@ -1,0 +1,12 @@
+tag: TAC1E64T5F
+ref: 1.2.10-7
+kind: exercise
+title: Exercise 1.2.10-7
+volume: "1"
+section: 1.2.10
+number: 7
+rating: M27
+pages: 97 to 107
+printing: V1 3rd ed.
+uses:
+  - TA2D92P953

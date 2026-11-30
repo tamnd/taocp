@@ -1,0 +1,12 @@
+tag: TAV6Y06DSS
+ref: 7.2.1.5-22
+kind: exercise
+title: Exercise 7.2.1.5-22
+volume: 4A
+section: 7.2.1.5
+number: 22
+rating_raw: M2
+pages: 415 to 440
+printing: V4A 1st ed.
+flags:
+  - rating-check

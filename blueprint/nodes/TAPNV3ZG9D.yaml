@@ -1,0 +1,13 @@
+tag: TAPNV3ZG9D
+ref: 7.2.1.6-18
+kind: exercise
+title: Exercise 7.2.1.6-18
+volume: 4A
+section: 7.2.1.6
+number: 18
+rating: "30"
+pages: 441 to 485
+printing: V4A 1st ed.
+uses:
+  - TAS0Y3A0D1
+  - TACE7DT7SX

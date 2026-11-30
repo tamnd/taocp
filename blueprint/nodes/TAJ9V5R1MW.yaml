@@ -1,0 +1,14 @@
+tag: TAJ9V5R1MW
+ref: 4.7-17
+kind: exercise
+title: Exercise 4.7-17
+volume: "2"
+section: "4.7"
+number: 17
+rating: M20
+recommended: true
+pages: 525 to 537
+printing: V2 3rd ed.
+uses:
+  - TAD6DJDYXH
+  - TAGPCNSJ3Z

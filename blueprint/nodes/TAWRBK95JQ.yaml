@@ -1,0 +1,13 @@
+tag: TAWRBK95JQ
+ref: 7.1.4-2
+kind: exercise
+title: Exercise 7.1.4-2
+volume: 4A
+section: 7.1.4
+number: 2
+rating: "21"
+recommended: true
+pages: 202 to 281
+printing: V4A 1st ed.
+uses:
+  - TAK9WQ39MA

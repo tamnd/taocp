@@ -1,0 +1,12 @@
+tag: TA7VF362ZD
+ref: 7.2.2-69
+kind: exercise
+title: Exercise 7.2.2-69
+volume: 4B
+section: 7.2.2
+number: 69
+rating: "41"
+pages: 31 to 64
+printing: V4B 1st ed.
+uses:
+  - TAEWBN00J3

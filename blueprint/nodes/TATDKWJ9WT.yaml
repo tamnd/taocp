@@ -1,0 +1,12 @@
+tag: TATDKWJ9WT
+ref: 1.2.10-18
+kind: exercise
+title: Exercise 1.2.10-18
+volume: "1"
+section: 1.2.10
+number: 18
+rating: M28
+pages: 97 to 107
+printing: V1 3rd ed.
+uses:
+  - TA2D92P953

@@ -1,0 +1,12 @@
+tag: TAKS0P688Y
+ref: 5.4.2-24
+kind: exercise
+title: Exercise 5.4.2-24
+volume: "3"
+section: 5.4.2
+number: 24
+rating: HM41
+pages: 267 to 287
+printing: V3 2nd ed.
+uses:
+  - TASG1110DV

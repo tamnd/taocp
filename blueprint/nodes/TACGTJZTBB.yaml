@@ -1,0 +1,12 @@
+tag: TACGTJZTBB
+ref: 2.5-37
+kind: exercise
+title: Exercise 2.5-37
+volume: "1"
+section: "2.5"
+number: 37
+rating: "26"
+pages: 435 to 456
+printing: V1 3rd ed.
+uses:
+  - TAPP9SE9D5

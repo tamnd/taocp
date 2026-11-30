@@ -1,0 +1,12 @@
+tag: TA2HMV165V
+ref: 3.3.4-18
+kind: exercise
+title: Exercise 3.3.4-18
+volume: "2"
+section: 3.3.4
+number: 18
+rating: M30
+pages: 93 to 118
+printing: V2 3rd ed.
+uses:
+  - TAFVK8D2W9

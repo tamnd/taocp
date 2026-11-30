@@ -1,0 +1,12 @@
+tag: TA20T70900
+ref: 4.3.1-42
+kind: exercise
+title: Exercise 4.3.1-42
+volume: "2"
+section: 4.3.1
+number: 42
+rating: HM35
+pages: 265 to 284
+printing: V2 3rd ed.
+uses:
+  - TA5D7BZ8XQ

@@ -1,0 +1,14 @@
+tag: TAR8DT26RZ
+ref: MPR-142
+kind: exercise
+title: Exercise MPR-142
+volume: 4B
+section: MPR
+number: 142
+rating: M30
+recommended: true
+pages: i to 30
+printing: V4B 1st ed.
+uses:
+  - TAG79Z29S3
+  - TAY0H90BPA

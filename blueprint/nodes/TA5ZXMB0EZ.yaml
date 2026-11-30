@@ -1,0 +1,13 @@
+tag: TA5ZXMB0EZ
+ref: 7.1.4-207
+kind: exercise
+title: Exercise 7.1.4-207
+volume: 4A
+section: 7.1.4
+number: 207
+rating: M25
+recommended: true
+pages: 202 to 281
+printing: V4A 1st ed.
+uses:
+  - TAQ815CVN5

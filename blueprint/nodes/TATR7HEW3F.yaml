@@ -1,0 +1,12 @@
+tag: TATR7HEW3F
+ref: 3.2.1.1-13
+kind: exercise
+title: Exercise 3.2.1.1-13
+volume: "2"
+section: 3.2.1.1
+number: 13
+rating: M24
+pages: 12 to 16
+printing: V2 3rd ed.
+uses:
+  - TAG9JB3398

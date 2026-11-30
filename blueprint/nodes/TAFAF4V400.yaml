@@ -1,0 +1,12 @@
+tag: TAFAF4V400
+ref: 7.2.2.2-35
+kind: exercise
+title: Exercise 7.2.2.2-35
+volume: 4B
+section: 7.2.2.2
+number: 35
+rating: "22"
+pages: 185 to 369
+printing: V4B 1st ed.
+uses:
+  - TAD8V1X4XN

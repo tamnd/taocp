@@ -1,0 +1,12 @@
+tag: TAFP43518W
+ref: 4.6.2-36
+kind: exercise
+title: Exercise 4.6.2-36
+volume: "2"
+section: 4.6.2
+number: 36
+rating: M22
+pages: 439 to 460
+printing: V2 3rd ed.
+uses:
+  - TA549DXVY3

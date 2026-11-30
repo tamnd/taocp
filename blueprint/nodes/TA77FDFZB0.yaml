@@ -1,0 +1,12 @@
+tag: TA77FDFZB0
+ref: 1.2.6-30
+kind: exercise
+title: Exercise 1.2.6-30
+volume: "1"
+section: 1.2.6
+number: 30
+rating: M24
+pages: 53 to 74
+printing: V1 3rd ed.
+uses:
+  - TA60MA975H

@@ -1,0 +1,12 @@
+tag: TAZPEDWT04
+ref: 2.3.4.6-2
+kind: exercise
+title: Exercise 2.3.4.6-2
+volume: "1"
+section: 2.3.4.6
+number: 2
+rating: M26
+pages: 407 to 408
+printing: V1 3rd ed.
+uses:
+  - TAHXC8YMAC

@@ -1,0 +1,12 @@
+tag: TAG0M9V0ZG
+ref: 7.2.2.2-503
+kind: exercise
+title: Exercise 7.2.2.2-503
+volume: 4B
+section: 7.2.2.2
+number: 503
+rating: M20
+pages: 185 to 369
+printing: V4B 1st ed.
+uses:
+  - TACPY3MAPN

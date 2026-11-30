@@ -1,0 +1,15 @@
+tag: TAHSCS3RXB
+ref: 7.2.1.6-32
+kind: exercise
+title: Exercise 7.2.1.6-32
+volume: 4A
+section: 7.2.1.6
+number: 32
+rating: M30
+recommended: true
+pages: 441 to 485
+printing: V4A 1st ed.
+uses:
+  - TA2TE3JWT4
+  - TATXX8ZQRF
+  - TA0DM9Q5W9

@@ -1,0 +1,12 @@
+tag: TASHMNXT1F
+ref: 7.2.1.2-109
+kind: exercise
+title: Exercise 7.2.1.2-109
+volume: 4A
+section: 7.2.1.2
+number: 109
+rating: M47
+pages: 321 to 355
+printing: V4A 1st ed.
+flags:
+  - rating-check

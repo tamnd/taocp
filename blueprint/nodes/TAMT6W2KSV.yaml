@@ -1,0 +1,13 @@
+tag: TAMT6W2KSV
+ref: 2.5-38
+kind: exercise
+title: Exercise 2.5-38
+volume: "1"
+section: "2.5"
+number: 38
+rating: M21
+pages: 435 to 456
+printing: V1 3rd ed.
+uses:
+  - TAPP9SE9D5
+  - TACGTJZTBB

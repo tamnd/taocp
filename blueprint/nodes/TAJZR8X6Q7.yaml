@@ -1,0 +1,13 @@
+tag: TAJZR8X6Q7
+ref: 1.2.11.3-4
+kind: exercise
+title: Exercise 1.2.11.3-4
+volume: "1"
+section: 1.2.11.3
+number: 4
+rating: HM10
+recommended: true
+pages: 117 to 124
+printing: V1 3rd ed.
+uses:
+  - TAVKJ30ZB5

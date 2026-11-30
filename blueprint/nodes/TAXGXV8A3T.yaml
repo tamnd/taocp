@@ -1,0 +1,12 @@
+tag: TAXGXV8A3T
+ref: 2.2.4-13
+kind: exercise
+title: Exercise 2.2.4-13
+volume: "1"
+section: 2.2.4
+number: 13
+rating: "20"
+pages: 273 to 280
+printing: V1 3rd ed.
+uses:
+  - TAHQXRZNNJ

@@ -1,0 +1,12 @@
+tag: TAQ3AAEZVJ
+ref: 7.2.1.5-32
+kind: exercise
+title: Exercise 7.2.1.5-32
+volume: 4A
+section: 7.2.1.5
+number: 32
+rating: M22
+pages: 415 to 440
+printing: V4A 1st ed.
+uses:
+  - TAS8QDRENV

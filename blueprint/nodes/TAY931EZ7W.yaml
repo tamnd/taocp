@@ -1,0 +1,12 @@
+tag: TAY931EZ7W
+ref: 5.2.1-31
+kind: exercise
+title: Exercise 5.2.1-31
+volume: "3"
+section: 5.2.1
+number: 31
+rating: "25"
+pages: 82 to 104
+printing: V3 2nd ed.
+uses:
+  - TARMQ0CY3K

@@ -1,0 +1,13 @@
+tag: TAREMRPDH7
+ref: 7.2.2.1-177
+kind: exercise
+title: Exercise 7.2.2.1-177
+volume: 4B
+section: 7.2.2.1
+number: 177
+rating: M21
+pages: 65 to 184
+printing: V4B 1st ed.
+uses:
+  - TAG3TPNS9V
+  - TAFZ0GWJ04

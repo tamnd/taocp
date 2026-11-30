@@ -1,0 +1,12 @@
+tag: TA4AGM3QTH
+ref: 3.3.3-23
+kind: exercise
+title: Exercise 3.3.3-23
+volume: "2"
+section: 3.3.3
+number: 23
+rating: M28
+pages: 81 to 92
+printing: V2 3rd ed.
+uses:
+  - TAAAQ02CGE

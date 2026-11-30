@@ -1,0 +1,13 @@
+tag: TAA6P2EHYT
+ref: 7.2.2.1-430
+kind: exercise
+title: Exercise 7.2.2.1-430
+volume: 4B
+section: 7.2.2.1
+number: 430
+rating: "26"
+recommended: true
+pages: 65 to 184
+printing: V4B 1st ed.
+uses:
+  - TAHVKK4DWA

@@ -1,0 +1,12 @@
+tag: TA6QR88W89
+ref: 3.5-27
+kind: exercise
+title: Exercise 3.5-27
+volume: "2"
+section: "3.5"
+number: 27
+rating: HM48
+pages: 150 to 183
+printing: V2 3rd ed.
+flags:
+  - rating-check

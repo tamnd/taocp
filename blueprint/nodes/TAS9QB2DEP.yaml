@@ -1,0 +1,12 @@
+tag: TAS9QB2DEP
+ref: 7.1.2-68
+kind: exercise
+title: Exercise 7.1.2-68
+volume: 4A
+section: 7.1.2
+number: 68
+rating: M25
+pages: 97 to 132
+printing: V4A 1st ed.
+uses:
+  - TA42HTZQFG

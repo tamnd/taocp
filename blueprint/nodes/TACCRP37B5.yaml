@@ -1,0 +1,12 @@
+tag: TACCRP37B5
+ref: 1.2.11.3-1
+kind: exercise
+title: Exercise 1.2.11.3-1
+volume: "1"
+section: 1.2.11.3
+number: 1
+rating: HM20
+pages: 117 to 124
+printing: V1 3rd ed.
+uses:
+  - TAC9XV0GX3

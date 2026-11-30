@@ -1,0 +1,13 @@
+tag: TABFYS39X4
+ref: 4.6.1-18
+kind: exercise
+title: Exercise 4.6.1-18
+volume: "2"
+section: 4.6.1
+number: 18
+rating: M24
+recommended: true
+pages: 421 to 438
+printing: V2 3rd ed.
+uses:
+  - TASDVWCYRW

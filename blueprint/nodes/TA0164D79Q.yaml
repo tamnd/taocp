@@ -1,0 +1,12 @@
+tag: TA0164D79Q
+ref: 6.4-27
+kind: exercise
+title: Exercise 6.4-27
+volume: "3"
+section: "6.4"
+number: 27
+rating: M27
+pages: 513 to 558
+printing: V3 2nd ed.
+uses:
+  - TAC6E39R6A

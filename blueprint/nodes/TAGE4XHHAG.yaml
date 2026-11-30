@@ -1,0 +1,13 @@
+tag: TAGE4XHHAG
+ref: 1.2.6-17
+kind: exercise
+title: Exercise 1.2.6-17
+volume: "1"
+section: 1.2.6
+number: 17
+rating: M18
+pages: 53 to 74
+printing: V1 3rd ed.
+uses:
+  - TAK5XM05A4
+  - TA8N294CZG

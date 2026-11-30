@@ -1,0 +1,12 @@
+tag: TATE8ADSJM
+ref: 7.2.1.2-82
+kind: exercise
+title: Exercise 7.2.1.2-82
+volume: 4A
+section: 7.2.1.2
+number: 82
+rating: M21
+pages: 321 to 355
+printing: V4A 1st ed.
+uses:
+  - TA5EQ6ZQWN

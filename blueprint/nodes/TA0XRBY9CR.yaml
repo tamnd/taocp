@@ -1,0 +1,14 @@
+tag: TA0XRBY9CR
+ref: 5.4.2-29
+kind: exercise
+title: Exercise 5.4.2-29
+volume: "3"
+section: 5.4.2
+number: 29
+rating: M47
+pages: 267 to 287
+printing: V3 2nd ed.
+uses:
+  - TAG7EK3BBD
+flags:
+  - rating-check

@@ -1,0 +1,12 @@
+tag: TAMYZ3DV53
+ref: 5.2.4-17
+kind: exercise
+title: Exercise 5.2.4-17
+volume: "3"
+section: 5.2.4
+number: 17
+rating: "20"
+pages: 159 to 170
+printing: V3 2nd ed.
+uses:
+  - TAA14EYMBP

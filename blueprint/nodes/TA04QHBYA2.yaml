@@ -1,0 +1,12 @@
+tag: TA04QHBYA2
+ref: 4.7-20
+kind: exercise
+title: Exercise 4.7-20
+volume: "2"
+section: "4.7"
+number: 20
+rating: HM20
+pages: 525 to 537
+printing: V2 3rd ed.
+uses:
+  - TAJ9V5R1MW

@@ -1,0 +1,12 @@
+tag: TAVCKF2G96
+ref: 1.2.9-16
+kind: exercise
+title: Exercise 1.2.9-16
+volume: "1"
+section: 1.2.9
+number: 16
+rating: M22
+pages: 87 to 96
+printing: V1 3rd ed.
+uses:
+  - TAWP9BJC6K

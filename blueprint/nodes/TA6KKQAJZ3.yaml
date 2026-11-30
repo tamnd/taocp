@@ -1,0 +1,15 @@
+tag: TA6KKQAJZ3
+ref: 4.4-15
+kind: exercise
+title: Exercise 4.4-15
+volume: "2"
+section: "4.4"
+number: 15
+rating: M47
+pages: 319 to 329
+printing: V2 3rd ed.
+uses:
+  - TAB2H8F4XM
+  - TA1EYR94T0
+flags:
+  - rating-check

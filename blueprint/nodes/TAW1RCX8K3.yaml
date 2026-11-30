@@ -1,0 +1,12 @@
+tag: TAW1RCX8K3
+ref: 4.6.2-21
+kind: exercise
+title: Exercise 4.6.2-21
+volume: "2"
+section: 4.6.2
+number: 21
+rating: HM33
+pages: 439 to 460
+printing: V2 3rd ed.
+uses:
+  - TAX323240Y

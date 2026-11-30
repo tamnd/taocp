@@ -1,0 +1,12 @@
+tag: TACBRM4C5D
+ref: 7.2.2-78
+kind: exercise
+title: Exercise 7.2.2-78
+volume: 4B
+section: 7.2.2
+number: 78
+rating: "22"
+pages: 31 to 64
+printing: V4B 1st ed.
+uses:
+  - TAMER0RMQA

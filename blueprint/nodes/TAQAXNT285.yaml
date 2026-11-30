@@ -1,0 +1,15 @@
+tag: TAQAXNT285
+ref: 5.2.4-20
+kind: exercise
+title: Exercise 5.2.4-20
+volume: "3"
+section: 5.2.4
+number: 20
+rating: "47"
+pages: 159 to 170
+printing: V3 2nd ed.
+uses:
+  - TAXG8DB7TE
+  - TARQVXRZQ8
+flags:
+  - rating-check

@@ -1,0 +1,12 @@
+tag: TABV9AY40P
+ref: 5.3.4-44
+kind: exercise
+title: Exercise 5.3.4-44
+volume: "3"
+section: 5.3.4
+number: 44
+rating: "50"
+pages: 224 to 247
+printing: V3 2nd ed.
+flags:
+  - rating-check

@@ -1,0 +1,13 @@
+tag: TAXH91MTZM
+ref: MPR-39
+kind: exercise
+title: Exercise MPR-39
+volume: 4B
+section: MPR
+number: 39
+rating: HM46
+recommended: true
+pages: i to 30
+printing: V4B 1st ed.
+flags:
+  - rating-check

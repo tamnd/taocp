@@ -1,0 +1,12 @@
+tag: TA42BQ48YH
+ref: 1.4.4-10
+kind: exercise
+title: Exercise 1.4.4-10
+volume: "1"
+section: 1.4.4
+number: 10
+rating: "21"
+pages: 215 to 228
+printing: V1 3rd ed.
+uses:
+  - TA4A38GD5M

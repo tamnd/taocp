@@ -1,0 +1,12 @@
+tag: TABR14JJK9
+ref: 1.2.3-26
+kind: exercise
+title: Exercise 1.2.3-26
+volume: "1"
+section: 1.2.3
+number: 26
+rating: "25"
+pages: 28 to 38
+printing: V1 3rd ed.
+uses:
+  - TA5Y9VQMDN

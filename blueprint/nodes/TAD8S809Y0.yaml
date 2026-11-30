@@ -1,0 +1,12 @@
+tag: TAD8S809Y0
+ref: 3.2.1.1-10
+kind: exercise
+title: Exercise 3.2.1.1-10
+volume: "2"
+section: 3.2.1.1
+number: 10
+rating: M26
+pages: 12 to 16
+printing: V2 3rd ed.
+uses:
+  - TA91GBVJVC

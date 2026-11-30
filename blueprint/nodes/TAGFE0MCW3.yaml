@@ -1,0 +1,12 @@
+tag: TAGFE0MCW3
+ref: 1.3.3-36
+kind: exercise
+title: Exercise 1.3.3-36
+volume: "1"
+section: 1.3.3
+number: 36
+rating: "27"
+pages: 159 to 186
+printing: V1 3rd ed.
+uses:
+  - TAASTHAA4K

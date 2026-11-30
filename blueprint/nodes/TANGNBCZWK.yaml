@@ -1,0 +1,14 @@
+tag: TANGNBCZWK
+ref: 1.2.6-24
+kind: exercise
+title: Exercise 1.2.6-24
+volume: "1"
+section: 1.2.6
+number: 24
+rating: M15
+pages: 53 to 74
+printing: V1 3rd ed.
+uses:
+  - TA9A4TA168
+  - TAR4DR83K3
+  - TA60MA975H

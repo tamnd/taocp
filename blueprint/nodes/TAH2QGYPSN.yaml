@@ -1,0 +1,13 @@
+tag: TAH2QGYPSN
+ref: 1.2.5-10
+kind: exercise
+title: Exercise 1.2.5-10
+volume: "1"
+section: 1.2.5
+number: 10
+rating: HM20
+recommended: true
+pages: 45 to 52
+printing: V1 3rd ed.
+uses:
+  - TAV0E05XN6
