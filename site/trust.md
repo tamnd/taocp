@@ -23,7 +23,7 @@ Each row has one of four answers: yes, no, open (a person must decide), or not r
 
 ## The state
 
-No row has run yet. The first run is at milestone S1, when the first statements are stated. Spec 14 gives the full rules.
+No row of the table has run yet. The first fidelity checks have run on the first 20 stated exercises of Section 1.2: the table at the end of this page gives F1, F2 and F4 of each one. Spec 14 gives the full rules.
 
 ## AI work
 

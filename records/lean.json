@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/tamnd/taocp-lean",
-  "commit": "68ab364527bb1f8e69660a77587b84c6d9c79c98",
+  "commit": "783d66844e22e0cf167755e41f219bc3ce67fd0d",
   "toolchain": "4.36.0",
   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
   "built": "2026-11-30",
@@ -225,6 +225,325 @@
       "axioms": [],
       "type": "(self : TAOCP.CompMethod) → Set self.Q"
     },
+    "TAOCP.Fidelity.S1_2_1.ex10_f2": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 127,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "(∀ n ∈ Finset.Icc 10 40, n ^ 3 \u003c 2 ^ n) ∧ ¬9 ^ 3 \u003c 2 ^ 9"
+    },
+    "TAOCP.Fidelity.S1_2_1.ex11_brute": {
+      "kind": "def",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 133,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "ℕ → ℚ"
+    },
+    "TAOCP.Fidelity.S1_2_1.ex11_f2": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 138,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ n ∈ Finset.range 9,\n  ∑ k ∈ Finset.range (n + 1), (-1) ^ k * (2 * ↑k + 1) ^ 3 / ((2 * ↑k + 1) ^ 4 + 4) = TAOCP.S1_2_1.Ex11.answer n ∧\n    TAOCP.Fidelity.S1_2_1.ex11_brute n = TAOCP.S1_2_1.Ex11.answer n"
+    },
+    "TAOCP.Fidelity.S1_2_1.ex13_f1": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 146,
+      "axioms": [
+        "propext"
+      ],
+      "type": "∃ m n, 0 \u003c m ∧ 0 \u003c n"
+    },
+    "TAOCP.Fidelity.S1_2_1.ex13_f2": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 149,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ m ∈ Finset.Icc 1 8,\n  ∀ n ∈ Finset.Icc 1 8,\n    (∀ k ∈ Finset.range 41, (TAOCP.S1_2_1.Ex13.stepT^[k] (TAOCP.S1_2_1.start m n, 0)).2 ≤ 3 * n) ∧\n      (TAOCP.S1_2_1.Ex13.stepT^[3 * n] (TAOCP.S1_2_1.start m n, 0)).1.1 = TAOCP.S1_2_1.Label.done"
+    },
+    "TAOCP.Fidelity.S1_2_1.ex13_sharp": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 155,
+      "axioms": [],
+      "type": "(TAOCP.S1_2_1.Ex13.stepT^[3] (TAOCP.S1_2_1.start 1 1, 0)).2 = 3"
+    },
+    "TAOCP.Fidelity.S1_2_1.ex15_f1": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 161,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S1_2_1.Ex15.IsWellOrdering fun x y =\u003e x \u003c y"
+    },
+    "TAOCP.Fidelity.S1_2_1.ex15b_f2": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 174,
+      "axioms": [
+        "propext"
+      ],
+      "type": "TAOCP.S1_2_1.Ex15.b.answer 0 (-1) ∧\n  TAOCP.S1_2_1.Ex15.b.answer (-1) 1 ∧\n    TAOCP.S1_2_1.Ex15.b.answer 1 (-2) ∧\n      TAOCP.S1_2_1.Ex15.b.answer (-2) 2 ∧ TAOCP.S1_2_1.Ex15.b.answer 2 (-3) ∧ TAOCP.S1_2_1.Ex15.b.answer (-3) 3"
+    },
+    "TAOCP.Fidelity.S1_2_1.ex2_f1": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 35,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "1 ∈ {a | 0 \u003c a ∧ ∀ (n : ℕ), 1 ≤ n → a ^ (n - 1) = 1}"
+    },
+    "TAOCP.Fidelity.S1_2_1.ex2_f2": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 39,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "(∀ n ∈ Finset.Icc 1 8, 1 ^ (n - 1) = 1) ∧\n  (∃ n ∈ Finset.Icc 1 8, 2 ^ (n - 1) ≠ 1) ∧ ∃ n ∈ Finset.Icc 1 8, (1 / 2) ^ (n - 1) ≠ 1"
+    },
+    "TAOCP.Fidelity.S1_2_1.ex3_brute": {
+      "kind": "def",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 47,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "ℕ → ℚ"
+    },
+    "TAOCP.Fidelity.S1_2_1.ex3_f1": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 51,
+      "axioms": [],
+      "type": "∃ n, 1 ≤ n"
+    },
+    "TAOCP.Fidelity.S1_2_1.ex3_f2": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 54,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ n ∈ Finset.Icc 1 8,\n  ∑ k ∈ Finset.Ico 1 n, 1 / (↑k * (↑k + 1)) = TAOCP.S1_2_1.Ex3.answer n ∧\n    TAOCP.Fidelity.S1_2_1.ex3_brute n = TAOCP.S1_2_1.Ex3.answer n"
+    },
+    "TAOCP.Fidelity.S1_2_1.ex5_isPrime_iff": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 62,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (p : ℕ), TAOCP.S1_2_1.Ex5.IsPrime p ↔ Nat.Prime p"
+    },
+    "TAOCP.Fidelity.S1_2_1.ex6_f1": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 76,
+      "axioms": [],
+      "type": "(TAOCP.S1_2_1.step^[3] (TAOCP.S1_2_1.start 1769 551)).1 = TAOCP.S1_2_1.Label.E4 ∧\n  TAOCP.S1_2_1.Eq6 (TAOCP.S1_2_1.step^[3] (TAOCP.S1_2_1.start 1769 551)).2 ∧\n    ↑(TAOCP.S1_2_1.step^[3] (TAOCP.S1_2_1.start 1769 551)).2.c =\n      ↑(TAOCP.S1_2_1.step^[3] (TAOCP.S1_2_1.start 1769 551)).2.q *\n          ↑(TAOCP.S1_2_1.step^[3] (TAOCP.S1_2_1.start 1769 551)).2.d +\n        ↑(TAOCP.S1_2_1.step^[3] (TAOCP.S1_2_1.start 1769 551)).2.r"
+    },
+    "TAOCP.Fidelity.S1_2_1.ex6_f2": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 83,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ m ∈ Finset.Icc 1 6,\n  ∀ n ∈ Finset.Icc 1 6, ∀ k ∈ Finset.Icc 1 40, TAOCP.S1_2_1.Eq6 (TAOCP.S1_2_1.step^[k] (TAOCP.S1_2_1.start m n)).2"
+    },
+    "TAOCP.Fidelity.S1_2_1.ex7_brute": {
+      "kind": "def",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 90,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "ℕ → ℚ"
+    },
+    "TAOCP.Fidelity.S1_2_1.ex7_f2": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 95,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ n ∈ Finset.range 9,\n  ∑ k ∈ Finset.Icc 1 n, (-1) ^ (n + k) * ↑k ^ 2 = TAOCP.S1_2_1.Ex7.answer n ∧\n    TAOCP.Fidelity.S1_2_1.ex7_brute n = TAOCP.S1_2_1.Ex7.answer n"
+    },
+    "TAOCP.Fidelity.S1_2_1.ex8a_f2": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 103,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ n ∈ Finset.Icc 1 8,\n  ∑ k ∈ Finset.range n, (↑n ^ 2 - ↑n + 1 + 2 * ↑k) = ↑n ^ 3 ∧\n    (List.filter (fun j =\u003e decide (n ^ 2 - n + 1 ≤ j ∧ j ≤ n ^ 2 + n - 1 ∧ j % 2 = 1)) (List.range (n ^ 3 + 1))).sum =\n      n ^ 3"
+    },
+    "TAOCP.Fidelity.S1_2_1.ex8b_f2": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 110,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ n ∈ Finset.range 9, ∑ k ∈ Finset.Icc 1 n, k ^ 3 = (∑ k ∈ Finset.Icc 1 n, k) ^ 2"
+    },
+    "TAOCP.Fidelity.S1_2_1.ex9_f1": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 117,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "0 \u003c 1 / 2 ∧ 1 / 2 \u003c 1"
+    },
+    "TAOCP.Fidelity.S1_2_1.ex9_f2": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 120,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ a ∈ {1 / 4, 1 / 2, 3 / 4}, ∀ n ∈ Finset.range 9, 1 - ↑n * a ≤ (1 - a) ^ n"
+    },
+    "TAOCP.Fidelity.S1_2_1.instDecidablePredStoreEq6": {
+      "kind": "def",
+      "file": "TAOCP/Fidelity/S1_2_1.lean",
+      "line": 74,
+      "axioms": [],
+      "type": "DecidablePred TAOCP.S1_2_1.Eq6"
+    },
+    "TAOCP.Fidelity.S1_2_2.ex1_f2": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_2.lean",
+      "line": 25,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ q ∈ {1, 1 / 2, 1 / 1000, 3 / 7}, 0 \u003c q / 2 ∧ q / 2 \u003c q"
+    },
+    "TAOCP.Fidelity.S1_2_2.ex2_f1": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_2.lean",
+      "line": 36,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S1_2_2.Ex2.IsDecimalExpansion 1 fun i =\u003e if i = 0 then 2 else if i = 1 then 4 else 0"
+    },
+    "TAOCP.Fidelity.S1_2_2.ex2_f2": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_2.lean",
+      "line": 31,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "(∀ i ∈ Finset.range 50, TAOCP.S1_2_2.Ex2.digits i \u003c 10) ∧ ∀ i ∈ Finset.Ico 2 50, TAOCP.S1_2_2.Ex2.digits i = 9"
+    },
+    "TAOCP.Fidelity.S1_2_2.ex3_f2": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_2.lean",
+      "line": 46,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S1_2_2.Ex3.answer = 1 / (-3 * -3 * -3)"
+    },
+    "TAOCP.Fidelity.S1_2_2.ex4_f2": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_2.lean",
+      "line": 52,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "4 ^ 3 = (1 / (125 / 1000)) ^ 2"
+    },
+    "TAOCP.Fidelity.S1_2_2.ex7_f1": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_2.lean",
+      "line": 78,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "0 \u003c 2"
+    },
+    "TAOCP.Fidelity.S1_2_2.ex7_ipow_eq_zpow": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_2.lean",
+      "line": 58,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (b : ℝ) (n : ℤ), TAOCP.S1_2_2.Ex7.ipow b n = b ^ n"
+    },
+    "TAOCP.Fidelity.S1_2_2.ex8_f1": {
+      "kind": "theorem",
+      "file": "TAOCP/Fidelity/S1_2_2.lean",
+      "line": 83,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "0 \u003c 2 ∧ 0 \u003c 4 ∧ 0 \u003c 2 ∧ 2 ^ 2 = 4"
+    },
     "TAOCP.S1_1.LabelE": {
       "kind": "inductive",
       "file": "TAOCP/V1/S1_1.lean",
@@ -435,6 +754,994 @@
       "file": "TAOCP/V1/S1_1.lean",
       "line": 65,
       "axioms": [],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Eq6": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 79,
+      "axioms": [],
+      "type": "TAOCP.S1_2_1.Store → Prop"
+    },
+    "TAOCP.S1_2_1.Ex1.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex1.lean",
+      "line": 18,
+      "axioms": [],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Ex10.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex10.lean",
+      "line": 18,
+      "axioms": [
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Ex11.answer": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex11.lean",
+      "line": 18,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "ℕ → ℚ"
+    },
+    "TAOCP.S1_2_1.Ex11.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex11.lean",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Ex12.Label": {
+      "kind": "inductive",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 20,
+      "axioms": [],
+      "type": "Type"
+    },
+    "TAOCP.S1_2_1.Ex12.Label.E1.sizeOf_spec": {
+      "kind": "theorem",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "axioms": [],
+      "type": "sizeOf TAOCP.S1_2_1.Ex12.Label.E1 = 1"
+    },
+    "TAOCP.S1_2_1.Ex12.Label.E2.sizeOf_spec": {
+      "kind": "theorem",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "axioms": [],
+      "type": "sizeOf TAOCP.S1_2_1.Ex12.Label.E2 = 1"
+    },
+    "TAOCP.S1_2_1.Ex12.Label.E3.sizeOf_spec": {
+      "kind": "theorem",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "axioms": [],
+      "type": "sizeOf TAOCP.S1_2_1.Ex12.Label.E3 = 1"
+    },
+    "TAOCP.S1_2_1.Ex12.Label.E4.sizeOf_spec": {
+      "kind": "theorem",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "axioms": [],
+      "type": "sizeOf TAOCP.S1_2_1.Ex12.Label.E4 = 1"
+    },
+    "TAOCP.S1_2_1.Ex12.Label.ctorElimType": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "axioms": [],
+      "type": "{motive : TAOCP.S1_2_1.Ex12.Label → Sort u} → ℕ → Sort (max 1 u)"
+    },
+    "TAOCP.S1_2_1.Ex12.Label.ctorIdx": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "axioms": [],
+      "type": "TAOCP.S1_2_1.Ex12.Label → ℕ"
+    },
+    "TAOCP.S1_2_1.Ex12.Label.done.sizeOf_spec": {
+      "kind": "theorem",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "axioms": [],
+      "type": "sizeOf TAOCP.S1_2_1.Ex12.Label.done = 1"
+    },
+    "TAOCP.S1_2_1.Ex12.Label.noConfusionType": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "axioms": [],
+      "type": "Sort v✝ → TAOCP.S1_2_1.Ex12.Label → TAOCP.S1_2_1.Ex12.Label → Sort v✝"
+    },
+    "TAOCP.S1_2_1.Ex12.Store": {
+      "kind": "inductive",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 28,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Type"
+    },
+    "TAOCP.S1_2_1.Ex12.Store.a": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 33,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S1_2_1.Ex12.Store → ℤ"
+    },
+    "TAOCP.S1_2_1.Ex12.Store.a'": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 32,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S1_2_1.Ex12.Store → ℤ"
+    },
+    "TAOCP.S1_2_1.Ex12.Store.b": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 35,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S1_2_1.Ex12.Store → ℤ"
+    },
+    "TAOCP.S1_2_1.Ex12.Store.b'": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 34,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S1_2_1.Ex12.Store → ℤ"
+    },
+    "TAOCP.S1_2_1.Ex12.Store.c": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 36,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S1_2_1.Ex12.Store → ℝ"
+    },
+    "TAOCP.S1_2_1.Ex12.Store.ctorIdx": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S1_2_1.Ex12.Store → ℕ"
+    },
+    "TAOCP.S1_2_1.Ex12.Store.d": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 37,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S1_2_1.Ex12.Store → ℝ"
+    },
+    "TAOCP.S1_2_1.Ex12.Store.m": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 30,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S1_2_1.Ex12.Store → ℝ"
+    },
+    "TAOCP.S1_2_1.Ex12.Store.mk.inj": {
+      "kind": "theorem",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {m n : ℝ} {a' a b' b : ℤ} {c d : ℝ} {q : ℤ} {r m_1 n_1 : ℝ} {a'_1 a_1 b'_1 b_1 : ℤ} {c_1 d_1 : ℝ} {q_1 : ℤ} {r_1 : ℝ},\n  { m := m, n := n, a' := a', a := a, b' := b', b := b, c := c, d := d, q := q, r := r } =\n      { m := m_1, n := n_1, a' := a'_1, a := a_1, b' := b'_1, b := b_1, c := c_1, d := d_1, q := q_1, r := r_1 } →\n    m = m_1 ∧ n = n_1 ∧ a' = a'_1 ∧ a = a_1 ∧ b' = b'_1 ∧ b = b_1 ∧ c = c_1 ∧ d = d_1 ∧ q = q_1 ∧ r = r_1"
+    },
+    "TAOCP.S1_2_1.Ex12.Store.mk.injEq": {
+      "kind": "theorem",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (m n : ℝ) (a' a b' b : ℤ) (c d : ℝ) (q : ℤ) (r m_1 n_1 : ℝ) (a'_1 a_1 b'_1 b_1 : ℤ) (c_1 d_1 : ℝ) (q_1 : ℤ) (r_1 : ℝ),\n  ({ m := m, n := n, a' := a', a := a, b' := b', b := b, c := c, d := d, q := q, r := r } =\n      { m := m_1, n := n_1, a' := a'_1, a := a_1, b' := b'_1, b := b_1, c := c_1, d := d_1, q := q_1, r := r_1 }) =\n    (m = m_1 ∧ n = n_1 ∧ a' = a'_1 ∧ a = a_1 ∧ b' = b'_1 ∧ b = b_1 ∧ c = c_1 ∧ d = d_1 ∧ q = q_1 ∧ r = r_1)"
+    },
+    "TAOCP.S1_2_1.Ex12.Store.mk.sizeOf_spec": {
+      "kind": "theorem",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (m n : ℝ) (a' a b' b : ℤ) (c d : ℝ) (q : ℤ) (r : ℝ),\n  sizeOf { m := m, n := n, a' := a', a := a, b' := b', b := b, c := c, d := d, q := q, r := r } =\n    1 + sizeOf m + sizeOf n + sizeOf a' + sizeOf a + sizeOf b' + sizeOf b + sizeOf c + sizeOf d + sizeOf q + sizeOf r"
+    },
+    "TAOCP.S1_2_1.Ex12.Store.n": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 31,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S1_2_1.Ex12.Store → ℝ"
+    },
+    "TAOCP.S1_2_1.Ex12.Store.noConfusionType": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Sort u → TAOCP.S1_2_1.Ex12.Store → TAOCP.S1_2_1.Ex12.Store → Sort u"
+    },
+    "TAOCP.S1_2_1.Ex12.Store.q": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 38,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S1_2_1.Ex12.Store → ℤ"
+    },
+    "TAOCP.S1_2_1.Ex12.Store.r": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 39,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S1_2_1.Ex12.Store → ℝ"
+    },
+    "TAOCP.S1_2_1.Ex12.start": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 51,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "ℝ → ℝ → TAOCP.S1_2_1.Ex12.Label × TAOCP.S1_2_1.Ex12.Store"
+    },
+    "TAOCP.S1_2_1.Ex12.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 54,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Ex12.step": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 41,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S1_2_1.Ex12.Label × TAOCP.S1_2_1.Ex12.Store → TAOCP.S1_2_1.Ex12.Label × TAOCP.S1_2_1.Ex12.Store"
+    },
+    "TAOCP.S1_2_1.Ex13.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex13.lean",
+      "line": 25,
+      "axioms": [],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Ex13.stepT": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex13.lean",
+      "line": 21,
+      "axioms": [],
+      "type": "(TAOCP.S1_2_1.Label × TAOCP.S1_2_1.Store) × ℕ → (TAOCP.S1_2_1.Label × TAOCP.S1_2_1.Store) × ℕ"
+    },
+    "TAOCP.S1_2_1.Ex15.HasLeast": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex15.lean",
+      "line": 36,
+      "axioms": [],
+      "type": "{S : Type} → (S → S → Prop) → Prop"
+    },
+    "TAOCP.S1_2_1.Ex15.IsWellOrdering": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex15.lean",
+      "line": 40,
+      "axioms": [],
+      "type": "{S : Type} → (S → S → Prop) → Prop"
+    },
+    "TAOCP.S1_2_1.Ex15.Transitive'": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex15.lean",
+      "line": 28,
+      "axioms": [],
+      "type": "{S : Type} → (S → S → Prop) → Prop"
+    },
+    "TAOCP.S1_2_1.Ex15.Trichotomous'": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex15.lean",
+      "line": 32,
+      "axioms": [],
+      "type": "{S : Type} → (S → S → Prop) → Prop"
+    },
+    "TAOCP.S1_2_1.Ex15.a.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex15.lean",
+      "line": 56,
+      "axioms": [],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Ex15.b.answer": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex15.lean",
+      "line": 62,
+      "axioms": [
+        "propext"
+      ],
+      "type": "ℤ → ℤ → Prop"
+    },
+    "TAOCP.S1_2_1.Ex15.b.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex15.lean",
+      "line": 65,
+      "axioms": [
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Ex15.c.answer": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex15.lean",
+      "line": 71,
+      "axioms": [],
+      "type": "Bool"
+    },
+    "TAOCP.S1_2_1.Ex15.c.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex15.lean",
+      "line": 73,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Ex15.d.answer": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex15.lean",
+      "line": 80,
+      "axioms": [],
+      "type": "Bool"
+    },
+    "TAOCP.S1_2_1.Ex15.d.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex15.lean",
+      "line": 82,
+      "axioms": [],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Ex15.e.answer": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex15.lean",
+      "line": 90,
+      "axioms": [],
+      "type": "Bool"
+    },
+    "TAOCP.S1_2_1.Ex15.e.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex15.lean",
+      "line": 92,
+      "axioms": [
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Ex15.f.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex15.lean",
+      "line": 100,
+      "axioms": [],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Ex15.g.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex15.lean",
+      "line": 108,
+      "axioms": [],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Ex15.lexSeq": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex15.lean",
+      "line": 48,
+      "axioms": [
+        "propext"
+      ],
+      "type": "{S : Type} → (S → S → Prop) → List S → List S → Prop"
+    },
+    "TAOCP.S1_2_1.Ex15.lexTuple": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex15.lean",
+      "line": 44,
+      "axioms": [],
+      "type": "{S : Type} → (S → S → Prop) → (n : ℕ) → (Fin n → S) → (Fin n → S) → Prop"
+    },
+    "TAOCP.S1_2_1.Ex2.answer": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex2.lean",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Set ℝ"
+    },
+    "TAOCP.S1_2_1.Ex2.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex2.lean",
+      "line": 23,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Ex3.answer": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex3.lean",
+      "line": 18,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "ℕ → ℚ"
+    },
+    "TAOCP.S1_2_1.Ex3.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex3.lean",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Ex4.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex4.lean",
+      "line": 18,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Ex5.IsPrime": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex5.lean",
+      "line": 18,
+      "axioms": [],
+      "type": "ℕ → Prop"
+    },
+    "TAOCP.S1_2_1.Ex5.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex5.lean",
+      "line": 21,
+      "axioms": [],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Ex6.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex6.lean",
+      "line": 19,
+      "axioms": [],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Ex7.answer": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex7.lean",
+      "line": 18,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "ℕ → ℚ"
+    },
+    "TAOCP.S1_2_1.Ex7.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex7.lean",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Ex8.a.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex8.lean",
+      "line": 24,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Ex8.b.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex8.lean",
+      "line": 31,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Ex9.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_1/Ex9.lean",
+      "line": 18,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_1.Label": {
+      "kind": "inductive",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 23,
+      "axioms": [],
+      "type": "Type"
+    },
+    "TAOCP.S1_2_1.Label.E1.sizeOf_spec": {
+      "kind": "theorem",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "axioms": [],
+      "type": "sizeOf TAOCP.S1_2_1.Label.E1 = 1"
+    },
+    "TAOCP.S1_2_1.Label.E2.sizeOf_spec": {
+      "kind": "theorem",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "axioms": [],
+      "type": "sizeOf TAOCP.S1_2_1.Label.E2 = 1"
+    },
+    "TAOCP.S1_2_1.Label.E3.sizeOf_spec": {
+      "kind": "theorem",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "axioms": [],
+      "type": "sizeOf TAOCP.S1_2_1.Label.E3 = 1"
+    },
+    "TAOCP.S1_2_1.Label.E4.sizeOf_spec": {
+      "kind": "theorem",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "axioms": [],
+      "type": "sizeOf TAOCP.S1_2_1.Label.E4 = 1"
+    },
+    "TAOCP.S1_2_1.Label.ctorElimType": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "axioms": [],
+      "type": "{motive : TAOCP.S1_2_1.Label → Sort u} → ℕ → Sort (max 1 u)"
+    },
+    "TAOCP.S1_2_1.Label.ctorIdx": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "axioms": [],
+      "type": "TAOCP.S1_2_1.Label → ℕ"
+    },
+    "TAOCP.S1_2_1.Label.done.sizeOf_spec": {
+      "kind": "theorem",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "axioms": [],
+      "type": "sizeOf TAOCP.S1_2_1.Label.done = 1"
+    },
+    "TAOCP.S1_2_1.Label.noConfusionType": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "axioms": [],
+      "type": "Sort v✝ → TAOCP.S1_2_1.Label → TAOCP.S1_2_1.Label → Sort v✝"
+    },
+    "TAOCP.S1_2_1.Label.ofNat": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "axioms": [],
+      "type": "ℕ → TAOCP.S1_2_1.Label"
+    },
+    "TAOCP.S1_2_1.Label.ofNat_ctorIdx": {
+      "kind": "theorem",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "axioms": [],
+      "type": "∀ (x : TAOCP.S1_2_1.Label), TAOCP.S1_2_1.Label.ofNat x.ctorIdx = x"
+    },
+    "TAOCP.S1_2_1.Store": {
+      "kind": "inductive",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 32,
+      "axioms": [],
+      "type": "Type"
+    },
+    "TAOCP.S1_2_1.Store.a": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 37,
+      "axioms": [],
+      "type": "TAOCP.S1_2_1.Store → ℤ"
+    },
+    "TAOCP.S1_2_1.Store.a'": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 36,
+      "axioms": [],
+      "type": "TAOCP.S1_2_1.Store → ℤ"
+    },
+    "TAOCP.S1_2_1.Store.b": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 39,
+      "axioms": [],
+      "type": "TAOCP.S1_2_1.Store → ℤ"
+    },
+    "TAOCP.S1_2_1.Store.b'": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 38,
+      "axioms": [],
+      "type": "TAOCP.S1_2_1.Store → ℤ"
+    },
+    "TAOCP.S1_2_1.Store.c": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 40,
+      "axioms": [],
+      "type": "TAOCP.S1_2_1.Store → ℕ"
+    },
+    "TAOCP.S1_2_1.Store.ctorIdx": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "axioms": [],
+      "type": "TAOCP.S1_2_1.Store → ℕ"
+    },
+    "TAOCP.S1_2_1.Store.d": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 41,
+      "axioms": [],
+      "type": "TAOCP.S1_2_1.Store → ℕ"
+    },
+    "TAOCP.S1_2_1.Store.e4": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 46,
+      "axioms": [],
+      "type": "TAOCP.S1_2_1.Store → TAOCP.S1_2_1.Store"
+    },
+    "TAOCP.S1_2_1.Store.m": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 34,
+      "axioms": [],
+      "type": "TAOCP.S1_2_1.Store → ℕ"
+    },
+    "TAOCP.S1_2_1.Store.mk.inj": {
+      "kind": "theorem",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "axioms": [],
+      "type": "∀ {m n : ℕ} {a' a b' b : ℤ} {c d q r m_1 n_1 : ℕ} {a'_1 a_1 b'_1 b_1 : ℤ} {c_1 d_1 q_1 r_1 : ℕ},\n  { m := m, n := n, a' := a', a := a, b' := b', b := b, c := c, d := d, q := q, r := r } =\n      { m := m_1, n := n_1, a' := a'_1, a := a_1, b' := b'_1, b := b_1, c := c_1, d := d_1, q := q_1, r := r_1 } →\n    m = m_1 ∧ n = n_1 ∧ a' = a'_1 ∧ a = a_1 ∧ b' = b'_1 ∧ b = b_1 ∧ c = c_1 ∧ d = d_1 ∧ q = q_1 ∧ r = r_1"
+    },
+    "TAOCP.S1_2_1.Store.mk.injEq": {
+      "kind": "theorem",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "axioms": [
+        "propext"
+      ],
+      "type": "∀ (m n : ℕ) (a' a b' b : ℤ) (c d q r m_1 n_1 : ℕ) (a'_1 a_1 b'_1 b_1 : ℤ) (c_1 d_1 q_1 r_1 : ℕ),\n  ({ m := m, n := n, a' := a', a := a, b' := b', b := b, c := c, d := d, q := q, r := r } =\n      { m := m_1, n := n_1, a' := a'_1, a := a_1, b' := b'_1, b := b_1, c := c_1, d := d_1, q := q_1, r := r_1 }) =\n    (m = m_1 ∧ n = n_1 ∧ a' = a'_1 ∧ a = a_1 ∧ b' = b'_1 ∧ b = b_1 ∧ c = c_1 ∧ d = d_1 ∧ q = q_1 ∧ r = r_1)"
+    },
+    "TAOCP.S1_2_1.Store.mk.sizeOf_spec": {
+      "kind": "theorem",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "axioms": [],
+      "type": "∀ (m n : ℕ) (a' a b' b : ℤ) (c d q r : ℕ),\n  sizeOf { m := m, n := n, a' := a', a := a, b' := b', b := b, c := c, d := d, q := q, r := r } =\n    1 + sizeOf m + sizeOf n + sizeOf a' + sizeOf a + sizeOf b' + sizeOf b + sizeOf c + sizeOf d + sizeOf q + sizeOf r"
+    },
+    "TAOCP.S1_2_1.Store.n": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 35,
+      "axioms": [],
+      "type": "TAOCP.S1_2_1.Store → ℕ"
+    },
+    "TAOCP.S1_2_1.Store.noConfusionType": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "axioms": [],
+      "type": "Sort u → TAOCP.S1_2_1.Store → TAOCP.S1_2_1.Store → Sort u"
+    },
+    "TAOCP.S1_2_1.Store.q": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 42,
+      "axioms": [],
+      "type": "TAOCP.S1_2_1.Store → ℕ"
+    },
+    "TAOCP.S1_2_1.Store.r": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 43,
+      "axioms": [],
+      "type": "TAOCP.S1_2_1.Store → ℕ"
+    },
+    "TAOCP.S1_2_1.algorithmE": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 61,
+      "axioms": [],
+      "type": "TAOCP.CompMethod"
+    },
+    "TAOCP.S1_2_1.algorithmE_f": {
+      "kind": "theorem",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 72,
+      "axioms": [],
+      "type": "TAOCP.S1_2_1.algorithmE.f = TAOCP.S1_2_1.step"
+    },
+    "TAOCP.S1_2_1.instDecidableEqLabel": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 30,
+      "axioms": [],
+      "type": "DecidableEq TAOCP.S1_2_1.Label"
+    },
+    "TAOCP.S1_2_1.instDecidableEqStore": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 44,
+      "axioms": [],
+      "type": "DecidableEq TAOCP.S1_2_1.Store"
+    },
+    "TAOCP.S1_2_1.instDecidableEqStore.decEq": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 44,
+      "axioms": [],
+      "type": "(x x_1 : TAOCP.S1_2_1.Store) → Decidable (x = x_1)"
+    },
+    "TAOCP.S1_2_1.instReprLabel": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 30,
+      "axioms": [],
+      "type": "Repr TAOCP.S1_2_1.Label"
+    },
+    "TAOCP.S1_2_1.instReprLabel.repr": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 30,
+      "axioms": [],
+      "type": "TAOCP.S1_2_1.Label → ℕ → Std.Format"
+    },
+    "TAOCP.S1_2_1.instReprStore": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 44,
+      "axioms": [
+        "propext"
+      ],
+      "type": "Repr TAOCP.S1_2_1.Store"
+    },
+    "TAOCP.S1_2_1.instReprStore.repr": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 44,
+      "axioms": [
+        "propext"
+      ],
+      "type": "TAOCP.S1_2_1.Store → ℕ → Std.Format"
+    },
+    "TAOCP.S1_2_1.start": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 58,
+      "axioms": [],
+      "type": "ℕ → ℕ → TAOCP.S1_2_1.Label × TAOCP.S1_2_1.Store"
+    },
+    "TAOCP.S1_2_1.step": {
+      "kind": "def",
+      "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 50,
+      "axioms": [],
+      "type": "TAOCP.S1_2_1.Label × TAOCP.S1_2_1.Store → TAOCP.S1_2_1.Label × TAOCP.S1_2_1.Store"
+    },
+    "TAOCP.S1_2_2.Ex1.answer": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_2/Ex1.lean",
+      "line": 18,
+      "axioms": [],
+      "type": "Bool"
+    },
+    "TAOCP.S1_2_2.Ex1.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_2/Ex1.lean",
+      "line": 20,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_2.Ex2.IsDecimalExpansion": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_2/Ex2.lean",
+      "line": 20,
+      "axioms": [],
+      "type": "ℤ → (ℕ → ℕ) → Prop"
+    },
+    "TAOCP.S1_2_2.Ex2.answer": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_2/Ex2.lean",
+      "line": 27,
+      "axioms": [],
+      "type": "Bool"
+    },
+    "TAOCP.S1_2_2.Ex2.digits": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_2/Ex2.lean",
+      "line": 24,
+      "axioms": [],
+      "type": "ℕ → ℕ"
+    },
+    "TAOCP.S1_2_2.Ex2.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_2/Ex2.lean",
+      "line": 29,
+      "axioms": [],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_2.Ex3.answer": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_2/Ex3.lean",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "ℚ"
+    },
+    "TAOCP.S1_2_2.Ex3.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_2/Ex3.lean",
+      "line": 22,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_2.Ex4.answer": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_2/Ex4.lean",
+      "line": 18,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "ℝ"
+    },
+    "TAOCP.S1_2_2.Ex4.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_2/Ex4.lean",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_2.Ex7.ipow": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_2/Ex7.lean",
+      "line": 30,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "ℝ → ℤ → ℝ"
+    },
+    "TAOCP.S1_2_2.Ex7.negPow": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_2/Ex7.lean",
+      "line": 25,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "ℝ → ℕ → ℝ"
+    },
+    "TAOCP.S1_2_2.Ex7.posPow": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_2/Ex7.lean",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "ℝ → ℕ → ℝ"
+    },
+    "TAOCP.S1_2_2.Ex7.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_2/Ex7.lean",
+      "line": 35,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_2.Ex8.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_2/Ex8.lean",
+      "line": 18,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
       "type": "Prop"
     },
     "TAOCP.binom": {
