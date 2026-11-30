@@ -1,0 +1,11 @@
+tag: TAV36Q7KCT
+ref: 1.2.10-anal-algM
+kind: analysis
+title: The running time of Algorithm 1.2.10M
+volume: "1"
+section: 1.2.10
+pages: 97 to 107
+printing: V1 3rd ed.
+summary: The running time of Algorithm 1.2.10M is a sum of step counts. All counts but one are fixed by n, and the analysis studies the count A.
+uses:
+  - TA2D92P953

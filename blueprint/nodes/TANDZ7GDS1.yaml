@@ -1,0 +1,9 @@
+tag: TANDZ7GDS1
+ref: 1.2.1-thm-induction
+kind: theorem
+title: The principle of induction
+volume: "1"
+section: 1.2.1
+pages: 11 to 20
+printing: V1 3rd ed.
+summary: A property of the positive integers holds for all of them when it holds for 1 and when each case follows from the earlier cases.

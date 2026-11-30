@@ -1,0 +1,9 @@
+tag: TADG3DSZBK
+ref: 1.2.1-ex-partitions
+kind: example
+title: A pattern of small cases that fails
+volume: "1"
+section: 1.2.1
+pages: 11 to 20
+printing: V1 3rd ed.
+summary: The numbers of partitions follow a pattern for small cases and then break it. A guess from small cases is not a proof.

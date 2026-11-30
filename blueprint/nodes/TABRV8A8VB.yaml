@@ -1,0 +1,9 @@
+tag: TABRV8A8VB
+ref: 1.1-def-algorithm
+kind: definition
+title: The definition of an algorithm
+volume: "1"
+section: "1.1"
+pages: 1 to 9
+printing: V1 3rd ed.
+summary: An algorithm is a finite set of rules with five properties. It stops, each step is exact, it has inputs, it has outputs, and each step can be done by hand.

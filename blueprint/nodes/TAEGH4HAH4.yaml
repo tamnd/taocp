@@ -1,0 +1,9 @@
+tag: TAEGH4HAH4
+ref: 1.2.11.1-def-O
+kind: definition
+title: The O notation
+volume: "1"
+section: 1.2.11.1
+pages: 108 to 112
+printing: V1 3rd ed.
+summary: O(f(n)) stands for a set of functions bounded by a constant times f(n) for large n. An equation with O states that one set is inside another.
