@@ -6,6 +6,7 @@ All changes that a reader can see are in this file. The format follows Keep a Ch
 
 ### Added
 
+- The spec records the decisions of Q-02 and Q-03, the counts with Section 1.2.11.1 (5,372 exercises, 874 in Volume 1, 387 in Section 1.2), and the auxiliary axiom of `native_decide` in Lean v4.36.0.
 - Spec 07.5: the reference form `<section>-<short kind>-<name>` for the items that the book does not number, such as `1.1-def-algorithm` and `1.2.1-thm-induction`, and the form `Law <section><letter>` for a law.
 - `blueprint/unnumbered.yaml`, the list of the 17 items of Sections 1.1 and 1.2 that the book does not number, and their nodes: 10 definitions, 3 theorems, 2 analyses and 2 examples. The nodes of Laws 1.2.4A to 1.2.4D, and the uses edges of the exercises of Section 1.2.4 to them.
 - `records/fidelity.json`, from `taocp fidelity run` on the first 20 stated exercises of Section 1.2: F1, F2 and F4 of each one, with no failed check. The trust page shows them.

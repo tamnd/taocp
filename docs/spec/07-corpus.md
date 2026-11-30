@@ -56,18 +56,18 @@ The answers go only to the roles that need them (F3, the `stater` and the `check
 
 | Volume | Exercises | 00 to 10 | 11 to 20 | 21 to 30 | 31 to 40 | 41 to 45 | 46 to 49 | 50 | ? or above 50 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 861 | 124 | 241 | 431 | 50 | 7 | 6 | 2 | 0 |
+| 1 | 874 | 124 | 241 | 431 | 50 | 7 | 6 | 2 | 0 |
 | 2 | 890 | 49 | 176 | 501 | 116 | 15 | 21 | 7 | 5 |
 | 3 | 942 | 35 | 217 | 514 | 97 | 50 | 25 | 3 | 1 |
 | 4A | 1,464 | 25 | 340 | 894 | 144 | 14 | 44 | 1 | 2 |
 | 4B | 1,202 | 22 | 279 | 787 | 83 | 11 | 17 | 1 | 2 |
-| **Total** | **5,359** | 255 | 1,253 | 3,127 | 490 | 97 | 113 | 14 | 10 |
+| **Total** | **5,372** | 255 | 1,253 | 3,127 | 490 | 97 | 113 | 14 | 10 |
 
-The parse that 02.4 cites counted the same 210 ratings of 41 to 49, and 17 ratings of 50, not 14. The difference is in the treatment of the strings of 7.1. The S0 indexer reads every rating of 41 or more from the PDF, and the table above is replaced by the indexer's report.
+The first parse missed the 13 exercises of Section 1.2.11.1, because the private section file stopped at the end of book page 110. The indexer found the gap, and tamnd/taocp#19 added them, so Volume 1 has 874 exercises and the total is 5,372. The rating columns do not yet include the 13 exercises. The parse that 02.4 cites counted the same 210 ratings of 41 to 49, and 17 ratings of 50, not 14. The difference is in the treatment of the strings of 7.1. The S0 indexer reads every rating of 41 or more from the PDF, and the table above is replaced by the indexer's report.
 
 **Markers:** 2,301 M, 615 HM, 1,110 recommended (▶) (03.6).
 
-**Sections with exercises:** 40 in Volume 1, 34 in Volume 2, 35 in Volume 3, 11 in Volume 4A (the 10 sections of 7.1 and 7.2.1, and the opening of Chapter 7), 4 in Volume 4B (MPR, 7.2.2, 7.2.2.1, 7.2.2.2). Section 1.2 has 374 exercises in its 11 subsections and its 3 sub-subsections of 1.2.11 (Target T, 04.12).
+**Sections with exercises:** 40 in Volume 1, 34 in Volume 2, 35 in Volume 3, 11 in Volume 4A (the 10 sections of 7.1 and 7.2.1, and the opening of Chapter 7), 4 in Volume 4B (MPR, 7.2.2, 7.2.2.1, 7.2.2.2). Section 1.2 has 387 exercises in its 11 subsections and its 3 sub-subsections of 1.2.11 (Target T, 04.12).
 
 **Cross-check with public counts** (B §1.7):
 - 4A: "approximately 1500" (publisher) [S]; the files have 1,464.
@@ -78,7 +78,7 @@ The parse that 02.4 cites counted the same 210 ratings of 41 to 49, and 17 ratin
 
 **Other items** (estimates until the indexer counts them, 02.4): about 200 to 250 algorithms, about 100 MIX programs, about 300 numbered theorems, lemmas and corollaries, and a larger number of numbered equations that claim something (03.1).
 
-**Beyond 4B** (not in the 5,359):
+**Beyond 4B** (not in the 5,372):
 
 | Unit | Exercises | State |
 |---|---|---|
@@ -200,7 +200,7 @@ The project maps released fascicles within three months (G6, 02.3). Drafts are m
 - MPR-28, -29, -50, -59, -61, -99, -103, -104, -121, -122, -127, -130, -131;
 - 7.2.2-79; 7.2.2.1-29, -30;
 - 7.2.2.2-6, -57, -165, -212, -306, -307, -308, -318, -322, -335, -339, -347, -356, -363, -442, -443, -444, -518;
-- 7.2.2.3-483, -484 (Fascicle 7, outside the 5,359).
+- 7.2.2.3-483, -484 (Fascicle 7, outside the 5,372).
 
 These 35 exercises are experiment E10 (13.4). They get statements at S1 and proofs by S3, ahead of the order of 04. They are sent to Knuth only in the form and at the time that his news page asks for (14.4, rule 4).
 

@@ -103,7 +103,7 @@ Ratings between these values interpolate. A rating of 46 to 49 is a hard problem
 | M | mathematically oriented | the Lean statement is the main work |
 | HM | needs higher mathematics (calculus, complex analysis) | usually needs the asymptotic toolkit (04.5) |
 
-The extracted corpus has the rating of each exercise as front matter (07.2). Of the 5,359 exercises of Volumes 1 to 4B, 2,301 have M, 615 have HM and 1,110 are recommended. The ratings tell the agent queue how hard an item is likely to be (10.4). They are a prior, not a fact: a rating of 20 for a reader with pencil and paper can be a rating of 40 for a Lean proof, and the reverse holds for many computations.
+The extracted corpus has the rating of each exercise as front matter (07.2). Of the 5,372 exercises of Volumes 1 to 4B, 2,301 have M, 615 have HM and 1,110 are recommended. The ratings tell the agent queue how hard an item is likely to be (10.4). They are a prior, not a fact: a rating of 20 for a reader with pencil and paper can be a rating of 40 for a Lean proof, and the reverse holds for many computations.
 
 ## 3.7 Cost models
 

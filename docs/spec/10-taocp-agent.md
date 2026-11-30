@@ -121,7 +121,7 @@ The ledger is `agent/ledger.jsonl`, one line per call, with role, node, model, t
 | 41 to 49 | 210 | 250 | 52,500 |
 | 50 | 17 | research, not planned | 0 |
 | none | 3 | 12 | 40 |
-| **Exercises** | **5,359** | | **about 123,000** |
+| **Exercises** | **5,372** | | **about 123,000** |
 
 Add about 30,000 for the theorems, algorithms and programs of the text, and 20,000 to 50,000 for the handbook drafts. The total is in the range of 170,000 to 210,000 dollars at list price. At the start budget of 200 dollars a day, that is two and a half to three years. The S2 measurement sets the real plan. The owner raises the budget when the measured cost per proved node shows that it pays (15.2).
 

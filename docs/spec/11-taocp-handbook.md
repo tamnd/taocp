@@ -156,12 +156,12 @@ A section with `kind: prereq` (P volumes) has the five parts of the sibling hand
 
 | | Volume | Exercises (07.2) | Pages (estimate) |
 |---|---|---|---|
-| X1 | Solutions to Volume 1 | 861 | 900 |
+| X1 | Solutions to Volume 1 | 874 | 900 |
 | X2 | Solutions to Volume 2 | 890 | 1,000 |
 | X3 | Solutions to Volume 3 | 942 | 1,000 |
 | X4 | Solutions to Volume 4A | 1,464 | 1,300 |
 | X5 | Solutions to Volume 4B | 1,202 | 1,100 |
-| | Total | 5,359 | about 5,300 |
+| | Total | 5,372 | about 5,300 |
 
 The counts are those of the extracted files, with the front matter exercises in X5 and the duplicate of 7.2.2.2 removed (07.2). A volume may be split into books of about 500 pages for print.
 
@@ -272,7 +272,7 @@ The handbook follows the milestones (15). The Lean work needs its reference text
 | Milestone | Drafted | Released |
 |---|---|---|
 | S1 | P0; P2 Ch. 1 to 8; C1 Section 1.2 | none |
-| S2 | P1; P7 Ch. 1 to 8; X1 Section 1.2 (374 exercises) | none |
+| S2 | P1; P7 Ch. 1 to 8; X1 Section 1.2 (387 exercises) | none |
 | S3 | C1 Sections 1.1, 1.3, 1.4; C7 Section 7.1.3 with X4 for 7.1.3 | P0; the pilot: C1 Section 1.2 with X1 Section 1.2 |
 | S4 | C2; X1 complete; P3; P4 | P1, P2 |
 | S5 | P5; C3; C4 | P7; C1; X1 |

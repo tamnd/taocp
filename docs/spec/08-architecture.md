@@ -87,7 +87,7 @@ status: computed             # never written by hand
 | `faithful` | the statement passed F1 to F5 and F6 is signed (06.6) |
 | `defined` | a definition that builds with no `sorry` and passed its fidelity checks |
 | `proved` | the proof uses only `propext`, `Classical.choice` and `Quot.sound`, and every node it uses is `proved` or `defined` |
-| `proved-native` | as `proved`, but the proof also uses `Lean.ofReduceBool` or `Lean.trustCompiler` (06.7) |
+| `proved-native` | as `proved`, but the proof also uses `Lean.ofReduceBool`, `Lean.trustCompiler` or an auxiliary axiom of `native_decide` (06.7) |
 | `proved-mod` | the proof is clean, and it takes a named hypothesis (a published result not yet formalized), or a node it uses is not proved |
 | `refuted` | the negation of the statement is proved; for an exercise, this means that the claim in the book is false as stated (14.4) |
 | `open` | a K9 problem; no proof is claimed |
