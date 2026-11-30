@@ -8,6 +8,7 @@ All changes that a reader can see are in this file. The format follows Keep a Ch
 
 - Spec 07.5: the reference form `<section>-<short kind>-<name>` for the items that the book does not number, such as `1.1-def-algorithm` and `1.2.1-thm-induction`, and the form `Law <section><letter>` for a law.
 - `blueprint/unnumbered.yaml`, the list of the 17 items of Sections 1.1 and 1.2 that the book does not number, and their nodes: 10 definitions, 3 theorems, 2 analyses and 2 examples. The nodes of Laws 1.2.4A to 1.2.4D, and the uses edges of the exercises of Section 1.2.4 to them.
+- Spec 08.3 and 08.4: the node fields `proposal` and `accepted`, and the flow of `taocp classify propose` and `taocp classify accept`.
 
 ## v0.0.1 - 2026-11-30
 
