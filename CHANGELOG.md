@@ -4,6 +4,12 @@ All changes that a reader can see are in this file. The format follows Keep a Ch
 
 ## Unreleased
 
+## v0.0.2 - 2026-12-01
+
+### Changed
+
+- `records/lean.json` is the record of the build of taocp-lean v0.0.2 at commit 6a92ed9.
+
 ### Added
 
 - The spec records the decisions of Q-02 and Q-03, the counts with Section 1.2.11.1 (5,372 exercises, 874 in Volume 1, 387 in Section 1.2), and the auxiliary axiom of `native_decide` in Lean v4.36.0.
