@@ -4,6 +4,12 @@ All changes that a reader can see are in this file. The format follows Keep a Ch
 
 ## Unreleased
 
+## v0.0.5 - 2026-12-01
+
+### Changed
+
+- `records/lean.json` is the record of the build of taocp-lean v0.0.5 at commit 35f82b6.
+
 ### Fixed
 
 - `scripts/release.sh` builds taocp-lean on the release tag. Before, a merge to main during a release could cancel the pending build of the release commit, and the script stopped.
