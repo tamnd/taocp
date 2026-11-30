@@ -6,6 +6,7 @@ All changes that a reader can see are in this file. The format follows Keep a Ch
 
 ### Added
 
+- The drafts of the letters of S0 in `docs/letters/`: the letter to Pearson about quotations (Q-04) and the letter to reviewers (Q-19).
 - The spec of the project in `docs/spec/`, with the research reports. In this public copy, report B section 1.8 gives the rating system in the project's words.
 - The milestones S0 to S9 in `blueprint/milestones.yaml` and the routes R1 to R10 in `blueprint/routes.yaml`.
 - The errata rules in `errata/README.md`.
