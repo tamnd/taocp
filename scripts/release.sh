@@ -7,7 +7,7 @@
 # The script does these steps:
 #   1. taocp-lean: a release PR that moves the Unreleased section of CHANGELOG.md, then the tag and the release.
 #   2. taocp-agent: the same. The workflow of the tag attaches the binaries.
-#   3. taocp: the same, and the PR also copies records/lean.json from the build of the taocp-lean release.
+#   3. taocp: the same, and the PR also copies records/lean.json from a build of the taocp-lean tag.
 #   4. taocp-handbook: the same, and the PR also pins EDITION to the release commits of taocp and taocp-lean.
 #      The workflow of the tag builds the PDF and EPUB books and attaches them.
 # Each PR has the labels release and type/chore, and the script merges it at once.
@@ -99,11 +99,13 @@ cd "$ROOT/taocp-agent"
 release_repo taocp-agent
 
 # 3. taocp, with the record of the build of the taocp-lean release.
-echo "waiting for the build of taocp-lean at $LEAN"
+# The build runs on the tag, not on main: GitHub keeps one pending run per branch, so a merge to main during the release can cancel the run of the release commit.
+echo "building taocp-lean at the tag $V ($LEAN)"
+gh workflow run build.yml -R "$OWNER/taocp-lean" --ref "$V"
 run=""
 while [ -z "$run" ]; do
-  run=$(gh run list -R "$OWNER/taocp-lean" --workflow build.yml --commit "$LEAN" --event push --limit 1 --json databaseId --jq '.[0].databaseId // empty')
-  [ -n "$run" ] || sleep 15
+  sleep 15
+  run=$(gh run list -R "$OWNER/taocp-lean" --workflow build.yml --commit "$LEAN" --event workflow_dispatch --limit 1 --json databaseId --jq '.[0].databaseId // empty')
 done
 gh run watch "$run" -R "$OWNER/taocp-lean" --exit-status --interval 30 >/dev/null
 gh run download "$run" -R "$OWNER/taocp-lean" -n lean-record -D "$TMP/lean"

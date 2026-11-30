@@ -4,6 +4,10 @@ All changes that a reader can see are in this file. The format follows Keep a Ch
 
 ## Unreleased
 
+### Fixed
+
+- `scripts/release.sh` builds taocp-lean on the release tag. Before, a merge to main during a release could cancel the pending build of the release commit, and the script stopped.
+
 ## v0.0.4 - 2026-12-01
 
 ### Changed
