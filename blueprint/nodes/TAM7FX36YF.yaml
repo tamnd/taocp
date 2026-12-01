@@ -1,0 +1,14 @@
+tag: TAM7FX36YF
+ref: 5.4.4-26
+kind: exercise
+title: Exercise 5.4.4-26
+volume: "3"
+section: 5.4.4
+number: 26
+rating: M46
+pages: 299 to 310
+printing: V3 2nd ed.
+uses:
+  - TA83YBQ73T
+flags:
+  - rating-check

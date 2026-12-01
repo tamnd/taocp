@@ -1,0 +1,12 @@
+tag: TAYYFPZ5J4
+ref: 5.5-5
+kind: exercise
+title: Exercise 5.5-5
+volume: "3"
+section: "5.5"
+number: 5
+rating: "46"
+pages: 380 to 396
+printing: V3 2nd ed.
+flags:
+  - rating-check

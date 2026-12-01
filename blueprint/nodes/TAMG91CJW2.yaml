@@ -1,0 +1,12 @@
+tag: TAMG91CJW2
+ref: 4.6.2-41
+kind: exercise
+title: Exercise 4.6.2-41
+volume: "2"
+section: 4.6.2
+number: 41
+rating: M47
+pages: 439 to 460
+printing: V2 3rd ed.
+flags:
+  - rating-check

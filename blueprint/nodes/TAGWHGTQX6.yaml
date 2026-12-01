@@ -1,0 +1,13 @@
+tag: TAGWHGTQX6
+ref: 3.2.1.2-20
+kind: exercise
+title: Exercise 3.2.1.2-20
+volume: "2"
+section: 3.2.1.2
+number: 20
+rating: M24
+recommended: true
+pages: 17 to 22
+printing: V2 3rd ed.
+uses:
+  - TA94GJCDGM

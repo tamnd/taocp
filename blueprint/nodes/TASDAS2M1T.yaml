@@ -1,0 +1,12 @@
+tag: TASDAS2M1T
+ref: 4.5.1-10
+kind: exercise
+title: Exercise 4.5.1-10
+volume: "2"
+section: 4.5.1
+number: 10
+rating: "41"
+pages: 331 to 332
+printing: V2 3rd ed.
+uses:
+  - TANN8G7DNJ

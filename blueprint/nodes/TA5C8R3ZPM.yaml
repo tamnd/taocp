@@ -1,0 +1,14 @@
+tag: TA5C8R3ZPM
+ref: 4.6.3-38
+kind: exercise
+title: Exercise 4.6.3-38
+volume: "2"
+section: 4.6.3
+number: 38
+rating: M47
+pages: 461 to 484
+printing: V2 3rd ed.
+uses:
+  - TAEA48FTHY
+flags:
+  - rating-check

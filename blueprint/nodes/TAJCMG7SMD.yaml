@@ -1,0 +1,12 @@
+tag: TAJCMG7SMD
+ref: 7.2.1.7-12
+kind: exercise
+title: Exercise 7.2.1.7-12
+volume: 4A
+section: 7.2.1.7
+number: 12
+rating: M20
+pages: 486 to 501
+printing: V4A 1st ed.
+uses:
+  - TANVRWCPPC

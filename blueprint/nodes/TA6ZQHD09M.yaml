@@ -1,0 +1,12 @@
+tag: TA6ZQHD09M
+ref: 5.2.1-44
+kind: exercise
+title: Exercise 5.2.1-44
+volume: "3"
+section: 5.2.1
+number: 44
+rating: M25
+pages: 82 to 104
+printing: V3 2nd ed.
+uses:
+  - TA8KD7R3QC
