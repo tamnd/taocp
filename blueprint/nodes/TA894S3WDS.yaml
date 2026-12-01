@@ -6,5 +6,6 @@ volume: "2"
 section: "3.6"
 number: 15
 rating: "25"
+recommended: true
 pages: 184 to 193
 printing: V2 3rd ed.

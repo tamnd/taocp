@@ -5,10 +5,8 @@ title: Exercise 3.2.1.1-1
 volume: "2"
 section: 3.2.1.1
 number: 1
-rating_raw: M7
+rating: M12
 pages: 12 to 16
 printing: V2 3rd ed.
 uses:
   - TAG0HZ21ZT
-flags:
-  - rating-check

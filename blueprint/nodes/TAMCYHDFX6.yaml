@@ -5,8 +5,7 @@ title: Exercise 7.2.1.5-26
 volume: 4A
 section: 7.2.1.5
 number: 26
-rating_raw: M2
+rating: M22
+recommended: true
 pages: 415 to 440
 printing: V4A 1st ed.
-flags:
-  - rating-check
