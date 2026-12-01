@@ -8,3 +8,5 @@ number: 2
 rating: M20
 pages: 11 to 27
 printing: V3 2nd ed.
+uses:
+  - TABH61XPFS

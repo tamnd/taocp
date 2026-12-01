@@ -1,0 +1,13 @@
+tag: TA8RG51HKZ
+ref: 2.3.4.2-26
+kind: exercise
+title: Exercise 2.3.4.2-26
+volume: "1"
+section: 2.3.4.2
+number: 26
+rating: HM39
+recommended: true
+pages: 372 to 382
+printing: V1 3rd ed.
+uses:
+  - TA02M17XZD

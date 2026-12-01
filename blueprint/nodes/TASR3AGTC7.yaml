@@ -1,0 +1,14 @@
+tag: TASR3AGTC7
+ref: 1.2.4-47
+kind: exercise
+title: Exercise 1.2.4-47
+volume: "1"
+section: 1.2.4
+number: 47
+rating: M31
+recommended: true
+pages: 39 to 44
+printing: V1 3rd ed.
+uses:
+  - TAPE0GGBFS
+  - TAGG50DAMP

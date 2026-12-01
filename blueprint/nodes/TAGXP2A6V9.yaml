@@ -1,0 +1,13 @@
+tag: TAGXP2A6V9
+ref: 2.3.4.4-33
+kind: exercise
+title: Exercise 2.3.4.4-33
+volume: "1"
+section: 2.3.4.4
+number: 33
+rating: M28
+recommended: true
+pages: 387 to 398
+printing: V1 3rd ed.
+uses:
+  - TAWA8ZQ9K7

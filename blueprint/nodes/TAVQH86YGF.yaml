@@ -6,6 +6,7 @@ volume: "1"
 section: 1.2.7
 number: 9
 rating: M18
+recommended: true
 pages: 75 to 79
 printing: V1 3rd ed.
 uses:

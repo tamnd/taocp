@@ -1,0 +1,12 @@
+tag: TAVF9X1PHH
+ref: 2.3.4.2-17
+kind: exercise
+title: Exercise 2.3.4.2-17
+volume: "1"
+section: 2.3.4.2
+number: 17
+rating: M32
+pages: 372 to 382
+printing: V1 3rd ed.
+uses:
+  - TA3YDTWNR6

@@ -6,5 +6,8 @@ volume: "1"
 section: 1.2.6
 number: 57
 rating: M22
+recommended: true
 pages: 53 to 74
 printing: V1 3rd ed.
+uses:
+  - TAKJDAFN4G

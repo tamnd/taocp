@@ -1,0 +1,14 @@
+tag: TAX2TE8HD0
+ref: 2.3.4.2-11
+kind: exercise
+title: Exercise 2.3.4.2-11
+volume: "1"
+section: 2.3.4.2
+number: 11
+rating: "28"
+recommended: true
+pages: 372 to 382
+printing: V1 3rd ed.
+uses:
+  - TA5BNJ92HG
+  - TA2A0VQH9J

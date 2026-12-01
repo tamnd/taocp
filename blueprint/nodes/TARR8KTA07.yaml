@@ -1,0 +1,12 @@
+tag: TARR8KTA07
+ref: 2.3.4.2-18
+kind: exercise
+title: Exercise 2.3.4.2-18
+volume: "1"
+section: 2.3.4.2
+number: 18
+rating: M30
+pages: 372 to 382
+printing: V1 3rd ed.
+uses:
+  - TAVD4ZB7PZ

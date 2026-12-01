@@ -1,0 +1,13 @@
+tag: TAFVQH6TZM
+ref: 2.3.4.1-12
+kind: exercise
+title: Exercise 2.3.4.1-12
+volume: "1"
+section: 2.3.4.1
+number: 12
+rating: "29"
+recommended: true
+pages: 363 to 371
+printing: V1 3rd ed.
+uses:
+  - TA1Y4YMR36

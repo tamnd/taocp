@@ -8,3 +8,5 @@ number: 28
 rating: M21
 pages: 159 to 186
 printing: V1 3rd ed.
+uses:
+  - TABH61XPFS

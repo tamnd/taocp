@@ -6,7 +6,9 @@ volume: "1"
 section: 2.3.4.6
 number: 2
 rating: M26
+recommended: true
 pages: 407 to 408
 printing: V1 3rd ed.
 uses:
   - TAHXC8YMAC
+  - TAWA8ZQ9K7

@@ -1,0 +1,12 @@
+tag: TAGZT5KDQ1
+ref: 2.3.4.4-31
+kind: exercise
+title: Exercise 2.3.4.4-31
+volume: "1"
+section: 2.3.4.4
+number: 31
+rating: M24
+pages: 387 to 398
+printing: V1 3rd ed.
+uses:
+  - TA6WR7119V

@@ -1,0 +1,12 @@
+tag: TAVVA72MGA
+ref: 1.3.2-21
+kind: exercise
+title: Exercise 1.3.2-21
+volume: "1"
+section: 1.3.2
+number: 21
+rating: "28"
+pages: 145 to 158
+printing: V1 3rd ed.
+uses:
+  - TAK1J3YXJW
