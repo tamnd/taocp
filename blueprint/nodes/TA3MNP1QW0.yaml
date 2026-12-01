@@ -1,0 +1,14 @@
+tag: TA3MNP1QW0
+ref: 4.2.3-8
+kind: exercise
+title: Exercise 4.2.3-8
+volume: "2"
+section: 4.2.3
+number: 8
+rating: M28
+pages: 246 to 252
+printing: V2 3rd ed.
+uses:
+  - TA9V4Y465S
+  - TA71NE7E94
+  - TAS8X1ES5T

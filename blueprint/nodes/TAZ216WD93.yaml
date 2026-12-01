@@ -1,0 +1,13 @@
+tag: TAZ216WD93
+ref: 4.5.3-50
+kind: exercise
+title: Exercise 4.5.3-50
+volume: "2"
+section: 4.5.3
+number: 50
+rating: M25
+recommended: true
+pages: 357 to 378
+printing: V2 3rd ed.
+uses:
+  - TAREZ62EXG

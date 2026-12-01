@@ -1,0 +1,13 @@
+tag: TAVSWY9RRV
+ref: 3.2.1.2-16
+kind: exercise
+title: Exercise 3.2.1.2-16
+volume: "2"
+section: 3.2.1.2
+number: 16
+rating: M24
+recommended: true
+pages: 17 to 22
+printing: V2 3rd ed.
+uses:
+  - TA2ZAQ05AY

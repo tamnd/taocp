@@ -7,6 +7,7 @@ All changes that a reader can see are in this file. The format follows Keep a Ch
 ### Fixed
 
 - The book page counts the exercises from the map (5,437, with 939 in Volume 1) in place of the old count of 5,359; `scripts/bookstats.py` recomputes the volume and rating tables.
+- The map has 97 new exercise nodes of Volumes 2, 3 and 4A (Sections 3.2.1.2, 4.2.3, 4.5.1, 4.5.3, 4.6.1, 4.6.2, 4.6.3, 5.2.1, 5.3.2, 5.4.1, 5.4.3, 5.4.4, 5.4.5, 5.4.6, 5.5, 7.1.2 and 7.2.1.7).
 - The deploy workflow takes the newest handbook release that has a PDF asset, so the downloads on `/handbook/` do not disappear while the release workflow still attaches the files.
 
 ## v0.0.9 - 2026-12-01

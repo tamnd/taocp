@@ -1,0 +1,12 @@
+tag: TABAEDARP9
+ref: 5.4.4-24
+kind: exercise
+title: Exercise 5.4.4-24
+volume: "3"
+section: 5.4.4
+number: 24
+rating: M35
+pages: 299 to 310
+printing: V3 2nd ed.
+uses:
+  - TA0E4194BR

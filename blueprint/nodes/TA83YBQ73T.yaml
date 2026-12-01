@@ -1,0 +1,13 @@
+tag: TA83YBQ73T
+ref: 5.4.4-25
+kind: exercise
+title: Exercise 5.4.4-25
+volume: "3"
+section: 5.4.4
+number: 25
+rating: M36
+pages: 299 to 310
+printing: V3 2nd ed.
+uses:
+  - TA0E4194BR
+  - TACJTMWQ0R

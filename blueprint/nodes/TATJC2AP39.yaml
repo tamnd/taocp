@@ -1,0 +1,12 @@
+tag: TATJC2AP39
+ref: 4.5.3-46
+kind: exercise
+title: Exercise 4.5.3-46
+volume: "2"
+section: 4.5.3
+number: 46
+rating: M43
+pages: 357 to 378
+printing: V2 3rd ed.
+uses:
+  - TAABNAJ04W

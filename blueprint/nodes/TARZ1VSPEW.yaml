@@ -1,0 +1,12 @@
+tag: TARZ1VSPEW
+ref: 4.6.3-43
+kind: exercise
+title: Exercise 4.6.3-43
+volume: "2"
+section: 4.6.3
+number: 43
+rating: M50
+pages: 461 to 484
+printing: V2 3rd ed.
+flags:
+  - rating-check

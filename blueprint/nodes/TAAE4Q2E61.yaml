@@ -1,0 +1,12 @@
+tag: TAAE4Q2E61
+ref: 4.5.3-43
+kind: exercise
+title: Exercise 4.5.3-43
+volume: "2"
+section: 4.5.3
+number: 43
+rating: M30
+pages: 357 to 378
+printing: V2 3rd ed.
+uses:
+  - TA7WBMBTKC

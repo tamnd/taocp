@@ -1,0 +1,13 @@
+tag: TAEGX3ZJ02
+ref: 7.2.1.7-25
+kind: exercise
+title: Exercise 7.2.1.7-25
+volume: 4A
+section: 7.2.1.7
+number: 25
+rating: "15"
+pages: 486 to 501
+printing: V4A 1st ed.
+uses:
+  - TA5Z54YGC0
+  - TAN26D9E2M
