@@ -4,6 +4,10 @@ All changes that a reader can see are in this file. The format follows Keep a Ch
 
 ## Unreleased
 
+### Fixed
+
+- The deploy workflow takes the newest handbook release that has a PDF asset, so the downloads on `/handbook/` do not disappear while the release workflow still attaches the files.
+
 ## v0.0.9 - 2026-12-01
 
 ### Changed

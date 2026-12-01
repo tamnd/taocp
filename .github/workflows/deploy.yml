@@ -72,11 +72,26 @@ jobs:
             echo "::warning::no lean-record artifact, using the committed records/lean.json"
           fi
       - name: find the latest handbook release
-        # A volume with no PDF or EPUB asset shows no download link.
+        # The deploy right after a release runs before the release workflow attaches the PDF and EPUB files. So take the newest release that has a PDF asset. When none has, take the latest release, and a volume with no PDF or EPUB asset shows no download link.
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release view -R tamnd/taocp-handbook --json tagName,url,publishedAt,assets > "$RUNNER_TEMP/release.json" || echo '{}' > "$RUNNER_TEMP/release.json"
+          echo '{}' > "$RUNNER_TEMP/release.json"
+          tags=$(gh release list -R tamnd/taocp-handbook --limit 20 --json tagName,isLatest --jq 'sort_by(.isLatest | not) | .[].tagName' || true)
+          first=1
+          for tag in $tags; do
+            gh release view "$tag" -R tamnd/taocp-handbook --json tagName,url,publishedAt,assets > "$RUNNER_TEMP/try.json" || continue
+            if [ "$first" = 1 ]; then
+              cp "$RUNNER_TEMP/try.json" "$RUNNER_TEMP/release.json"
+              first=0
+            fi
+            if [ "$(jq '[.assets[]? | select(.name | endswith(".pdf"))] | length' "$RUNNER_TEMP/try.json")" -gt 0 ]; then
+              cp "$RUNNER_TEMP/try.json" "$RUNNER_TEMP/release.json"
+              echo "handbook release $tag"
+              break
+            fi
+            echo "::notice::handbook release $tag has no PDF yet, trying an older one"
+          done
       - name: build the site
         env:
           COMMIT: ${{ github.sha }}
