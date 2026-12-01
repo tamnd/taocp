@@ -4,6 +4,12 @@ All changes that a reader can see are in this file. The format follows Keep a Ch
 
 ## Unreleased
 
+## v0.0.11 - 2026-12-01
+
+### Changed
+
+- `records/lean.json` is the record of the build of taocp-lean v0.0.11 at commit e02f9c5.
+
 ### Fixed
 
 - The ratings and the recommended marks of 627 exercise nodes of Volumes 2, 3, 4A and 4B agree with the printed volumes (361 ratings, 272 marks added and 12 removed); the 35 ratings that were not read are now read, and `site/book.md` is recounted with `scripts/bookstats.py`.
