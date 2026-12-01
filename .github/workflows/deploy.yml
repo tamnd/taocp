@@ -1,13 +1,15 @@
 name: deploy
 
-# Build taocp.tamnd.com with taocp from taocp-agent, check it, and deploy it to the Cloudflare Worker taocp. A pull request builds and checks the site but does not deploy it. The schedule rebuilds the site every six hours, so the Lean status and the handbook releases stay fresh.
+# Build taocp.tamnd.com with taocp from taocp-agent, check it, and deploy it to the Cloudflare Worker taocp. A pull request builds and checks the site but does not deploy it. The schedule rebuilds the site every two hours, so the handbook pages, the solutions and the Lean status stay fresh. A repository_dispatch of type handbook-push also rebuilds it; a workflow of taocp-handbook can send it once that repository has a token with the right to dispatch here.
 on:
   push:
     branches: [main]
   pull_request:
   workflow_dispatch:
+  repository_dispatch:
+    types: [handbook-push]
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 */2 * * *"
 
 permissions:
   contents: read
@@ -38,6 +40,14 @@ jobs:
           repository: tamnd/taocp-handbook
           ref: main
           path: handbook
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        # Only the problem files: the exercise pages show the kind that each one states.
+        with:
+          persist-credentials: false
+          repository: tamnd/taocp-lean
+          ref: main
+          path: lean
+          sparse-checkout: TAOCP/Problems
       - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: toolchain/go.mod
@@ -71,7 +81,7 @@ jobs:
         env:
           COMMIT: ${{ github.sha }}
         run: |
-          "$RUNNER_TEMP/taocp" site build -content content -out content/public -url https://taocp.tamnd.com -commit "$COMMIT" -date "$(date -u +%Y-%m-%d)" -handbook handbook -releases "$RUNNER_TEMP/release.json"
+          "$RUNNER_TEMP/taocp" site build -content content -out content/public -url https://taocp.tamnd.com -commit "$COMMIT" -date "$(date -u +%Y-%m-%d)" -handbook handbook -lean lean -releases "$RUNNER_TEMP/release.json"
       - name: check the site
         run: |
           "$RUNNER_TEMP/taocp" site check -dir content/public

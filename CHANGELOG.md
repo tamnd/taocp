@@ -4,6 +4,8 @@ All changes that a reader can see are in this file. The format follows Keep a Ch
 
 ## Unreleased
 
+- The site is rebuilt every two hours and on a `handbook-push` dispatch, so new handbook chapters and solutions show within two hours; the exercise pages show the kind that each Lean problem file states; `/learn/` points to the study page of each section.
+
 ## v0.0.7 - 2026-12-01
 
 ### Changed
