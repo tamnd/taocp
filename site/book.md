@@ -1,19 +1,19 @@
 ---
 title: The book
 description: The volumes, sections and exercises of The Art of Computer Programming, with the counts by rating and the status of each node.
-lead: Volumes 1 to 4B have 5,359 exercises in the corpus of the project. Each exercise is a node of the map, with its rating, its markers and its Lean status.
+lead: Volumes 1 to 4B have 5,437 exercises in the corpus of the project. Each exercise is a node of the map, with its rating, its markers and its Lean status.
 ---
 ## The volumes
 
 | Volume | Title | Edition | Exercises |
 |---|---|---|---|
-| 1 | Fundamental Algorithms | 3rd, 1997 | 861 |
+| 1 | Fundamental Algorithms | 3rd, 1997 | 939 |
 | 2 | Seminumerical Algorithms | 3rd, 1997 | 890 |
 | 3 | Sorting and Searching | 2nd, 1998 | 942 |
 | 4A | Combinatorial Algorithms, Part 1 | 2011 | 1,464 |
 | 4B | Combinatorial Algorithms, Part 2 | 2023 | 1,202 |
 
-The counts come from the private exercise files of the project (spec 07.2). Volume 4B includes the exercises of its front matter, the mathematical preliminaries redux (MPR), and Volume 4A includes the exercises of the opening of Chapter 7.
+The counts come from the exercise nodes of the map; `scripts/bookstats.py` recomputes them. Volume 4B includes the exercises of its front matter, the mathematical preliminaries redux (MPR), and Volume 4A includes the exercises of the opening of Chapter 7.
 
 ## The ratings
 
@@ -21,14 +21,14 @@ Each exercise has a rating from 00 to 50. The number estimates the difficulty on
 
 | Band | Exercises |
 |---|---|
-| 00 to 10 | 255 |
-| 11 to 20 | 1,253 |
-| 21 to 30 | 3,127 |
-| 31 to 40 | 490 |
-| 41 to 45 | 97 |
+| 00 to 10 | 234 |
+| 11 to 20 | 1,276 |
+| 21 to 30 | 3,162 |
+| 31 to 40 | 505 |
+| 41 to 45 | 98 |
 | 46 to 49 | 113 |
 | 50 | 14 |
-| not read yet | 10 |
+| not read yet | 35 |
 
 The exercises rated 46 or more are research problems. Some are solved since the printing, and some are still open. The map gives each one a dated status.
 
