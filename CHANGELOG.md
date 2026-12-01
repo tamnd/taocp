@@ -6,6 +6,7 @@ All changes that a reader can see are in this file. The format follows Keep a Ch
 
 ### Fixed
 
+- The book page counts the exercises from the map (5,437, with 939 in Volume 1) in place of the old count of 5,359; `scripts/bookstats.py` recomputes the volume and rating tables.
 - The deploy workflow takes the newest handbook release that has a PDF asset, so the downloads on `/handbook/` do not disappear while the release workflow still attaches the files.
 
 ## v0.0.9 - 2026-12-01
