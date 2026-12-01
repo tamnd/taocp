@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/tamnd/taocp-lean",
-  "commit": "4585dfaa43e4c2c907f4562f2515d98a79e29612",
+  "commit": "8190be31e254af593a6d6d2069335ad58203b9af",
   "toolchain": "4.36.0",
   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
   "built": "2026-12-01",
@@ -17762,7 +17762,7 @@
       "axioms": [
         "propext"
       ],
-      "type": "ℕ → ℤ × ℤ × ℤ"
+      "type": "ℕ → ℤ × ℤ"
     },
     "TAOCP.S1_2_6.Ex39.fallingPow_one": {
       "kind": "theorem",
@@ -17800,7 +17800,7 @@
     "TAOCP.S1_2_6.Ex39.statement": {
       "kind": "def",
       "file": "TAOCP/Problems/S1_2_6/Ex39.lean",
-      "line": 22,
+      "line": 21,
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -18101,21 +18101,10 @@
       ],
       "type": "Prop"
     },
-    "TAOCP.S1_2_6.Ex49.answer": {
-      "kind": "def",
-      "file": "TAOCP/Problems/S1_2_6/Ex49.lean",
-      "line": 18,
-      "axioms": [
-        "Classical.choice",
-        "Quot.sound",
-        "propext"
-      ],
-      "type": "ℝ → ℕ → ℝ"
-    },
     "TAOCP.S1_2_6.Ex49.statement": {
       "kind": "def",
       "file": "TAOCP/Problems/S1_2_6/Ex49.lean",
-      "line": 22,
+      "line": 18,
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -18379,10 +18368,8 @@
     "TAOCP.S1_2_6.Ex56.solved": {
       "kind": "theorem",
       "file": "TAOCP/Solutions/S1_2_6/Ex56.lean",
-      "line": 17,
+      "line": 13,
       "axioms": [
-        "Classical.choice",
-        "Quot.sound",
         "propext"
       ],
       "type": "TAOCP.S1_2_6.Ex56.statement"
@@ -18427,6 +18414,31 @@
       ],
       "type": "Prop"
     },
+    "TAOCP.S1_2_6.Ex59.answer": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_6/Ex59.lean",
+      "line": 18,
+      "axioms": [],
+      "type": "ℕ → ℕ → ℤ"
+    },
+    "TAOCP.S1_2_6.Ex59.solved": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S1_2_6/Ex59.lean",
+      "line": 15,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S1_2_6.Ex59.statement"
+    },
+    "TAOCP.S1_2_6.Ex59.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_6/Ex59.lean",
+      "line": 21,
+      "axioms": [],
+      "type": "Prop"
+    },
     "TAOCP.S1_2_6.Ex6.answer": {
       "kind": "def",
       "file": "TAOCP/Problems/S1_2_6/Ex6.lean",
@@ -18451,6 +18463,160 @@
       "kind": "def",
       "file": "TAOCP/Problems/S1_2_6/Ex6.lean",
       "line": 21,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_6.Ex60.answer": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_6/Ex60.lean",
+      "line": 18,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "ℕ → ℕ → ℝ"
+    },
+    "TAOCP.S1_2_6.Ex60.solved": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S1_2_6/Ex60.lean",
+      "line": 15,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S1_2_6.Ex60.statement"
+    },
+    "TAOCP.S1_2_6.Ex60.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_6/Ex60.lean",
+      "line": 21,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_6.Ex61.answer": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_6/Ex61.lean",
+      "line": 18,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "ℕ → ℕ → ℚ"
+    },
+    "TAOCP.S1_2_6.Ex61.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_6/Ex61.lean",
+      "line": 21,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_6.Ex62.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_6/Ex62.lean",
+      "line": 18,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_6.Ex63.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_6/Ex63.lean",
+      "line": 18,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_6.Ex64.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_6/Ex64.lean",
+      "line": 19,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_6.Ex65.fallingC": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_6/Ex65.lean",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "ℂ → ℂ → ℂ"
+    },
+    "TAOCP.S1_2_6.Ex65.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_6/Ex65.lean",
+      "line": 23,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_6.Ex66.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_6/Ex66.lean",
+      "line": 18,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_6.Ex67.solved": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S1_2_6/Ex67.lean",
+      "line": 15,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S1_2_6.Ex67.statement"
+    },
+    "TAOCP.S1_2_6.Ex67.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_6/Ex67.lean",
+      "line": 18,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S1_2_6.Ex68.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S1_2_6/Ex68.lean",
+      "line": 18,
       "axioms": [
         "Classical.choice",
         "Quot.sound",
