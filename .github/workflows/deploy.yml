@@ -1,11 +1,13 @@
 name: deploy
 
-# Build taocp.tamnd.com with taocp from taocp-agent, check it, and deploy it to the Cloudflare Worker taocp. A pull request builds and checks the site but does not deploy it.
+# Build taocp.tamnd.com with taocp from taocp-agent, check it, and deploy it to the Cloudflare Worker taocp. A pull request builds and checks the site but does not deploy it. The schedule rebuilds the site every six hours, so the Lean status and the handbook releases stay fresh.
 on:
   push:
     branches: [main]
   pull_request:
   workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
 
 permissions:
   contents: read
@@ -30,6 +32,12 @@ jobs:
           repository: tamnd/taocp-agent
           ref: main
           path: toolchain
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          repository: tamnd/taocp-handbook
+          ref: main
+          path: handbook
       - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: toolchain/go.mod
@@ -40,11 +48,30 @@ jobs:
       - name: check the map
         run: |
           "$RUNNER_TEMP/taocp" check -content content
+      - name: refresh the Lean record
+        # The site shows the Lean status of the latest taocp-lean main build. When no artifact is found, the committed records/lean.json is used.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/lean"
+          run=$(gh run list -R tamnd/taocp-lean --workflow build.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId' || true)
+          if [ -n "$run" ] && gh run download "$run" -R tamnd/taocp-lean -n lean-record -D "$RUNNER_TEMP/lean" && [ -s "$RUNNER_TEMP/lean/lean.json" ]; then
+            cp "$RUNNER_TEMP/lean/lean.json" content/records/lean.json
+            echo "Lean record from taocp-lean run $run"
+          else
+            echo "::warning::no lean-record artifact, using the committed records/lean.json"
+          fi
+      - name: find the latest handbook release
+        # A volume with no PDF or EPUB asset shows no download link.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view -R tamnd/taocp-handbook --json tagName,url,publishedAt,assets > "$RUNNER_TEMP/release.json" || echo '{}' > "$RUNNER_TEMP/release.json"
       - name: build the site
         env:
           COMMIT: ${{ github.sha }}
         run: |
-          "$RUNNER_TEMP/taocp" site build -content content -out content/public -url https://taocp.tamnd.com -commit "$COMMIT" -date "$(date -u +%Y-%m-%d)"
+          "$RUNNER_TEMP/taocp" site build -content content -out content/public -url https://taocp.tamnd.com -commit "$COMMIT" -date "$(date -u +%Y-%m-%d)" -handbook handbook -releases "$RUNNER_TEMP/release.json"
       - name: check the site
         run: |
           "$RUNNER_TEMP/taocp" site check -dir content/public
