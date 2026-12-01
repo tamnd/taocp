@@ -1,0 +1,12 @@
+tag: TATFGVTKA3
+ref: 2.3.4.2-27
+kind: exercise
+title: Exercise 2.3.4.2-27
+volume: "1"
+section: 2.3.4.2
+number: 27
+rating: M30
+pages: 372 to 382
+printing: V1 3rd ed.
+uses:
+  - TA8RG51HKZ

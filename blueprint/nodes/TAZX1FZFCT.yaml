@@ -8,3 +8,5 @@ number: 13
 rating: M22
 pages: 75 to 79
 printing: V1 3rd ed.
+uses:
+  - TAXPKGRRSM

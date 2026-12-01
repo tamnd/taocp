@@ -1,0 +1,13 @@
+tag: TA046W90ZG
+ref: 1.3.2-12
+kind: exercise
+title: Exercise 1.3.2-12
+volume: "1"
+section: 1.3.2
+number: 12
+rating: HM42
+pages: 145 to 158
+printing: V1 3rd ed.
+uses:
+  - TAK1J3YXJW
+  - TAV5AJKNF0

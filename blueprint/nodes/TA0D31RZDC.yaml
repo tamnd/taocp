@@ -1,0 +1,12 @@
+tag: TA0D31RZDC
+ref: 2.3.4.1-13
+kind: exercise
+title: Exercise 2.3.4.1-13
+volume: "1"
+section: 2.3.4.1
+number: 13
+rating: M24
+pages: 363 to 371
+printing: V1 3rd ed.
+uses:
+  - TA5BNJ92HG

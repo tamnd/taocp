@@ -1,0 +1,12 @@
+tag: TAHN08WNE9
+ref: 2.3.4.2-21
+kind: exercise
+title: Exercise 2.3.4.2-21
+volume: "1"
+section: 2.3.4.2
+number: 21
+rating: HM38
+pages: 372 to 382
+printing: V1 3rd ed.
+uses:
+  - TAJ3EEZ8KY

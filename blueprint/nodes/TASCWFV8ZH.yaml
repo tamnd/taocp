@@ -1,0 +1,14 @@
+tag: TASCWFV8ZH
+ref: 2.3.4.2-23
+kind: exercise
+title: Exercise 2.3.4.2-23
+volume: "1"
+section: 2.3.4.2
+number: 23
+rating: M33
+recommended: true
+pages: 372 to 382
+printing: V1 3rd ed.
+uses:
+  - TAHN08WNE9
+  - TAM0KSW8MS

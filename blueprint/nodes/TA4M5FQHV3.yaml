@@ -6,5 +6,9 @@ volume: "1"
 section: 1.2.11.2
 number: 9
 rating: M25
+recommended: true
 pages: 111 to 117
 printing: V1 3rd ed.
+uses:
+  - TA9X9JMM7C
+  - TAY1623TM5

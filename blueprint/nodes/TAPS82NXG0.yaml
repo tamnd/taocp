@@ -6,6 +6,7 @@ volume: "1"
 section: 1.2.11.3
 number: 20
 rating: HM30
+recommended: true
 pages: 117 to 124
 printing: V1 3rd ed.
 uses:

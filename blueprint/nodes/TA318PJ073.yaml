@@ -6,5 +6,6 @@ volume: "1"
 section: 2.2.4
 number: 10
 rating: "20"
+recommended: true
 pages: 273 to 280
 printing: V1 3rd ed.

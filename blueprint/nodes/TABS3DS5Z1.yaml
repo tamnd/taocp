@@ -6,6 +6,7 @@ volume: "1"
 section: "2.5"
 number: 22
 rating: "21"
+recommended: true
 pages: 435 to 456
 printing: V1 3rd ed.
 uses:

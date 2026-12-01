@@ -1,0 +1,12 @@
+tag: TAT4TSZRQK
+ref: 1.2.3-47
+kind: exercise
+title: Exercise 1.2.3-47
+volume: "1"
+section: 1.2.3
+number: 47
+rating: M27
+pages: 28 to 38
+printing: V1 3rd ed.
+uses:
+  - TAXDP5V3T0

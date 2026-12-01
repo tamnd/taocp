@@ -1,0 +1,13 @@
+tag: TAPRHYVMCQ
+ref: 2.3.4.1-8
+kind: exercise
+title: Exercise 2.3.4.1-8
+volume: "1"
+section: 2.3.4.1
+number: 8
+rating: M25
+recommended: true
+pages: 363 to 371
+printing: V1 3rd ed.
+uses:
+  - TA02M17XZD

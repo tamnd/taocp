@@ -6,6 +6,7 @@ volume: "1"
 section: "2.4"
 number: 14
 rating: "28"
+recommended: true
 pages: 424 to 434
 printing: V1 3rd ed.
 uses:
