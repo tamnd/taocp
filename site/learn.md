@@ -12,4 +12,4 @@ lead: Read a section of the book, try its exercises, then compare your answer wi
 
 ## Where to start
 
-A student with first year calculus and some programming starts with the guide P0 and then P2. A student who knows discrete mathematics can skip to Section 1.2 or to any volume. The path below goes in book order. In each section the exercises go from low to high rating.
+A student with first year calculus and some programming starts with the guide P0 and then P2. A student who knows discrete mathematics can skip to Section 1.2 or to any volume. The Volume 1 course below goes in book order. Each section has a study page: what to read first, the companion chapter, and the exercises from the lowest rating to the highest.
