@@ -4,6 +4,12 @@ All changes that a reader can see are in this file. The format follows Keep a Ch
 
 ## Unreleased
 
+## v0.0.7 - 2026-12-01
+
+### Changed
+
+- `records/lean.json` is the record of the build of taocp-lean v0.0.7 at commit 8190be3.
+
 ## v0.0.6 - 2026-12-01
 
 ### Changed
