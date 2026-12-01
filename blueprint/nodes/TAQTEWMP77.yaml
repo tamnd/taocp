@@ -5,8 +5,6 @@ title: Exercise 7.1.1-28
 volume: 4A
 section: 7.1.1
 number: 28
-rating_raw: 2\dagger
+rating: "21"
 pages: 47 to 96
 printing: V4A 1st ed.
-flags:
-  - rating-check

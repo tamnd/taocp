@@ -5,10 +5,8 @@ title: Exercise 7.2.2.1-144
 volume: 4B
 section: 7.2.2.1
 number: 144
-rating_raw: 2\frac{1}{2}
+rating: "24"
 pages: 65 to 184
 printing: V4B 1st ed.
 uses:
   - TAY9FPVMC6
-flags:
-  - rating-check

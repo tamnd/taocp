@@ -5,10 +5,8 @@ title: Exercise 4.6.4-40
 volume: "2"
 section: 4.6.4
 number: 40
-rating_raw: M1
+rating: M41
 pages: 485 to 524
 printing: V2 3rd ed.
 uses:
   - TA40HPQHHG
-flags:
-  - rating-check

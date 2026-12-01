@@ -5,8 +5,6 @@ title: Exercise 7-105
 volume: 4A
 section: "7"
 number: 105
-rating_raw: M8
+rating: M38
 pages: i to 46
 printing: V4A 1st ed.
-flags:
-  - rating-check

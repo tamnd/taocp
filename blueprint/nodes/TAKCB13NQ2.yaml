@@ -5,8 +5,6 @@ title: Exercise 7.2.2.1-127
 volume: 4B
 section: 7.2.2.1
 number: 127
-rating_raw: M8
+rating: M28
 pages: 65 to 184
 printing: V4B 1st ed.
-flags:
-  - rating-check

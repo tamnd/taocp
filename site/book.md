@@ -21,14 +21,14 @@ Each exercise has a rating from 00 to 50. The number estimates the difficulty on
 
 | Band | Exercises |
 |---|---|
-| 00 to 10 | 235 |
-| 11 to 20 | 1,294 |
-| 21 to 30 | 3,214 |
-| 31 to 40 | 519 |
+| 00 to 10 | 232 |
+| 11 to 20 | 1,354 |
+| 21 to 30 | 3,210 |
+| 31 to 40 | 500 |
 | 41 to 45 | 105 |
-| 46 to 49 | 117 |
-| 50 | 15 |
-| not read yet | 35 |
+| 46 to 49 | 120 |
+| 50 | 13 |
+| not read yet | 0 |
 
 The exercises rated 46 or more are research problems. Some are solved since the printing, and some are still open. The map gives each one a dated status.
 

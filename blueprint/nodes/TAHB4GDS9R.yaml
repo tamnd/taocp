@@ -5,8 +5,6 @@ title: Exercise MPR-119
 volume: 4B
 section: MPR
 number: 119
-rating_raw: HM2x
+rating: HM24
 pages: i to 30
 printing: V4B 1st ed.
-flags:
-  - rating-check

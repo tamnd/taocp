@@ -5,8 +5,10 @@ title: Exercise 3.3.4-23
 volume: "2"
 section: 3.3.4
 number: 23
-rating: M26
+rating: M46
 pages: 93 to 118
 printing: V2 3rd ed.
 uses:
   - TA2HMV165V
+flags:
+  - rating-check

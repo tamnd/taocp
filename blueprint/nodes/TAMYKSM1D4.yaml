@@ -5,6 +5,8 @@ title: Exercise 3.6-5
 volume: "2"
 section: "3.6"
 number: 5
-rating: "28"
+rating: "46"
 pages: 184 to 193
 printing: V2 3rd ed.
+flags:
+  - rating-check

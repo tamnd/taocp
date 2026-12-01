@@ -6,6 +6,7 @@ volume: "2"
 section: "3.1"
 number: 12
 rating: M31
+recommended: true
 pages: 1 to 9
 printing: V2 3rd ed.
 uses:

@@ -6,6 +6,7 @@ volume: "2"
 section: 3.3.3
 number: 25
 rating: M25
+recommended: true
 pages: 81 to 92
 printing: V2 3rd ed.
 uses:

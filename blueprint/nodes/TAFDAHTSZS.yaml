@@ -5,9 +5,7 @@ title: Exercise 4.3.2-14
 volume: "2"
 section: 4.3.2
 number: 14
-rating: M50
+rating: M30
 recommended: true
 pages: 285 to 294
 printing: V2 3rd ed.
-flags:
-  - rating-check

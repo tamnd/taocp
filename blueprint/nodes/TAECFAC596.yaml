@@ -5,11 +5,9 @@ title: Exercise 7.1.1-112
 volume: 4A
 section: 7.1.1
 number: 112
-rating_raw: M97
+rating: M37
 recommended: true
 pages: 47 to 96
 printing: V4A 1st ed.
 uses:
   - TAEJ3AR0KS
-flags:
-  - rating-check
