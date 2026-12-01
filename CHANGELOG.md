@@ -4,6 +4,12 @@ All changes that a reader can see are in this file. The format follows Keep a Ch
 
 ## Unreleased
 
+## v0.0.8 - 2026-12-01
+
+### Changed
+
+- `records/lean.json` is the record of the build of taocp-lean v0.0.8 at commit 904588e.
+
 - The map has 65 new exercise nodes of Volume 1 (Sections 1.2.3, 1.2.4, 1.2.10, 1.3.2, 2.2.3, 2.3.4.1, 2.3.4.2 and 2.3.4.4), and 197 existing nodes gain the `recommended` flag.
 - The site is rebuilt every two hours and on a `handbook-push` dispatch, so new handbook chapters and solutions show within two hours; the exercise pages show the kind that each Lean problem file states; `/learn/` points to the study page of each section.
 
