@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/tamnd/taocp-lean",
-  "commit": "2a469e261172dcc109d24393620c034788cc6653",
+  "commit": "6f084d534deeb22cf97a8b14e2703bd04ced42d1",
   "toolchain": "4.36.0",
   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
   "built": "2026-12-01",
@@ -215,6 +215,7 @@
     "TAOCP.CompMethod.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.CompMethod → ℕ"
     },
@@ -242,12 +243,14 @@
     "TAOCP.CompMethod.mk.inj": {
       "kind": "theorem",
       "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {Q : Type} {I Ω : Set Q} {f : Q → Q} {fixes : ∀ q ∈ Ω, f q = q} {Q_1 : Type} {I_1 Ω_1 : Set Q_1} {f_1 : Q_1 → Q_1}\n  {fixes_1 : ∀ q ∈ Ω_1, f_1 q = q},\n  { Q := Q, I := I, Ω := Ω, f := f, fixes := fixes } = { Q := Q_1, I := I_1, Ω := Ω_1, f := f_1, fixes := fixes_1 } →\n    Q = Q_1 ∧ I ≍ I_1 ∧ Ω ≍ Ω_1 ∧ f ≍ f_1"
     },
     "TAOCP.CompMethod.mk.injEq": {
       "kind": "theorem",
       "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -256,12 +259,14 @@
     "TAOCP.CompMethod.mk.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (Q : Type) (I Ω : Set Q) (f : Q → Q) (fixes : ∀ q ∈ Ω, f q = q),\n  sizeOf { Q := Q, I := I, Ω := Ω, f := f, fixes := fixes } = 1 + sizeOf Q + sizeOf I + sizeOf Ω"
     },
     "TAOCP.CompMethod.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → TAOCP.CompMethod → TAOCP.CompMethod → Sort u"
     },
@@ -356,6 +361,7 @@
     "TAOCP.CompMethod.visits.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/Algorithm/CompMethod.lean",
+      "line": 0,
       "axioms": [
         "Quot.sound"
       ],
@@ -1652,30 +1658,35 @@
     "TAOCP.MIX.Asm.Atom.ctorElimType": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "{motive : TAOCP.MIX.Asm.Atom → Sort u} → ℕ → Sort (max 1 u)"
     },
     "TAOCP.MIX.Asm.Atom.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.MIX.Asm.Atom → ℕ"
     },
     "TAOCP.MIX.Asm.Atom.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → TAOCP.MIX.Asm.Atom → TAOCP.MIX.Asm.Atom → Sort u"
     },
     "TAOCP.MIX.Asm.Atom.num.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {n n_1 : ℕ}, TAOCP.MIX.Asm.Atom.num n = TAOCP.MIX.Asm.Atom.num n_1 → n = n_1"
     },
     "TAOCP.MIX.Asm.Atom.num.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -1684,24 +1695,28 @@
     "TAOCP.MIX.Asm.Atom.num.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (n : ℕ), sizeOf (TAOCP.MIX.Asm.Atom.num n) = 1 + sizeOf n"
     },
     "TAOCP.MIX.Asm.Atom.star.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Asm.Atom.star = 1"
     },
     "TAOCP.MIX.Asm.Atom.sym.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {s s_1 : String}, TAOCP.MIX.Asm.Atom.sym s = TAOCP.MIX.Asm.Atom.sym s_1 → s = s_1"
     },
     "TAOCP.MIX.Asm.Atom.sym.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -1710,6 +1725,7 @@
     "TAOCP.MIX.Asm.Atom.sym.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (s : String), sizeOf (TAOCP.MIX.Asm.Atom.sym s) = 1 + sizeOf s"
     },
@@ -1723,66 +1739,77 @@
     "TAOCP.MIX.Asm.BinOp.add.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Asm.BinOp.add = 1"
     },
     "TAOCP.MIX.Asm.BinOp.ctorElimType": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "{motive : TAOCP.MIX.Asm.BinOp → Sort u} → ℕ → Sort (max 1 u)"
     },
     "TAOCP.MIX.Asm.BinOp.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.MIX.Asm.BinOp → ℕ"
     },
     "TAOCP.MIX.Asm.BinOp.div.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Asm.BinOp.div = 1"
     },
     "TAOCP.MIX.Asm.BinOp.field.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Asm.BinOp.field = 1"
     },
     "TAOCP.MIX.Asm.BinOp.frac.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Asm.BinOp.frac = 1"
     },
     "TAOCP.MIX.Asm.BinOp.mul.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Asm.BinOp.mul = 1"
     },
     "TAOCP.MIX.Asm.BinOp.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort v✝ → TAOCP.MIX.Asm.BinOp → TAOCP.MIX.Asm.BinOp → Sort v✝"
     },
     "TAOCP.MIX.Asm.BinOp.ofNat": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "ℕ → TAOCP.MIX.Asm.BinOp"
     },
     "TAOCP.MIX.Asm.BinOp.ofNat_ctorIdx": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (x : TAOCP.MIX.Asm.BinOp), TAOCP.MIX.Asm.BinOp.ofNat x.ctorIdx = x"
     },
     "TAOCP.MIX.Asm.BinOp.sub.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Asm.BinOp.sub = 1"
     },
@@ -1825,6 +1852,7 @@
     "TAOCP.MIX.Asm.Ctx.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "{b : ℕ} → TAOCP.MIX.Asm.Ctx b → ℕ"
     },
@@ -1867,12 +1895,14 @@
     "TAOCP.MIX.Asm.Ctx.mk.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {b : ℕ} {syms : TAOCP.MIX.Asm.Syms} {loc line : ℕ} {syms_1 : TAOCP.MIX.Asm.Syms} {loc_1 line_1 : ℕ},\n  { syms := syms, loc := loc, line := line } = { syms := syms_1, loc := loc_1, line := line_1 } →\n    syms = syms_1 ∧ loc = loc_1 ∧ line = line_1"
     },
     "TAOCP.MIX.Asm.Ctx.mk.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -1881,12 +1911,14 @@
     "TAOCP.MIX.Asm.Ctx.mk.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {b : ℕ} (syms : TAOCP.MIX.Asm.Syms) (loc line : ℕ),\n  sizeOf { syms := syms, loc := loc, line := line } = 1 + sizeOf syms + sizeOf loc + sizeOf line"
     },
     "TAOCP.MIX.Asm.Ctx.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → {b : ℕ} → TAOCP.MIX.Asm.Ctx b → {b' : ℕ} → TAOCP.MIX.Asm.Ctx b' → Sort u"
     },
@@ -1918,12 +1950,14 @@
     "TAOCP.MIX.Asm.ErrKind.badChar.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {c c_1 : Char}, TAOCP.MIX.Asm.ErrKind.badChar c = TAOCP.MIX.Asm.ErrKind.badChar c_1 → c = c_1"
     },
     "TAOCP.MIX.Asm.ErrKind.badChar.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -1932,18 +1966,21 @@
     "TAOCP.MIX.Asm.ErrKind.badChar.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (c : Char), sizeOf (TAOCP.MIX.Asm.ErrKind.badChar c) = 1 + sizeOf c"
     },
     "TAOCP.MIX.Asm.ErrKind.badField.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {v v_1 : ℤ}, TAOCP.MIX.Asm.ErrKind.badField v = TAOCP.MIX.Asm.ErrKind.badField v_1 → v = v_1"
     },
     "TAOCP.MIX.Asm.ErrKind.badField.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -1952,18 +1989,21 @@
     "TAOCP.MIX.Asm.ErrKind.badField.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (v : ℤ), sizeOf (TAOCP.MIX.Asm.ErrKind.badField v) = 1 + sizeOf v"
     },
     "TAOCP.MIX.Asm.ErrKind.badLabel.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {s s_1 : String}, TAOCP.MIX.Asm.ErrKind.badLabel s = TAOCP.MIX.Asm.ErrKind.badLabel s_1 → s = s_1"
     },
     "TAOCP.MIX.Asm.ErrKind.badLabel.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -1972,18 +2012,21 @@
     "TAOCP.MIX.Asm.ErrKind.badLabel.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (s : String), sizeOf (TAOCP.MIX.Asm.ErrKind.badLabel s) = 1 + sizeOf s"
     },
     "TAOCP.MIX.Asm.ErrKind.badOperand.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {msg msg_1 : String}, TAOCP.MIX.Asm.ErrKind.badOperand msg = TAOCP.MIX.Asm.ErrKind.badOperand msg_1 → msg = msg_1"
     },
     "TAOCP.MIX.Asm.ErrKind.badOperand.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -1992,36 +2035,42 @@
     "TAOCP.MIX.Asm.ErrKind.badOperand.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (msg : String), sizeOf (TAOCP.MIX.Asm.ErrKind.badOperand msg) = 1 + sizeOf msg"
     },
     "TAOCP.MIX.Asm.ErrKind.ctorElimType": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "{motive : TAOCP.MIX.Asm.ErrKind → Sort u} → ℕ → Sort (max 1 u)"
     },
     "TAOCP.MIX.Asm.ErrKind.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.MIX.Asm.ErrKind → ℕ"
     },
     "TAOCP.MIX.Asm.ErrKind.divZero.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Asm.ErrKind.divZero = 1"
     },
     "TAOCP.MIX.Asm.ErrKind.duplicate.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {s s_1 : String}, TAOCP.MIX.Asm.ErrKind.duplicate s = TAOCP.MIX.Asm.ErrKind.duplicate s_1 → s = s_1"
     },
     "TAOCP.MIX.Asm.ErrKind.duplicate.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -2030,6 +2079,7 @@
     "TAOCP.MIX.Asm.ErrKind.duplicate.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (s : String), sizeOf (TAOCP.MIX.Asm.ErrKind.duplicate s) = 1 + sizeOf s"
     },
@@ -2045,24 +2095,28 @@
     "TAOCP.MIX.Asm.ErrKind.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → TAOCP.MIX.Asm.ErrKind → TAOCP.MIX.Asm.ErrKind → Sort u"
     },
     "TAOCP.MIX.Asm.ErrKind.noEnd.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Asm.ErrKind.noEnd = 1"
     },
     "TAOCP.MIX.Asm.ErrKind.range.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {what : String} {v : ℤ} {what_1 : String} {v_1 : ℤ},\n  TAOCP.MIX.Asm.ErrKind.range what v = TAOCP.MIX.Asm.ErrKind.range what_1 v_1 → what = what_1 ∧ v = v_1"
     },
     "TAOCP.MIX.Asm.ErrKind.range.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -2071,18 +2125,21 @@
     "TAOCP.MIX.Asm.ErrKind.range.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (what : String) (v : ℤ), sizeOf (TAOCP.MIX.Asm.ErrKind.range what v) = 1 + sizeOf what + sizeOf v"
     },
     "TAOCP.MIX.Asm.ErrKind.undefined.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {s s_1 : String}, TAOCP.MIX.Asm.ErrKind.undefined s = TAOCP.MIX.Asm.ErrKind.undefined s_1 → s = s_1"
     },
     "TAOCP.MIX.Asm.ErrKind.undefined.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -2091,18 +2148,21 @@
     "TAOCP.MIX.Asm.ErrKind.undefined.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (s : String), sizeOf (TAOCP.MIX.Asm.ErrKind.undefined s) = 1 + sizeOf s"
     },
     "TAOCP.MIX.Asm.ErrKind.unknownOp.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {s s_1 : String}, TAOCP.MIX.Asm.ErrKind.unknownOp s = TAOCP.MIX.Asm.ErrKind.unknownOp s_1 → s = s_1"
     },
     "TAOCP.MIX.Asm.ErrKind.unknownOp.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -2111,6 +2171,7 @@
     "TAOCP.MIX.Asm.ErrKind.unknownOp.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (s : String), sizeOf (TAOCP.MIX.Asm.ErrKind.unknownOp s) = 1 + sizeOf s"
     },
@@ -2124,6 +2185,7 @@
     "TAOCP.MIX.Asm.Expr.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.MIX.Asm.Expr → ℕ"
     },
@@ -2137,12 +2199,14 @@
     "TAOCP.MIX.Asm.Expr.mk.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {neg : Bool} {first : TAOCP.MIX.Asm.Atom} {rest : List (TAOCP.MIX.Asm.BinOp × TAOCP.MIX.Asm.Atom)} {neg_1 : Bool}\n  {first_1 : TAOCP.MIX.Asm.Atom} {rest_1 : List (TAOCP.MIX.Asm.BinOp × TAOCP.MIX.Asm.Atom)},\n  { neg := neg, first := first, rest := rest } = { neg := neg_1, first := first_1, rest := rest_1 } →\n    neg = neg_1 ∧ first = first_1 ∧ rest = rest_1"
     },
     "TAOCP.MIX.Asm.Expr.mk.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -2151,6 +2215,7 @@
     "TAOCP.MIX.Asm.Expr.mk.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (neg : Bool) (first : TAOCP.MIX.Asm.Atom) (rest : List (TAOCP.MIX.Asm.BinOp × TAOCP.MIX.Asm.Atom)),\n  sizeOf { neg := neg, first := first, rest := rest } = 1 + sizeOf neg + sizeOf first + sizeOf rest"
     },
@@ -2164,6 +2229,7 @@
     "TAOCP.MIX.Asm.Expr.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → TAOCP.MIX.Asm.Expr → TAOCP.MIX.Asm.Expr → Sort u"
     },
@@ -2198,6 +2264,7 @@
     "TAOCP.MIX.Asm.Item.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.MIX.Asm.Item → ℕ"
     },
@@ -2218,12 +2285,14 @@
     "TAOCP.MIX.Asm.Item.mk.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {e f e_1 f_1 : Option TAOCP.MIX.Asm.Expr}, { e := e, f := f } = { e := e_1, f := f_1 } → e = e_1 ∧ f = f_1"
     },
     "TAOCP.MIX.Asm.Item.mk.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -2232,12 +2301,14 @@
     "TAOCP.MIX.Asm.Item.mk.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (e f : Option TAOCP.MIX.Asm.Expr), sizeOf { e := e, f := f } = 1 + sizeOf e + sizeOf f"
     },
     "TAOCP.MIX.Asm.Item.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → TAOCP.MIX.Asm.Item → TAOCP.MIX.Asm.Item → Sort u"
     },
@@ -2251,6 +2322,7 @@
     "TAOCP.MIX.Asm.Line.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.MIX.Asm.Line → ℕ"
     },
@@ -2264,12 +2336,14 @@
     "TAOCP.MIX.Asm.Line.mk.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {label : Option String} {op : String} {opnd : TAOCP.MIX.Asm.Opnd} {label_1 : Option String} {op_1 : String}\n  {opnd_1 : TAOCP.MIX.Asm.Opnd},\n  { label := label, op := op, opnd := opnd } = { label := label_1, op := op_1, opnd := opnd_1 } →\n    label = label_1 ∧ op = op_1 ∧ opnd = opnd_1"
     },
     "TAOCP.MIX.Asm.Line.mk.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -2278,12 +2352,14 @@
     "TAOCP.MIX.Asm.Line.mk.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (label : Option String) (op : String) (opnd : TAOCP.MIX.Asm.Opnd),\n  sizeOf { label := label, op := op, opnd := opnd } = 1 + sizeOf label + sizeOf op + sizeOf opnd"
     },
     "TAOCP.MIX.Asm.Line.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → TAOCP.MIX.Asm.Line → TAOCP.MIX.Asm.Line → Sort u"
     },
@@ -2320,12 +2396,14 @@
     "TAOCP.MIX.Asm.Opnd.alf.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {s s_1 : String}, TAOCP.MIX.Asm.Opnd.alf s = TAOCP.MIX.Asm.Opnd.alf s_1 → s = s_1"
     },
     "TAOCP.MIX.Asm.Opnd.alf.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -2334,30 +2412,35 @@
     "TAOCP.MIX.Asm.Opnd.alf.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (s : String), sizeOf (TAOCP.MIX.Asm.Opnd.alf s) = 1 + sizeOf s"
     },
     "TAOCP.MIX.Asm.Opnd.ctorElimType": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "{motive : TAOCP.MIX.Asm.Opnd → Sort u} → ℕ → Sort (max 1 u)"
     },
     "TAOCP.MIX.Asm.Opnd.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.MIX.Asm.Opnd → ℕ"
     },
     "TAOCP.MIX.Asm.Opnd.items.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {lit : Option (List TAOCP.MIX.Asm.Item)} {parts : List TAOCP.MIX.Asm.Item} {lit_1 : Option (List TAOCP.MIX.Asm.Item)}\n  {parts_1 : List TAOCP.MIX.Asm.Item},\n  TAOCP.MIX.Asm.Opnd.items lit parts = TAOCP.MIX.Asm.Opnd.items lit_1 parts_1 → lit = lit_1 ∧ parts = parts_1"
     },
     "TAOCP.MIX.Asm.Opnd.items.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -2366,12 +2449,14 @@
     "TAOCP.MIX.Asm.Opnd.items.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (lit : Option (List TAOCP.MIX.Asm.Item)) (parts : List TAOCP.MIX.Asm.Item),\n  sizeOf (TAOCP.MIX.Asm.Opnd.items lit parts) = 1 + sizeOf lit + sizeOf parts"
     },
     "TAOCP.MIX.Asm.Opnd.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → TAOCP.MIX.Asm.Opnd → TAOCP.MIX.Asm.Opnd → Sort u"
     },
@@ -2385,6 +2470,7 @@
     "TAOCP.MIX.Asm.Pass1.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.MIX.Asm.Pass1 → ℕ"
     },
@@ -2419,12 +2505,14 @@
     "TAOCP.MIX.Asm.Pass1.mk.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {syms : TAOCP.MIX.Asm.Syms} {slots : List TAOCP.MIX.Asm.Slot} {lits : List (List TAOCP.MIX.Asm.Item)}\n  {endLoc endIdx : ℕ} {endParts : List TAOCP.MIX.Asm.Item} {syms_1 : TAOCP.MIX.Asm.Syms}\n  {slots_1 : List TAOCP.MIX.Asm.Slot} {lits_1 : List (List TAOCP.MIX.Asm.Item)} {endLoc_1 endIdx_1 : ℕ}\n  {endParts_1 : List TAOCP.MIX.Asm.Item},\n  { syms := syms, slots := slots, lits := lits, endLoc := endLoc, endIdx := endIdx, endParts := endParts } =\n      { syms := syms_1, slots := slots_1, lits := lits_1, endLoc := endLoc_1, endIdx := endIdx_1,\n        endParts := endParts_1 } →\n    syms = syms_1 ∧ slots = slots_1 ∧ lits = lits_1 ∧ endLoc = endLoc_1 ∧ endIdx = endIdx_1 ∧ endParts = endParts_1"
     },
     "TAOCP.MIX.Asm.Pass1.mk.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -2433,12 +2521,14 @@
     "TAOCP.MIX.Asm.Pass1.mk.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (syms : TAOCP.MIX.Asm.Syms) (slots : List TAOCP.MIX.Asm.Slot) (lits : List (List TAOCP.MIX.Asm.Item))\n  (endLoc endIdx : ℕ) (endParts : List TAOCP.MIX.Asm.Item),\n  sizeOf { syms := syms, slots := slots, lits := lits, endLoc := endLoc, endIdx := endIdx, endParts := endParts } =\n    1 + sizeOf syms + sizeOf slots + sizeOf lits + sizeOf endLoc + sizeOf endIdx + sizeOf endParts"
     },
     "TAOCP.MIX.Asm.Pass1.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → TAOCP.MIX.Asm.Pass1 → TAOCP.MIX.Asm.Pass1 → Sort u"
     },
@@ -2466,6 +2556,7 @@
     "TAOCP.MIX.Asm.Slot.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.MIX.Asm.Slot → ℕ"
     },
@@ -2493,12 +2584,14 @@
     "TAOCP.MIX.Asm.Slot.mk.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {loc idx : ℕ} {line : TAOCP.MIX.Asm.Line} {loc_1 idx_1 : ℕ} {line_1 : TAOCP.MIX.Asm.Line},\n  { loc := loc, idx := idx, line := line } = { loc := loc_1, idx := idx_1, line := line_1 } →\n    loc = loc_1 ∧ idx = idx_1 ∧ line = line_1"
     },
     "TAOCP.MIX.Asm.Slot.mk.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -2507,12 +2600,14 @@
     "TAOCP.MIX.Asm.Slot.mk.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (loc idx : ℕ) (line : TAOCP.MIX.Asm.Line),\n  sizeOf { loc := loc, idx := idx, line := line } = 1 + sizeOf loc + sizeOf idx + sizeOf line"
     },
     "TAOCP.MIX.Asm.Slot.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → TAOCP.MIX.Asm.Slot → TAOCP.MIX.Asm.Slot → Sort u"
     },
@@ -2555,6 +2650,7 @@
     "TAOCP.MIX.Asm.St.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.MIX.Asm.St → ℕ"
     },
@@ -2586,12 +2682,14 @@
     "TAOCP.MIX.Asm.St.mk.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {syms : TAOCP.MIX.Asm.Syms} {loc : ℕ} {slots : List TAOCP.MIX.Asm.Slot} {lits : List (List TAOCP.MIX.Asm.Item)}\n  {syms_1 : TAOCP.MIX.Asm.Syms} {loc_1 : ℕ} {slots_1 : List TAOCP.MIX.Asm.Slot}\n  {lits_1 : List (List TAOCP.MIX.Asm.Item)},\n  { syms := syms, loc := loc, slots := slots, lits := lits } =\n      { syms := syms_1, loc := loc_1, slots := slots_1, lits := lits_1 } →\n    syms = syms_1 ∧ loc = loc_1 ∧ slots = slots_1 ∧ lits = lits_1"
     },
     "TAOCP.MIX.Asm.St.mk.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -2600,12 +2698,14 @@
     "TAOCP.MIX.Asm.St.mk.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (syms : TAOCP.MIX.Asm.Syms) (loc : ℕ) (slots : List TAOCP.MIX.Asm.Slot) (lits : List (List TAOCP.MIX.Asm.Item)),\n  sizeOf { syms := syms, loc := loc, slots := slots, lits := lits } =\n    1 + sizeOf syms + sizeOf loc + sizeOf slots + sizeOf lits"
     },
     "TAOCP.MIX.Asm.St.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Pass.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → TAOCP.MIX.Asm.St → TAOCP.MIX.Asm.St → Sort u"
     },
@@ -2633,6 +2733,7 @@
     "TAOCP.MIX.Asm.Syms.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.MIX.Asm.Syms → ℕ"
     },
@@ -2668,12 +2769,14 @@
     "TAOCP.MIX.Asm.Syms.mk.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {named : List (String × ℤ)} {locals : List (ℕ × ℕ × ℤ)} {named_1 : List (String × ℤ)} {locals_1 : List (ℕ × ℕ × ℤ)},\n  { named := named, locals := locals } = { named := named_1, locals := locals_1 } → named = named_1 ∧ locals = locals_1"
     },
     "TAOCP.MIX.Asm.Syms.mk.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -2682,6 +2785,7 @@
     "TAOCP.MIX.Asm.Syms.mk.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (named : List (String × ℤ)) (locals : List (ℕ × ℕ × ℤ)),\n  sizeOf { named := named, locals := locals } = 1 + sizeOf named + sizeOf locals"
     },
@@ -2695,6 +2799,7 @@
     "TAOCP.MIX.Asm.Syms.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Assembler/Expr.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → TAOCP.MIX.Asm.Syms → TAOCP.MIX.Asm.Syms → Sort u"
     },
@@ -3550,6 +3655,7 @@
     "TAOCP.MIX.Derives.below": {
       "kind": "inductive",
       "file": "TAOCP/MIX/Logic/Hoare.lean",
+      "line": 0,
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -3560,6 +3666,7 @@
     "TAOCP.MIX.Derives.brecOn": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Hoare.lean",
+      "line": 0,
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -3699,78 +3806,91 @@
     "TAOCP.MIX.Fault.address.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Fault.address = 1"
     },
     "TAOCP.MIX.Fault.ctorElimType": {
       "kind": "def",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "{motive : TAOCP.MIX.Fault → Sort u} → ℕ → Sort (max 1 u)"
     },
     "TAOCP.MIX.Fault.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.MIX.Fault → ℕ"
     },
     "TAOCP.MIX.Fault.fetch.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Fault.fetch = 1"
     },
     "TAOCP.MIX.Fault.field.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Fault.field = 1"
     },
     "TAOCP.MIX.Fault.index.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Fault.index = 1"
     },
     "TAOCP.MIX.Fault.io.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Fault.io = 1"
     },
     "TAOCP.MIX.Fault.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort v✝ → TAOCP.MIX.Fault → TAOCP.MIX.Fault → Sort v✝"
     },
     "TAOCP.MIX.Fault.ofNat": {
       "kind": "def",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "ℕ → TAOCP.MIX.Fault"
     },
     "TAOCP.MIX.Fault.ofNat_ctorIdx": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (x : TAOCP.MIX.Fault), TAOCP.MIX.Fault.ofNat x.ctorIdx = x"
     },
     "TAOCP.MIX.Fault.opcode.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Fault.opcode = 1"
     },
     "TAOCP.MIX.Fault.register.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Fault.register = 1"
     },
     "TAOCP.MIX.Fault.shift.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Fault.shift = 1"
     },
@@ -3815,6 +3935,7 @@
     "TAOCP.MIX.Field.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Field.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.MIX.Field → ℕ"
     },
@@ -3884,18 +4005,21 @@
     "TAOCP.MIX.Field.mk.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Field.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (L L_1 : ℕ) (e_L : L = L_1) (R R_1 : ℕ) (e_R : R = R_1) (le : L ≤ R) (le5 : R ≤ 5),\n  { L := L, R := R, le := le, le5 := le5 } = { L := L_1, R := R_1, le := ⋯, le5 := ⋯ }"
     },
     "TAOCP.MIX.Field.mk.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Field.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {L R : ℕ} {le : L ≤ R} {le5 : R ≤ 5} {L_1 R_1 : ℕ} {le_1 : L_1 ≤ R_1} {le5_1 : R_1 ≤ 5},\n  { L := L, R := R, le := le, le5 := le5 } = { L := L_1, R := R_1, le := le_1, le5 := le5_1 } → L = L_1 ∧ R = R_1"
     },
     "TAOCP.MIX.Field.mk.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Field.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -3904,12 +4028,14 @@
     "TAOCP.MIX.Field.mk.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Field.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (L R : ℕ) (le : L ≤ R) (le5 : R ≤ 5),\n  sizeOf { L := L, R := R, le := le, le5 := le5 } = 1 + sizeOf L + sizeOf R + sizeOf le + sizeOf le5"
     },
     "TAOCP.MIX.Field.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Field.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → TAOCP.MIX.Field → TAOCP.MIX.Field → Sort u"
     },
@@ -3923,6 +4049,7 @@
     "TAOCP.MIX.Field.of.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Field.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (L L_1 : ℕ) (e_L : L = L_1) (R R_1 : ℕ) (e_R : R = R_1) (h : L ≤ R ∧ R ≤ 5),\n  TAOCP.MIX.Field.of L R h = TAOCP.MIX.Field.of L_1 R_1 ⋯"
     },
@@ -3992,6 +4119,7 @@
     "TAOCP.MIX.Half.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Word.lean",
+      "line": 0,
       "axioms": [],
       "type": "{b : ℕ} → TAOCP.MIX.Half b → ℕ"
     },
@@ -4040,12 +4168,14 @@
     "TAOCP.MIX.Half.mk.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Word.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {b : ℕ} {sign : TAOCP.MIX.Sign} {hi lo : TAOCP.MIX.Byte b} {sign_1 : TAOCP.MIX.Sign} {hi_1 lo_1 : TAOCP.MIX.Byte b},\n  { sign := sign, hi := hi, lo := lo } = { sign := sign_1, hi := hi_1, lo := lo_1 } →\n    sign = sign_1 ∧ hi = hi_1 ∧ lo = lo_1"
     },
     "TAOCP.MIX.Half.mk.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Word.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -4054,6 +4184,7 @@
     "TAOCP.MIX.Half.mk.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Word.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {b : ℕ} (sign : TAOCP.MIX.Sign) (hi lo : TAOCP.MIX.Byte b),\n  sizeOf { sign := sign, hi := hi, lo := lo } = 1 + sizeOf sign + sizeOf hi + sizeOf lo"
     },
@@ -4070,6 +4201,7 @@
     "TAOCP.MIX.Half.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Word.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → {b : ℕ} → TAOCP.MIX.Half b → {b' : ℕ} → TAOCP.MIX.Half b' → Sort u"
     },
@@ -4085,6 +4217,7 @@
     "TAOCP.MIX.Half.ofInt.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -4102,6 +4235,7 @@
     "TAOCP.MIX.Half.ofMag.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -4126,6 +4260,7 @@
     "TAOCP.MIX.Half.toWord.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -4198,6 +4333,7 @@
     "TAOCP.MIX.Instr.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Instr.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.MIX.Instr → ℕ"
     },
@@ -4261,12 +4397,14 @@
     "TAOCP.MIX.Instr.mk.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Instr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {sign : TAOCP.MIX.Sign} {aa i f c : ℕ} {sign_1 : TAOCP.MIX.Sign} {aa_1 i_1 f_1 c_1 : ℕ},\n  { sign := sign, aa := aa, i := i, f := f, c := c } = { sign := sign_1, aa := aa_1, i := i_1, f := f_1, c := c_1 } →\n    sign = sign_1 ∧ aa = aa_1 ∧ i = i_1 ∧ f = f_1 ∧ c = c_1"
     },
     "TAOCP.MIX.Instr.mk.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Instr.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -4275,12 +4413,14 @@
     "TAOCP.MIX.Instr.mk.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Instr.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (sign : TAOCP.MIX.Sign) (aa i f c : ℕ),\n  sizeOf { sign := sign, aa := aa, i := i, f := f, c := c } =\n    1 + sizeOf sign + sizeOf aa + sizeOf i + sizeOf f + sizeOf c"
     },
     "TAOCP.MIX.Instr.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Instr.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → TAOCP.MIX.Instr → TAOCP.MIX.Instr → Sort u"
     },
@@ -4466,6 +4606,7 @@
     "TAOCP.MIX.MaxExample.cell.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/V1/S1_3_2.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -4892,6 +5033,7 @@
     "TAOCP.MIX.Program.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "{b : ℕ} → TAOCP.MIX.Program b → ℕ"
     },
@@ -4941,12 +5083,14 @@
     "TAOCP.MIX.Program.mk.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {b : ℕ} {image : TAOCP.MIX.Mem b} {start : ℕ} {image_1 : TAOCP.MIX.Mem b} {start_1 : ℕ},\n  { image := image, start := start } = { image := image_1, start := start_1 } → image = image_1 ∧ start = start_1"
     },
     "TAOCP.MIX.Program.mk.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -4955,12 +5099,14 @@
     "TAOCP.MIX.Program.mk.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {b : ℕ} (image : TAOCP.MIX.Mem b) (start : ℕ), sizeOf { image := image, start := start } = 1 + sizeOf start"
     },
     "TAOCP.MIX.Program.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → {b : ℕ} → TAOCP.MIX.Program b → {b' : ℕ} → TAOCP.MIX.Program b' → Sort u"
     },
@@ -4991,18 +5137,21 @@
     "TAOCP.MIX.Reg.a.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Semantics.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Reg.a = 1"
     },
     "TAOCP.MIX.Reg.ctorElimType": {
       "kind": "def",
       "file": "TAOCP/MIX/Semantics.lean",
+      "line": 0,
       "axioms": [],
       "type": "{motive : TAOCP.MIX.Reg → Sort u} → ℕ → Sort (max 1 u)"
     },
     "TAOCP.MIX.Reg.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Semantics.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.MIX.Reg → ℕ"
     },
@@ -5020,12 +5169,14 @@
     "TAOCP.MIX.Reg.i.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Semantics.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {k k_1 : Fin 6}, TAOCP.MIX.Reg.i k = TAOCP.MIX.Reg.i k_1 → k = k_1"
     },
     "TAOCP.MIX.Reg.i.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Semantics.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -5034,6 +5185,7 @@
     "TAOCP.MIX.Reg.i.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Semantics.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (k : Fin 6), sizeOf (TAOCP.MIX.Reg.i k) = 1 + sizeOf k"
     },
@@ -5051,6 +5203,7 @@
     "TAOCP.MIX.Reg.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Semantics.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → TAOCP.MIX.Reg → TAOCP.MIX.Reg → Sort u"
     },
@@ -5093,6 +5246,7 @@
     "TAOCP.MIX.Reg.x.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Semantics.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Reg.x = 1"
     },
@@ -5106,18 +5260,21 @@
     "TAOCP.MIX.Sign.ctorElimType": {
       "kind": "def",
       "file": "TAOCP/MIX/Word.lean",
+      "line": 0,
       "axioms": [],
       "type": "{motive : TAOCP.MIX.Sign → Sort u} → ℕ → Sort (max 1 u)"
     },
     "TAOCP.MIX.Sign.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Word.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.MIX.Sign → ℕ"
     },
     "TAOCP.MIX.Sign.minus.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Word.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Sign.minus = 1"
     },
@@ -5147,6 +5304,7 @@
     "TAOCP.MIX.Sign.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Word.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort v✝ → TAOCP.MIX.Sign → TAOCP.MIX.Sign → Sort v✝"
     },
@@ -5160,18 +5318,21 @@
     "TAOCP.MIX.Sign.ofNat": {
       "kind": "def",
       "file": "TAOCP/MIX/Word.lean",
+      "line": 0,
       "axioms": [],
       "type": "ℕ → TAOCP.MIX.Sign"
     },
     "TAOCP.MIX.Sign.ofNat_ctorIdx": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Word.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (x : TAOCP.MIX.Sign), TAOCP.MIX.Sign.ofNat x.ctorIdx = x"
     },
     "TAOCP.MIX.Sign.plus.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Word.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Sign.plus = 1"
     },
@@ -5272,6 +5433,7 @@
     "TAOCP.MIX.State.addReg.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -5409,6 +5571,7 @@
     "TAOCP.MIX.State.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "{b : ℕ} → TAOCP.MIX.State b → ℕ"
     },
@@ -5477,6 +5640,7 @@
     "TAOCP.MIX.State.enterReg.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -5531,6 +5695,7 @@
     "TAOCP.MIX.State.exec.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "Quot.sound",
         "propext"
@@ -5550,6 +5715,7 @@
     "TAOCP.MIX.State.execAdd.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "Quot.sound",
         "propext"
@@ -5589,6 +5755,7 @@
     "TAOCP.MIX.State.execCmp.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "Quot.sound",
         "propext"
@@ -5628,6 +5795,7 @@
     "TAOCP.MIX.State.execDiv.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "Quot.sound",
         "propext"
@@ -5656,6 +5824,7 @@
     "TAOCP.MIX.State.execEnter.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -5718,6 +5887,7 @@
     "TAOCP.MIX.State.execJump.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -5764,6 +5934,7 @@
     "TAOCP.MIX.State.execLoad.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "Quot.sound",
         "propext"
@@ -5803,6 +5974,7 @@
     "TAOCP.MIX.State.execMove.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "Quot.sound",
         "propext"
@@ -5832,6 +6004,7 @@
     "TAOCP.MIX.State.execMul.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "Quot.sound",
         "propext"
@@ -5860,6 +6033,7 @@
     "TAOCP.MIX.State.execRegJump.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -5896,6 +6070,7 @@
     "TAOCP.MIX.State.execShift.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -5922,6 +6097,7 @@
     "TAOCP.MIX.State.execSpecial.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -5949,6 +6125,7 @@
     "TAOCP.MIX.State.execStore.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "Quot.sound",
         "propext"
@@ -6298,6 +6475,7 @@
     "TAOCP.MIX.State.getReg.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -6393,6 +6571,7 @@
     "TAOCP.MIX.State.jump.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -6477,6 +6656,7 @@
     "TAOCP.MIX.State.jumped.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Hoare.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -6492,12 +6672,14 @@
     "TAOCP.MIX.State.mk.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {b : ℕ} {a x : TAOCP.MIX.Word b} {i : Fin 6 → TAOCP.MIX.Half b} {j : TAOCP.MIX.Half b} {ov : Bool} {cmp : Ordering}\n  {mem : TAOCP.MIX.Mem b} {pc time : ℕ} {status : TAOCP.MIX.Status} {a_1 x_1 : TAOCP.MIX.Word b}\n  {i_1 : Fin 6 → TAOCP.MIX.Half b} {j_1 : TAOCP.MIX.Half b} {ov_1 : Bool} {cmp_1 : Ordering} {mem_1 : TAOCP.MIX.Mem b}\n  {pc_1 time_1 : ℕ} {status_1 : TAOCP.MIX.Status},\n  { a := a, x := x, i := i, j := j, ov := ov, cmp := cmp, mem := mem, pc := pc, time := time, status := status } =\n      { a := a_1, x := x_1, i := i_1, j := j_1, ov := ov_1, cmp := cmp_1, mem := mem_1, pc := pc_1, time := time_1,\n        status := status_1 } →\n    a = a_1 ∧\n      x = x_1 ∧\n        i = i_1 ∧ j = j_1 ∧ ov = ov_1 ∧ cmp = cmp_1 ∧ mem = mem_1 ∧ pc = pc_1 ∧ time = time_1 ∧ status = status_1"
     },
     "TAOCP.MIX.State.mk.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -6506,6 +6688,7 @@
     "TAOCP.MIX.State.mk.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {b : ℕ} (a x : TAOCP.MIX.Word b) (i : Fin 6 → TAOCP.MIX.Half b) (j : TAOCP.MIX.Half b) (ov : Bool) (cmp : Ordering)\n  (mem : TAOCP.MIX.Mem b) (pc time : ℕ) (status : TAOCP.MIX.Status),\n  sizeOf\n      { a := a, x := x, i := i, j := j, ov := ov, cmp := cmp, mem := mem, pc := pc, time := time, status := status } =\n    1 + sizeOf a + sizeOf x + sizeOf j + sizeOf ov + sizeOf cmp + sizeOf pc + sizeOf time + sizeOf status"
     },
@@ -6532,6 +6715,7 @@
     "TAOCP.MIX.State.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → {b : ℕ} → TAOCP.MIX.State b → {b' : ℕ} → TAOCP.MIX.State b' → Sort u"
     },
@@ -6625,6 +6809,7 @@
     "TAOCP.MIX.State.run.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Semantics.lean",
+      "line": 0,
       "axioms": [
         "Quot.sound",
         "propext"
@@ -6810,6 +6995,7 @@
     "TAOCP.MIX.State.step.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Semantics.lean",
+      "line": 0,
       "axioms": [
         "Quot.sound",
         "propext"
@@ -6966,24 +7152,28 @@
     "TAOCP.MIX.Status.ctorElimType": {
       "kind": "def",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "{motive : TAOCP.MIX.Status → Sort u} → ℕ → Sort (max 1 u)"
     },
     "TAOCP.MIX.Status.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.MIX.Status → ℕ"
     },
     "TAOCP.MIX.Status.fault.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {f f_1 : TAOCP.MIX.Fault}, TAOCP.MIX.Status.fault f = TAOCP.MIX.Status.fault f_1 → f = f_1"
     },
     "TAOCP.MIX.Status.fault.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -6992,24 +7182,28 @@
     "TAOCP.MIX.Status.fault.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (f : TAOCP.MIX.Fault), sizeOf (TAOCP.MIX.Status.fault f) = 1 + sizeOf f"
     },
     "TAOCP.MIX.Status.halted.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Status.halted = 1"
     },
     "TAOCP.MIX.Status.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → TAOCP.MIX.Status → TAOCP.MIX.Status → Sort u"
     },
     "TAOCP.MIX.Status.running.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Machine.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.MIX.Status.running = 1"
     },
@@ -7079,6 +7273,7 @@
     "TAOCP.MIX.Triple.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Hoare.lean",
+      "line": 0,
       "axioms": [
         "Quot.sound",
         "propext"
@@ -7336,6 +7531,7 @@
     "TAOCP.MIX.Word.addInt.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -7388,6 +7584,7 @@
     "TAOCP.MIX.Word.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/MIX/Word.lean",
+      "line": 0,
       "axioms": [],
       "type": "{b : ℕ} → TAOCP.MIX.Word b → ℕ"
     },
@@ -7410,6 +7607,7 @@
     "TAOCP.MIX.Word.div.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Frame.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -7531,6 +7729,7 @@
     "TAOCP.MIX.Word.load.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -7621,12 +7820,14 @@
     "TAOCP.MIX.Word.mk.inj": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Word.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {b : ℕ} {sign : TAOCP.MIX.Sign} {b1 b2 b3 b4 b5 : TAOCP.MIX.Byte b} {sign_1 : TAOCP.MIX.Sign}\n  {b1_1 b2_1 b3_1 b4_1 b5_1 : TAOCP.MIX.Byte b},\n  { sign := sign, b1 := b1, b2 := b2, b3 := b3, b4 := b4, b5 := b5 } =\n      { sign := sign_1, b1 := b1_1, b2 := b2_1, b3 := b3_1, b4 := b4_1, b5 := b5_1 } →\n    sign = sign_1 ∧ b1 = b1_1 ∧ b2 = b2_1 ∧ b3 = b3_1 ∧ b4 = b4_1 ∧ b5 = b5_1"
     },
     "TAOCP.MIX.Word.mk.injEq": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Word.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -7635,6 +7836,7 @@
     "TAOCP.MIX.Word.mk.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Word.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {b : ℕ} (sign : TAOCP.MIX.Sign) (b1 b2 b3 b4 b5 : TAOCP.MIX.Byte b),\n  sizeOf { sign := sign, b1 := b1, b2 := b2, b3 := b3, b4 := b4, b5 := b5 } =\n    1 + sizeOf sign + sizeOf b1 + sizeOf b2 + sizeOf b3 + sizeOf b4 + sizeOf b5"
     },
@@ -7650,6 +7852,7 @@
     "TAOCP.MIX.Word.mul.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Frame.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -7675,6 +7878,7 @@
     "TAOCP.MIX.Word.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/MIX/Word.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → {b : ℕ} → TAOCP.MIX.Word b → {b' : ℕ} → TAOCP.MIX.Word b' → Sort u"
     },
@@ -7717,6 +7921,7 @@
     "TAOCP.MIX.Word.ofMag.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Word.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -7753,6 +7958,7 @@
     "TAOCP.MIX.Word.rotateLeftAX.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Frame.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -7770,6 +7976,7 @@
     "TAOCP.MIX.Word.rotateRightAX.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Frame.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -7787,6 +7994,7 @@
     "TAOCP.MIX.Word.shiftLeftA.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Frame.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -7804,6 +8012,7 @@
     "TAOCP.MIX.Word.shiftLeftAX.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Frame.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -7821,6 +8030,7 @@
     "TAOCP.MIX.Word.shiftRightA.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Frame.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -7838,6 +8048,7 @@
     "TAOCP.MIX.Word.shiftRightAX.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Frame.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -7891,6 +8102,7 @@
     "TAOCP.MIX.Word.store.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -8006,6 +8218,7 @@
     "TAOCP.MIX.Word.zero.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Logic/Step.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -8033,6 +8246,7 @@
     "TAOCP.MIX.byteOf.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/MIX/Word.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -8401,54 +8615,63 @@
     "TAOCP.S1_1.E.Label.E1.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/V1/S1_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.S1_1.E.Label.E1 = 1"
     },
     "TAOCP.S1_1.E.Label.E2.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/V1/S1_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.S1_1.E.Label.E2 = 1"
     },
     "TAOCP.S1_1.E.Label.E3.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/V1/S1_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.S1_1.E.Label.E3 = 1"
     },
     "TAOCP.S1_1.E.Label.ctorElimType": {
       "kind": "def",
       "file": "TAOCP/V1/S1_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "{motive : TAOCP.S1_1.E.Label → Sort u} → ℕ → Sort (max 1 u)"
     },
     "TAOCP.S1_1.E.Label.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/V1/S1_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.S1_1.E.Label → ℕ"
     },
     "TAOCP.S1_1.E.Label.done.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/V1/S1_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.S1_1.E.Label.done = 1"
     },
     "TAOCP.S1_1.E.Label.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/V1/S1_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort v✝ → TAOCP.S1_1.E.Label → TAOCP.S1_1.E.Label → Sort v✝"
     },
     "TAOCP.S1_1.E.Label.ofNat": {
       "kind": "def",
       "file": "TAOCP/V1/S1_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "ℕ → TAOCP.S1_1.E.Label"
     },
     "TAOCP.S1_1.E.Label.ofNat_ctorIdx": {
       "kind": "theorem",
       "file": "TAOCP/V1/S1_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (x : TAOCP.S1_1.E.Label), TAOCP.S1_1.E.Label.ofNat x.ctorIdx = x"
     },
@@ -8469,6 +8692,7 @@
     "TAOCP.S1_1.E.Store.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/V1/S1_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.S1_1.E.Store → ℕ"
     },
@@ -8482,12 +8706,14 @@
     "TAOCP.S1_1.E.Store.mk.inj": {
       "kind": "theorem",
       "file": "TAOCP/V1/S1_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {m n r result m_1 n_1 r_1 result_1 : ℕ},\n  { m := m, n := n, r := r, result := result } = { m := m_1, n := n_1, r := r_1, result := result_1 } →\n    m = m_1 ∧ n = n_1 ∧ r = r_1 ∧ result = result_1"
     },
     "TAOCP.S1_1.E.Store.mk.injEq": {
       "kind": "theorem",
       "file": "TAOCP/V1/S1_1.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -8496,6 +8722,7 @@
     "TAOCP.S1_1.E.Store.mk.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/V1/S1_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (m n r result : ℕ),\n  sizeOf { m := m, n := n, r := r, result := result } = 1 + sizeOf m + sizeOf n + sizeOf r + sizeOf result"
     },
@@ -8509,6 +8736,7 @@
     "TAOCP.S1_1.E.Store.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/V1/S1_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → TAOCP.S1_1.E.Store → TAOCP.S1_1.E.Store → Sort u"
     },
@@ -8522,6 +8750,7 @@
     "TAOCP.S1_1.E.Store.result": {
       "kind": "def",
       "file": "TAOCP/V1/S1_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.S1_1.E.Store → ℕ"
     },
@@ -8574,6 +8803,7 @@
     "TAOCP.S1_1.E.euclidSteps.eq_def": {
       "kind": "theorem",
       "file": "TAOCP/V1/S1_1.lean",
+      "line": 0,
       "axioms": [
         "Quot.sound"
       ],
@@ -8917,48 +9147,56 @@
     "TAOCP.S1_2_1.Ex12.Label.E1.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.S1_2_1.Ex12.Label.E1 = 1"
     },
     "TAOCP.S1_2_1.Ex12.Label.E2.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.S1_2_1.Ex12.Label.E2 = 1"
     },
     "TAOCP.S1_2_1.Ex12.Label.E3.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.S1_2_1.Ex12.Label.E3 = 1"
     },
     "TAOCP.S1_2_1.Ex12.Label.E4.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.S1_2_1.Ex12.Label.E4 = 1"
     },
     "TAOCP.S1_2_1.Ex12.Label.ctorElimType": {
       "kind": "def",
       "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 0,
       "axioms": [],
       "type": "{motive : TAOCP.S1_2_1.Ex12.Label → Sort u} → ℕ → Sort (max 1 u)"
     },
     "TAOCP.S1_2_1.Ex12.Label.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.S1_2_1.Ex12.Label → ℕ"
     },
     "TAOCP.S1_2_1.Ex12.Label.done.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.S1_2_1.Ex12.Label.done = 1"
     },
     "TAOCP.S1_2_1.Ex12.Label.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort v✝ → TAOCP.S1_2_1.Ex12.Label → TAOCP.S1_2_1.Ex12.Label → Sort v✝"
     },
@@ -9031,6 +9269,7 @@
     "TAOCP.S1_2_1.Ex12.Store.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 0,
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -9063,6 +9302,7 @@
     "TAOCP.S1_2_1.Ex12.Store.mk.inj": {
       "kind": "theorem",
       "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 0,
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -9073,6 +9313,7 @@
     "TAOCP.S1_2_1.Ex12.Store.mk.injEq": {
       "kind": "theorem",
       "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 0,
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -9083,6 +9324,7 @@
     "TAOCP.S1_2_1.Ex12.Store.mk.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 0,
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -9104,6 +9346,7 @@
     "TAOCP.S1_2_1.Ex12.Store.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/Problems/S1_2_1/Ex12.lean",
+      "line": 0,
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -9772,60 +10015,70 @@
     "TAOCP.S1_2_1.Label.E1.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.S1_2_1.Label.E1 = 1"
     },
     "TAOCP.S1_2_1.Label.E2.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.S1_2_1.Label.E2 = 1"
     },
     "TAOCP.S1_2_1.Label.E3.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.S1_2_1.Label.E3 = 1"
     },
     "TAOCP.S1_2_1.Label.E4.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.S1_2_1.Label.E4 = 1"
     },
     "TAOCP.S1_2_1.Label.ctorElimType": {
       "kind": "def",
       "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "{motive : TAOCP.S1_2_1.Label → Sort u} → ℕ → Sort (max 1 u)"
     },
     "TAOCP.S1_2_1.Label.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.S1_2_1.Label → ℕ"
     },
     "TAOCP.S1_2_1.Label.done.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "sizeOf TAOCP.S1_2_1.Label.done = 1"
     },
     "TAOCP.S1_2_1.Label.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort v✝ → TAOCP.S1_2_1.Label → TAOCP.S1_2_1.Label → Sort v✝"
     },
     "TAOCP.S1_2_1.Label.ofNat": {
       "kind": "def",
       "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "ℕ → TAOCP.S1_2_1.Label"
     },
     "TAOCP.S1_2_1.Label.ofNat_ctorIdx": {
       "kind": "theorem",
       "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (x : TAOCP.S1_2_1.Label), TAOCP.S1_2_1.Label.ofNat x.ctorIdx = x"
     },
@@ -9874,6 +10127,7 @@
     "TAOCP.S1_2_1.Store.ctorIdx": {
       "kind": "def",
       "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "TAOCP.S1_2_1.Store → ℕ"
     },
@@ -9901,12 +10155,14 @@
     "TAOCP.S1_2_1.Store.mk.inj": {
       "kind": "theorem",
       "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {m n : ℕ} {a' a b' b : ℤ} {c d q r m_1 n_1 : ℕ} {a'_1 a_1 b'_1 b_1 : ℤ} {c_1 d_1 q_1 r_1 : ℕ},\n  { m := m, n := n, a' := a', a := a, b' := b', b := b, c := c, d := d, q := q, r := r } =\n      { m := m_1, n := n_1, a' := a'_1, a := a_1, b' := b'_1, b := b_1, c := c_1, d := d_1, q := q_1, r := r_1 } →\n    m = m_1 ∧ n = n_1 ∧ a' = a'_1 ∧ a = a_1 ∧ b' = b'_1 ∧ b = b_1 ∧ c = c_1 ∧ d = d_1 ∧ q = q_1 ∧ r = r_1"
     },
     "TAOCP.S1_2_1.Store.mk.injEq": {
       "kind": "theorem",
       "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 0,
       "axioms": [
         "propext"
       ],
@@ -9915,6 +10171,7 @@
     "TAOCP.S1_2_1.Store.mk.sizeOf_spec": {
       "kind": "theorem",
       "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (m n : ℕ) (a' a b' b : ℤ) (c d q r : ℕ),\n  sizeOf { m := m, n := n, a' := a', a := a, b' := b', b := b, c := c, d := d, q := q, r := r } =\n    1 + sizeOf m + sizeOf n + sizeOf a' + sizeOf a + sizeOf b' + sizeOf b + sizeOf c + sizeOf d + sizeOf q + sizeOf r"
     },
@@ -9928,6 +10185,7 @@
     "TAOCP.S1_2_1.Store.noConfusionType": {
       "kind": "def",
       "file": "TAOCP/V1/S1_2_1.lean",
+      "line": 0,
       "axioms": [],
       "type": "Sort u → TAOCP.S1_2_1.Store → TAOCP.S1_2_1.Store → Sort u"
     },
@@ -10800,6 +11058,7 @@
     "TAOCP.S1_2_10.chgAux.eq_def": {
       "kind": "theorem",
       "file": "TAOCP/V1/S1_2_10.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ (m : ℕ) (x : List ℕ),\n  TAOCP.S1_2_10.chgAux m x =\n    match x with\n    | [] =\u003e 0\n    | y :: ys =\u003e if y ≤ m then TAOCP.S1_2_10.chgAux m ys else TAOCP.S1_2_10.chgAux y ys + 1"
     },
@@ -24104,6 +24363,7 @@
     "TAOCP.iverson.congr_simp": {
       "kind": "theorem",
       "file": "TAOCP/V1/S1_2_3.lean",
+      "line": 0,
       "axioms": [],
       "type": "∀ {R : Type u_1} [inst : Zero R] [inst_1 : One R] (P P_1 : Prop),\n  P = P_1 → ∀ {inst_2 : Decidable P} [inst_3 : Decidable P_1], TAOCP.iverson P = TAOCP.iverson P_1"
     },

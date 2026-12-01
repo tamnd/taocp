@@ -4,6 +4,12 @@ All changes that a reader can see are in this file. The format follows Keep a Ch
 
 ## Unreleased
 
+## v0.0.10 - 2026-12-01
+
+### Changed
+
+- `records/lean.json` is the record of the build of taocp-lean v0.0.10 at commit 6f084d5.
+
 ### Fixed
 
 - The book page counts the 97 exercises added to the map for Volumes 2, 3 and 4A (5,534 in all).
