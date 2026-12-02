@@ -4,6 +4,12 @@ All changes that a reader can see are in this file. The format follows Keep a Ch
 
 ## Unreleased
 
+## v0.0.15 - 2026-12-02
+
+### Changed
+
+- `records/lean.json` is the record of the build of taocp-lean v0.0.15 at commit 68a427b.
+
 ### Added
 
 - `errata/ledger.yaml` lists 73 errata entries of Volumes 2 and 3 by node, 66 candidates and 7 already in Knuth's errata, with no details (spec 14.4, rule 5).
