@@ -1,2 +1,294 @@
-# The ledger of errata candidates (spec 14.4). Each entry has a node reference, a state (candidate, known, confirmed, sent, posted) and dates. Details stay out of this public file until rule 5 of errata/README.md allows them.
-entries: []
+# The ledger of errata candidates (spec 14.4). Each entry has a node reference, a state (candidate, known, confirmed, sent, posted) and dates. Details stay out of this public file until rule 5 of errata/README.md allows them. An entry checked only by the project's agents stays a candidate until two people have read it.
+entries:
+  - ref: "Section 4.6.1 (text)"
+    node: null
+    state: known
+    opened: 2026-12-02
+  - ref: "4.6.1-12"
+    node: TAK9H9D2SS
+    state: known
+    opened: 2026-12-02
+  - ref: "3.1-19"
+    node: TAM5VZ73BB
+    state: candidate
+    opened: 2026-12-02
+  - ref: "3.2.2-20"
+    node: TA0V4RJH10
+    state: candidate
+    opened: 2026-12-02
+  - ref: "3.2.2-21"
+    node: TAYZ95ARZ5
+    state: candidate
+    opened: 2026-12-02
+  - ref: "3.3.1-5"
+    node: TAYY1TXP0X
+    state: candidate
+    opened: 2026-12-02
+  - ref: "3.4.1-3"
+    node: TAFNTZEHAK
+    state: candidate
+    opened: 2026-12-02
+  - ref: "Section 4.2.1 (text)"
+    node: null
+    state: candidate
+    opened: 2026-12-02
+  - ref: "4.3.2-14"
+    node: TAFDAHTSZS
+    state: known
+    opened: 2026-12-02
+  - ref: "4.4-5"
+    node: TAJ8K9MS3D
+    state: candidate
+    opened: 2026-12-02
+  - ref: "4.5.2-26"
+    node: TAH2G1MXB5
+    state: candidate
+    opened: 2026-12-02
+  - ref: "4.5.2-30"
+    node: TA8TEM73G8
+    state: candidate
+    opened: 2026-12-02
+  - ref: "4.5.3-36"
+    node: TATWSPHQHP
+    state: candidate
+    opened: 2026-12-02
+  - ref: "4.5.3-37"
+    node: TAG0CVFZ40
+    state: candidate
+    opened: 2026-12-02
+  - ref: "4.5.3-49"
+    node: TA8Q45778E
+    state: candidate
+    opened: 2026-12-02
+  - ref: "Section 4.5.4 (text)"
+    node: null
+    state: candidate
+    opened: 2026-12-02
+  - ref: "4.5.4-43"
+    node: TAYKGNBGAY
+    state: candidate
+    opened: 2026-12-02
+  - ref: "4.6.1-21"
+    node: TAT64QNMR1
+    state: candidate
+    opened: 2026-12-02
+  - ref: "4.6.2-31"
+    node: TAC02TRC20
+    state: candidate
+    opened: 2026-12-02
+  - ref: "4.6.4-40"
+    node: TAGESJF7GR
+    state: candidate
+    opened: 2026-12-02
+  - ref: "4.6.4-54"
+    node: TAMBE9M6XM
+    state: candidate
+    opened: 2026-12-02
+  - ref: "4.6.4-55"
+    node: TA32TSGN4M
+    state: candidate
+    opened: 2026-12-02
+  - ref: "4.6.4-61"
+    node: TA5TNG3SNP
+    state: candidate
+    opened: 2026-12-02
+  - ref: "Section 4.7 (text)"
+    node: null
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.2.2-49"
+    node: TAWS7ZRKGX
+    state: known
+    opened: 2026-12-02
+  - ref: "5.2.2-20"
+    node: TAZKHE2ATR
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.2.1-22"
+    node: TADZJWQ6HY
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.1.4-38"
+    node: TANZ138A12
+    state: candidate
+    opened: 2026-12-02
+  - ref: "Section 5.2.5 (text)"
+    node: null
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.3.1-24"
+    node: TA2N48ZNEH
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.3.1-29"
+    node: TATPJZ3FZ5
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.3.1-11"
+    node: TAR03MF3V0
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.3.1-33"
+    node: TAK7STABD0
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.2.2-42"
+    node: TAERYRSF7J
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.3.3-25"
+    node: TAKFBGADFP
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.3.4-5"
+    node: TAJSHBA3AP
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.3.4-12"
+    node: TANWC8HCJQ
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.3.4-26"
+    node: TA638BQKMB
+    state: candidate
+    opened: 2026-12-02
+  - ref: "Section 5.4.4 (text)"
+    node: null
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.4.6-11"
+    node: TA2D0SX7S9
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.4.9-1"
+    node: TAA6WGV2Z7
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.4.9-24"
+    node: TAR79624WC
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.2.2-16"
+    node: TANRGRH1W5
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.2.2-46"
+    node: TAXRCSWPDS
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.2.2-53"
+    node: TARW6Y8RGZ
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.2.2-56"
+    node: TAJKAJHPK4
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.2.3-34"
+    node: TA4BH273RE
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.3.3-27"
+    node: TATYSMBB12
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.3.4-52"
+    node: TA1GGSMZ3A
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.4.1-4"
+    node: TAGSTDWZVG
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.4.1-23"
+    node: TAW77KQZF1
+    state: candidate
+    opened: 2026-12-02
+  - ref: "Section 5.4.2 (text)"
+    node: null
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.4.3-12"
+    node: TAQH01X8TW
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.4.6-4"
+    node: TAZB20AHJF
+    state: candidate
+    opened: 2026-12-02
+  - ref: "5.4.6-13"
+    node: TAQTD4C592
+    state: candidate
+    opened: 2026-12-02
+  - ref: "Section 6.2.1 (text)"
+    node: null
+    state: candidate
+    opened: 2026-12-02
+  - ref: "6.2.1-22"
+    node: TA9AZXY1RJ
+    state: candidate
+    opened: 2026-12-02
+  - ref: "6.2.2-39"
+    node: TAJ7T8C12X
+    state: candidate
+    opened: 2026-12-02
+  - ref: "6.2.4-1"
+    node: TA9M2Y7EJW
+    state: known
+    opened: 2026-12-02
+  - ref: "6.2.4-2"
+    node: TA56K1K46R
+    state: known
+    opened: 2026-12-02
+  - ref: "Section 6.3 (text)"
+    node: null
+    state: candidate
+    opened: 2026-12-02
+  - ref: "6.3-9"
+    node: TAY3QWZNDZ
+    state: candidate
+    opened: 2026-12-02
+  - ref: "6.3-27"
+    node: TAE4Q5KVWR
+    state: candidate
+    opened: 2026-12-02
+  - ref: "6.3-28"
+    node: TA1CQ5D9QB
+    state: candidate
+    opened: 2026-12-02
+  - ref: "6.3-33"
+    node: TAC2V0EFRG
+    state: candidate
+    opened: 2026-12-02
+  - ref: "6.3-41"
+    node: TA3HPSPXWX
+    state: candidate
+    opened: 2026-12-02
+  - ref: "6.4-1"
+    node: TARZHKAT0W
+    state: candidate
+    opened: 2026-12-02
+  - ref: "6.4-18"
+    node: TARZ18FM9J
+    state: candidate
+    opened: 2026-12-02
+  - ref: "6.4-43"
+    node: TABCCFFXSA
+    state: known
+    opened: 2026-12-02
+  - ref: "6.4-55"
+    node: TA05J5AZK3
+    state: candidate
+    opened: 2026-12-02
+  - ref: "6.4-66"
+    node: TA7SQJ2WT8
+    state: candidate
+    opened: 2026-12-02
+  - ref: "6.4-70"
+    node: TA7DP6K2KF
+    state: candidate
+    opened: 2026-12-02
+  - ref: "6.5-7"
+    node: TAG3K7M7YC
+    state: candidate
+    opened: 2026-12-02
