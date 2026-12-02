@@ -1,9 +1,9 @@
 {
   "repository": "https://github.com/tamnd/taocp-lean",
-  "commit": "1e5ff43d9fc1ad0a1f42898d8a0a5c07ae4ec6b3",
+  "commit": "b3763ef731dc1bab7fb9fd66b952895061722996",
   "toolchain": "4.36.0",
   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
-  "built": "2026-12-01",
+  "built": "2026-12-02",
   "decls": {
     "TAOCP.BigOWith": {
       "kind": "def",
@@ -23909,6 +23909,674 @@
         "propext"
       ],
       "type": "∀ (n A : ℕ),\n  1 ≤ n → (List.map (fun p =\u003e p.2.time * TAOCP.S1_3_2.freq n A p.1) TAOCP.S1_3_2.programM).sum = 5 + 5 * n + 3 * A"
+    },
+    "TAOCP.S5_1_1.Ex1.invA": {
+      "kind": "def",
+      "file": "TAOCP/Solutions/S5_1_1/Ex1.lean",
+      "line": 14,
+      "axioms": [
+        "propext"
+      ],
+      "type": "Fin 9 → Fin 9"
+    },
+    "TAOCP.S5_1_1.Ex1.invB": {
+      "kind": "def",
+      "file": "TAOCP/Solutions/S5_1_1/Ex1.lean",
+      "line": 17,
+      "axioms": [
+        "propext"
+      ],
+      "type": "Fin 8 → Fin 8"
+    },
+    "TAOCP.S5_1_1.Ex1.permA": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S5_1_1/Ex1.lean",
+      "line": 18,
+      "axioms": [
+        "propext"
+      ],
+      "type": "Fin 9 → Fin 9"
+    },
+    "TAOCP.S5_1_1.Ex1.permB": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S5_1_1/Ex1.lean",
+      "line": 24,
+      "axioms": [
+        "propext"
+      ],
+      "type": "Fin 8 → Fin 8"
+    },
+    "TAOCP.S5_1_1.Ex1.solved": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S5_1_1/Ex1.lean",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S5_1_1.Ex1.statement"
+    },
+    "TAOCP.S5_1_1.Ex1.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S5_1_1/Ex1.lean",
+      "line": 30,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S5_1_1.Ex1.tableA": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S5_1_1/Ex1.lean",
+      "line": 21,
+      "axioms": [
+        "propext"
+      ],
+      "type": "Fin 9 → ℕ"
+    },
+    "TAOCP.S5_1_1.Ex1.tableB": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S5_1_1/Ex1.lean",
+      "line": 27,
+      "axioms": [
+        "propext"
+      ],
+      "type": "Fin 8 → ℕ"
+    },
+    "TAOCP.S5_1_1.Ex11.IsTransitive": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S5_1_1/Ex11.lean",
+      "line": 20,
+      "axioms": [],
+      "type": "{n : ℕ} → Set (Fin n × Fin n) → Prop"
+    },
+    "TAOCP.S5_1_1.Ex11.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S5_1_1/Ex11.lean",
+      "line": 24,
+      "axioms": [
+        "Quot.sound"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S5_1_1.Ex13.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S5_1_1/Ex13.lean",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S5_1_1.Ex14.distinctParts": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S5_1_1/Ex14.lean",
+      "line": 19,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "ℕ → ℕ → ℕ"
+    },
+    "TAOCP.S5_1_1.Ex14.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S5_1_1/Ex14.lean",
+      "line": 23,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S5_1_1.Ex15.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S5_1_1/Ex15.lean",
+      "line": 19,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S5_1_1.Ex28.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S5_1_1/Ex28.lean",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S5_1_1.Ex29.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S5_1_1/Ex29.lean",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S5_1_1.Ex3.solved": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S5_1_1/Ex3.lean",
+      "line": 15,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S5_1_1.Ex3.statement"
+    },
+    "TAOCP.S5_1_1.Ex3.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S5_1_1/Ex3.lean",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S5_1_1.Ex7.conj": {
+      "kind": "def",
+      "file": "TAOCP/Solutions/S5_1_1/Ex7.lean",
+      "line": 17,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "{n : ℕ} → Equiv.Perm (Fin n) → Equiv.Perm (Fin n)"
+    },
+    "TAOCP.S5_1_1.Ex7.conj_apply": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S5_1_1/Ex7.lean",
+      "line": 20,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ} (τ : Equiv.Perm (Fin n)) (i : Fin n), (TAOCP.S5_1_1.Ex7.conj τ) i = (τ i.rev).rev"
+    },
+    "TAOCP.S5_1_1.Ex7.conj_injective": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S5_1_1/Ex7.lean",
+      "line": 23,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ}, Function.Injective TAOCP.S5_1_1.Ex7.conj"
+    },
+    "TAOCP.S5_1_1.Ex7.invTableFst_eq_conj": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S5_1_1/Ex7.lean",
+      "line": 30,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ} (σ : Equiv.Perm (Fin n)) (j : Fin n),\n  TAOCP.S5_1_1.invTableFst σ j = TAOCP.S5_1_1.invTable (TAOCP.S5_1_1.Ex7.conj σ) j.rev"
+    },
+    "TAOCP.S5_1_1.Ex7.solved": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S5_1_1/Ex7.lean",
+      "line": 41,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S5_1_1.Ex7.statement"
+    },
+    "TAOCP.S5_1_1.Ex7.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S5_1_1/Ex7.lean",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S5_1_1.Ex8.solved": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S5_1_1/Ex8.lean",
+      "line": 15,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S5_1_1.Ex8.statement"
+    },
+    "TAOCP.S5_1_1.Ex8.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S5_1_1/Ex8.lean",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S5_1_1.Ex9.solved": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S5_1_1/Ex9.lean",
+      "line": 15,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S5_1_1.Ex9.statement"
+    },
+    "TAOCP.S5_1_1.Ex9.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S5_1_1/Ex9.lean",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S5_1_1.card_box": {
+      "kind": "theorem",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 157,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ}, Fintype.card ((j : Fin n) → Fin (n - ↑j)) = n.factorial"
+    },
+    "TAOCP.S5_1_1.card_filter_eq_of_equiv": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S5_1_1/Basic.lean",
+      "line": 20,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ} (e : Equiv.Perm (Fin n)) (p q : Fin n → Prop) [inst : DecidablePred p] [inst_1 : DecidablePred q],\n  (∀ (i : Fin n), p i ↔ q (e i)) → (Finset.filter p Finset.univ).card = (Finset.filter q Finset.univ).card"
+    },
+    "TAOCP.S5_1_1.card_filter_gt": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S5_1_1/Basic.lean",
+      "line": 58,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ} (j : Fin n), {i | j \u003c i}.card = n - 1 - ↑j"
+    },
+    "TAOCP.S5_1_1.card_filter_lt": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S5_1_1/Basic.lean",
+      "line": 54,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ} (j : Fin n), {i | i \u003c j}.card = ↑j"
+    },
+    "TAOCP.S5_1_1.card_split": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S5_1_1/Basic.lean",
+      "line": 34,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ} {α : Type u_1} [inst : LinearOrder α] (P : Fin n → Prop) [inst_1 : DecidablePred P] (f : Fin n → α),\n  Function.Injective f →\n    ∀ (k : Fin n), ¬P k → (Finset.filter P Finset.univ).card = {i | f i \u003c f k ∧ P i}.card + {i | f k \u003c f i ∧ P i}.card"
+    },
+    "TAOCP.S5_1_1.four_mul_sum_inv": {
+      "kind": "theorem",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 242,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (n : ℕ), 4 * ∑ σ, TAOCP.S5_1_1.inv σ = n.factorial * (n * (n - 1))"
+    },
+    "TAOCP.S5_1_1.genFun_eq_prod": {
+      "kind": "theorem",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 221,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (n : ℕ), ∑ σ, Polynomial.X ^ TAOCP.S5_1_1.inv σ = ∏ j ∈ Finset.range n, ∑ i ∈ Finset.range (j + 1), Polynomial.X ^ i"
+    },
+    "TAOCP.S5_1_1.inv": {
+      "kind": "def",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 29,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "{n : ℕ} → Equiv.Perm (Fin n) → ℕ"
+    },
+    "TAOCP.S5_1_1.invPairs": {
+      "kind": "def",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 46,
+      "axioms": [
+        "Quot.sound"
+      ],
+      "type": "{n : ℕ} → Equiv.Perm (Fin n) → Set (Fin n × Fin n)"
+    },
+    "TAOCP.S5_1_1.invTable": {
+      "kind": "def",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 32,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "{n : ℕ} → Equiv.Perm (Fin n) → Fin n → ℕ"
+    },
+    "TAOCP.S5_1_1.invTableEquiv": {
+      "kind": "def",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 168,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "(n : ℕ) → Equiv.Perm (Fin n) ≃ ((j : Fin n) → Fin (n - ↑j))"
+    },
+    "TAOCP.S5_1_1.invTableFin": {
+      "kind": "def",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 137,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "{n : ℕ} → Equiv.Perm (Fin n) → (j : Fin n) → Fin (n - ↑j)"
+    },
+    "TAOCP.S5_1_1.invTableFin_bijective": {
+      "kind": "theorem",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 162,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ}, Function.Bijective TAOCP.S5_1_1.invTableFin"
+    },
+    "TAOCP.S5_1_1.invTableFin_injective": {
+      "kind": "theorem",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 141,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ}, Function.Injective TAOCP.S5_1_1.invTableFin"
+    },
+    "TAOCP.S5_1_1.invTableFst": {
+      "kind": "def",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 36,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "{n : ℕ} → Equiv.Perm (Fin n) → Fin n → ℕ"
+    },
+    "TAOCP.S5_1_1.invTableFstPos": {
+      "kind": "def",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 43,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "{n : ℕ} → Equiv.Perm (Fin n) → Fin n → ℕ"
+    },
+    "TAOCP.S5_1_1.invTableFstPos_eq": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S5_1_1/Basic.lean",
+      "line": 98,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ} (σ : Equiv.Perm (Fin n)) (j : Fin n), TAOCP.S5_1_1.invTableFstPos σ j = {i | j \u003c i ∧ σ i \u003c σ j}.card"
+    },
+    "TAOCP.S5_1_1.invTableFstPos_symm": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S5_1_1/Basic.lean",
+      "line": 86,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ} (σ : Equiv.Perm (Fin n)) (j : Fin n), TAOCP.S5_1_1.invTableFstPos (Equiv.symm σ) j = TAOCP.S5_1_1.invTable σ j"
+    },
+    "TAOCP.S5_1_1.invTableFst_symm": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S5_1_1/Basic.lean",
+      "line": 70,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ} (σ : Equiv.Perm (Fin n)) (j : Fin n), TAOCP.S5_1_1.invTableFst (Equiv.symm σ) j = TAOCP.S5_1_1.invTablePos σ j"
+    },
+    "TAOCP.S5_1_1.invTablePos": {
+      "kind": "def",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 40,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "{n : ℕ} → Equiv.Perm (Fin n) → Fin n → ℕ"
+    },
+    "TAOCP.S5_1_1.invTablePos_eq": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S5_1_1/Basic.lean",
+      "line": 94,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ} (σ : Equiv.Perm (Fin n)) (j : Fin n), TAOCP.S5_1_1.invTablePos σ j = {i | i \u003c j ∧ σ j \u003c σ i}.card"
+    },
+    "TAOCP.S5_1_1.invTablePos_symm": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S5_1_1/Basic.lean",
+      "line": 78,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ} (σ : Equiv.Perm (Fin n)) (j : Fin n), TAOCP.S5_1_1.invTablePos (Equiv.symm σ) j = TAOCP.S5_1_1.invTableFst σ j"
+    },
+    "TAOCP.S5_1_1.invTable_eq": {
+      "kind": "theorem",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 56,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ} (σ : Equiv.Perm (Fin n)) (j : Fin n),\n  TAOCP.S5_1_1.invTable σ j = {x | x \u003c (Equiv.symm σ) j ∧ ∀ v \u003c j, (Equiv.symm σ) v ≠ x}.card"
+    },
+    "TAOCP.S5_1_1.invTable_injective": {
+      "kind": "theorem",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 93,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ}, Function.Injective fun σ =\u003e TAOCP.S5_1_1.invTable σ"
+    },
+    "TAOCP.S5_1_1.invTable_le": {
+      "kind": "theorem",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 78,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ} (σ : Equiv.Perm (Fin n)) (j : Fin n), TAOCP.S5_1_1.invTable σ j ≤ n - 1 - ↑j"
+    },
+    "TAOCP.S5_1_1.invTable_lt": {
+      "kind": "theorem",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 87,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ} (σ : Equiv.Perm (Fin n)) (j : Fin n), TAOCP.S5_1_1.invTable σ j \u003c n - ↑j"
+    },
+    "TAOCP.S5_1_1.invTable_symm": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S5_1_1/Basic.lean",
+      "line": 62,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ} (σ : Equiv.Perm (Fin n)) (j : Fin n), TAOCP.S5_1_1.invTable (Equiv.symm σ) j = TAOCP.S5_1_1.invTableFstPos σ j"
+    },
+    "TAOCP.S5_1_1.inv_eq_sum_invTable": {
+      "kind": "theorem",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 174,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ} (σ : Equiv.Perm (Fin n)), TAOCP.S5_1_1.inv σ = ∑ j, TAOCP.S5_1_1.invTable σ j"
+    },
+    "TAOCP.S5_1_1.inv_symm": {
+      "kind": "theorem",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 198,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ} (σ : Equiv.Perm (Fin n)), TAOCP.S5_1_1.inv (Equiv.symm σ) = TAOCP.S5_1_1.inv σ"
+    },
+    "TAOCP.S5_1_1.inversions": {
+      "kind": "def",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 25,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "{n : ℕ} → Equiv.Perm (Fin n) → Finset (Fin n × Fin n)"
+    },
+    "TAOCP.S5_1_1.mean_inv": {
+      "kind": "theorem",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 270,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (n : ℕ), (∑ σ, ↑(TAOCP.S5_1_1.inv σ)) / ↑n.factorial = ↑n * (↑n - 1) / 4"
+    },
+    "TAOCP.S5_1_1.nonInvPairs": {
+      "kind": "def",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 50,
+      "axioms": [
+        "Quot.sound"
+      ],
+      "type": "{n : ℕ} → Equiv.Perm (Fin n) → Set (Fin n × Fin n)"
+    },
+    "TAOCP.S5_1_1.perm_apply_eq": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S5_1_1/Basic.lean",
+      "line": 102,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ} (σ : Equiv.Perm (Fin n)) (j : Fin n),\n  ↑↑(σ j) = ↑↑j + ↑(TAOCP.S5_1_1.invTableFstPos σ j) - ↑(TAOCP.S5_1_1.invTablePos σ j)"
+    },
+    "TAOCP.S5_1_1.prod_fin_sub": {
+      "kind": "theorem",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 147,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ} {M : Type u_1} [inst : CommMonoid M] (g : ℕ → M), ∏ j, g (n - ↑j) = ∏ j ∈ Finset.range n, g (j + 1)"
+    },
+    "TAOCP.S5_1_1.sum_perm_eq_sum_box": {
+      "kind": "theorem",
+      "file": "TAOCP/V3/S5_1_1.lean",
+      "line": 215,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {n : ℕ} {M : Type u_1} [inst : AddCommMonoid M] (f : ((j : Fin n) → Fin (n - ↑j)) → M),\n  ∑ σ, f (TAOCP.S5_1_1.invTableFin σ) = ∑ b, f b"
     },
     "TAOCP.ThetaWith": {
       "kind": "def",
