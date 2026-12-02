@@ -9,3 +9,5 @@ rating: "21"
 recommended: true
 pages: 492 to 512
 printing: V3 2nd ed.
+uses:
+  - TA650XPTGP

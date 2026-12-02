@@ -8,3 +8,5 @@ number: 11
 rating: "16"
 pages: 513 to 558
 printing: V3 2nd ed.
+uses:
+  - TANGYWNA4B

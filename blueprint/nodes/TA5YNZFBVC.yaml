@@ -8,3 +8,5 @@ number: 5
 rating: "21"
 pages: 379 to 417
 printing: V2 3rd ed.
+uses:
+  - TAFX16Z1CY

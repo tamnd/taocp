@@ -8,3 +8,5 @@ number: 28
 rating: "15"
 pages: 82 to 104
 printing: V3 2nd ed.
+uses:
+  - TABEK3QTJP

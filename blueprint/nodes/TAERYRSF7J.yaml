@@ -8,3 +8,5 @@ number: 42
 rating: HM32
 pages: 105 to 139
 printing: V3 2nd ed.
+uses:
+  - TAEKHKPAAX

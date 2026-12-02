@@ -8,3 +8,5 @@ number: 10
 rating: M20
 pages: 49 to 75
 printing: V3 2nd ed.
+uses:
+  - TAAHS60FER

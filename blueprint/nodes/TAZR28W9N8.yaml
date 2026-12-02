@@ -9,3 +9,5 @@ rating: "16"
 recommended: true
 pages: 215 to 228
 printing: V2 3rd ed.
+uses:
+  - TA9M9N5AS2

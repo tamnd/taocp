@@ -8,3 +8,6 @@ number: 15
 rating: "20"
 pages: 159 to 170
 printing: V3 2nd ed.
+uses:
+  - TACHVX5K8V
+  - TASF6S81HK

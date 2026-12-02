@@ -8,3 +8,5 @@ number: 12
 rating: M24
 pages: 49 to 75
 printing: V3 2nd ed.
+uses:
+  - TAAHS60FER

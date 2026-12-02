@@ -8,3 +8,6 @@ number: 3
 rating: "23"
 pages: 27 to 40
 printing: V2 3rd ed.
+uses:
+  - TA2SMV2X7N
+  - TAC7RAZ1HE

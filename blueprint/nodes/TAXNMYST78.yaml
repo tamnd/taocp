@@ -8,3 +8,5 @@ number: 8
 rating: "20"
 pages: 492 to 512
 printing: V3 2nd ed.
+uses:
+  - TAVY1S2C71

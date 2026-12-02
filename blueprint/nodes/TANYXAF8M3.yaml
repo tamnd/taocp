@@ -8,3 +8,5 @@ number: 12
 rating: "16"
 pages: 265 to 284
 printing: V2 3rd ed.
+uses:
+  - TAFAG75B5J

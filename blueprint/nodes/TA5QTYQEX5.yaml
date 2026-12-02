@@ -8,3 +8,5 @@ number: 4
 rating: "16"
 pages: 76 to 81
 printing: V3 2nd ed.
+uses:
+  - TAMBSCTCQ4

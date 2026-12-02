@@ -8,3 +8,5 @@ number: 2
 rating: M20
 pages: 285 to 294
 printing: V2 3rd ed.
+uses:
+  - TANDPTXN43

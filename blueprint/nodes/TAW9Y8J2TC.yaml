@@ -8,3 +8,6 @@ number: 10
 rating: "23"
 pages: 492 to 512
 printing: V3 2nd ed.
+uses:
+  - TA1FPBBEX8
+  - TAVY1S2C71

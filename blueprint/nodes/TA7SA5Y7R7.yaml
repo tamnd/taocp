@@ -8,3 +8,5 @@ number: 24
 rating: M42
 pages: 82 to 104
 printing: V3 2nd ed.
+uses:
+  - TAA139N28N

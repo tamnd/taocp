@@ -9,3 +9,5 @@ rating: M28
 recommended: true
 pages: 150 to 183
 printing: V2 3rd ed.
+uses:
+  - TAVZE15SQ0

@@ -8,3 +8,5 @@ number: 35
 rating: HM22
 pages: 430 to 458
 printing: V3 2nd ed.
+uses:
+  - TAY9300TK3

@@ -8,3 +8,5 @@ number: 42
 rating: M35
 pages: 379 to 417
 printing: V2 3rd ed.
+uses:
+  - TA8Q45778E

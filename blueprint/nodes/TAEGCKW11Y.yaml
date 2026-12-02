@@ -8,3 +8,5 @@ number: 17
 rating: "20"
 pages: 93 to 118
 printing: V2 3rd ed.
+uses:
+  - TAAG0A23F3
