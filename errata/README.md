@@ -23,4 +23,4 @@ Knuth started a moratorium on 2026-11-25. Error reports sent after that date are
 | `errata/ledger.yaml` | one entry for each candidate, with its state and no details until rule 5 allows them |
 | `errata/batches/` | the batches for each volume, kept private until they are sent |
 
-No candidate is in the ledger yet.
+The ledger lists the candidates of Volumes 2 and 3 found while their exercises were formalized. A candidate that is already in Knuth's errata has the state `known`. The other entries stay `candidate` until two people of the project have read them; the batches stay private.
