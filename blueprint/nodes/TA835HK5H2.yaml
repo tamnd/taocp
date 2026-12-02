@@ -8,3 +8,5 @@ number: 26
 rating: M25
 pages: 11 to 27
 printing: V3 2nd ed.
+uses:
+  - TARDV826VN

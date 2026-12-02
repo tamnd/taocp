@@ -8,3 +8,5 @@ number: 1
 rating: "10"
 pages: 379 to 417
 printing: V2 3rd ed.
+uses:
+  - TACKP9TCCD

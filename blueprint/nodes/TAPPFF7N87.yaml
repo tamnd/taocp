@@ -8,3 +8,5 @@ number: 8
 rating: M21
 pages: 207 to 223
 printing: V3 2nd ed.
+uses:
+  - TAXCMBSYVM

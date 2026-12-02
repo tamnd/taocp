@@ -8,3 +8,5 @@ number: 19
 rating: "40"
 pages: 513 to 558
 printing: V3 2nd ed.
+uses:
+  - TA9PCGW12F

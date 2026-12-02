@@ -10,3 +10,5 @@ pages: 379 to 417
 printing: V2 3rd ed.
 flags:
   - rating-check
+uses:
+  - TA7S8MSF6M

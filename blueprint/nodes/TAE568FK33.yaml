@@ -9,3 +9,6 @@ rating: M21
 recommended: true
 pages: 35 to 48
 printing: V3 2nd ed.
+uses:
+  - TAVG9B30A6
+  - TAVH4JGYK4

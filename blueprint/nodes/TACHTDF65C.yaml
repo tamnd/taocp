@@ -8,3 +8,5 @@ number: 8
 rating: "10"
 pages: 82 to 104
 printing: V3 2nd ed.
+uses:
+  - TA51F04EGZ

@@ -8,3 +8,5 @@ number: 2
 rating: "21"
 pages: 76 to 81
 printing: V3 2nd ed.
+uses:
+  - TACDX8K064

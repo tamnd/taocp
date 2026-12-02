@@ -9,3 +9,5 @@ rating: M39
 recommended: true
 pages: 143 to 149
 printing: V2 3rd ed.
+uses:
+  - TAX21SS51T

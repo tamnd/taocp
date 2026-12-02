@@ -8,3 +8,5 @@ number: 5
 rating: M20
 pages: "11"
 printing: V2 3rd ed.
+uses:
+  - TAAJA0R15V

@@ -8,3 +8,5 @@ number: 4
 rating: "20"
 pages: 1 to 9
 printing: V2 3rd ed.
+uses:
+  - TA1RP40X72

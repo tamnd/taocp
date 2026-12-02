@@ -8,3 +8,5 @@ number: 40
 rating: M33
 pages: 513 to 558
 printing: V3 2nd ed.
+uses:
+  - TAFB70643C

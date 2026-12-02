@@ -8,3 +8,5 @@ number: 10
 rating: "18"
 pages: 265 to 284
 printing: V2 3rd ed.
+uses:
+  - TAPQ164FCC

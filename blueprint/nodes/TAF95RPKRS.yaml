@@ -8,3 +8,5 @@ number: 5
 rating: M20
 pages: 23 to 26
 printing: V2 3rd ed.
+uses:
+  - TAPS83DV62

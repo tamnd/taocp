@@ -7,6 +7,7 @@ All changes that a reader can see are in this file. The format follows Keep a Ch
 ### Added
 
 - `errata/ledger.yaml` lists 73 errata entries of Volumes 2 and 3 by node, 66 candidates and 7 already in Knuth's errata, with no details (spec 14.4, rule 5).
+- The map has nodes for the text items of Volumes 2 and 3: 1,438 equations, 100 theorems, 82 algorithms and 28 programs, 1,648 in all. 344 exercises get uses edges to them. The map now has 7,503 nodes.
 
 ## v0.0.14 - 2026-12-02
 

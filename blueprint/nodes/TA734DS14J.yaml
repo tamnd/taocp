@@ -8,3 +8,5 @@ number: 19
 rating: M20
 pages: 357 to 378
 printing: V2 3rd ed.
+uses:
+  - TAME48A45N

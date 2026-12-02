@@ -8,3 +8,5 @@ number: 43
 rating: "20"
 pages: 150 to 183
 printing: V2 3rd ed.
+uses:
+  - TAP2RXEEE7

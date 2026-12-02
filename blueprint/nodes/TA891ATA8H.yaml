@@ -8,3 +8,5 @@ number: 6
 rating: "22"
 pages: 317 to 342
 printing: V3 2nd ed.
+uses:
+  - TAZJP35K4F

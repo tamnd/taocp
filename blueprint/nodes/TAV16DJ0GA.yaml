@@ -9,3 +9,6 @@ rating: "28"
 recommended: true
 pages: 299 to 310
 printing: V3 2nd ed.
+uses:
+  - TARXG26PNP
+  - TAZJP35K4F

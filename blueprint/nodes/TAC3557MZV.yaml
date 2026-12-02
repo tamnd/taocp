@@ -8,3 +8,5 @@ number: 9
 rating: "11"
 pages: 525 to 537
 printing: V2 3rd ed.
+uses:
+  - TAA2DTRG27

@@ -9,3 +9,5 @@ rating: "21"
 recommended: true
 pages: 76 to 81
 printing: V3 2nd ed.
+uses:
+  - TAJV03KPP0
