@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/tamnd/taocp-lean",
-  "commit": "802d3fe1a21c85d1174397ce37443431db101181",
+  "commit": "ce9ed65970290f85e6a63261f9a302d95369d79b",
   "toolchain": "4.36.0",
   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
   "built": "2026-12-09",
