@@ -1,9 +1,9 @@
 {
   "repository": "https://github.com/tamnd/taocp-lean",
-  "commit": "b8be8981c786d139a6c18438e29143d9b532f5a8",
+  "commit": "802d3fe1a21c85d1174397ce37443431db101181",
   "toolchain": "4.36.0",
   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
-  "built": "2026-12-02",
+  "built": "2026-12-09",
   "decls": {
     "TAOCP.BigOWith": {
       "kind": "def",
@@ -25563,6 +25563,865 @@
         "propext"
       ],
       "type": "∀ (ds : List Bool) (k : ℕ), TAOCP.S3_4_2.wt k ds = if List.count true ds = k then 1 / ↑(ds.length.choose k) else 0"
+    },
+    "TAOCP.S4_1.Ex1.solved": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex1.lean",
+      "line": 12,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S4_1.Ex1.statement"
+    },
+    "TAOCP.S4_1.Ex1.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S4_1/Ex1.lean",
+      "line": 31,
+      "axioms": [
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S4_1.Ex1.table": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S4_1/Ex1.lean",
+      "line": 23,
+      "axioms": [],
+      "type": "List (ℤ × List ℕ)"
+    },
+    "TAOCP.S4_1.Ex13.answer": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S4_1/Ex13.lean",
+      "line": 23,
+      "axioms": [],
+      "type": "Bool"
+    },
+    "TAOCP.S4_1.Ex13.solved": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex13.lean",
+      "line": 12,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S4_1.Ex13.statement"
+    },
+    "TAOCP.S4_1.Ex13.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S4_1/Ex13.lean",
+      "line": 25,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S4_1.Ex14.answer": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S4_1/Ex14.lean",
+      "line": 21,
+      "axioms": [],
+      "type": "List ℕ"
+    },
+    "TAOCP.S4_1.Ex14.solved": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex14.lean",
+      "line": 12,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S4_1.Ex14.statement"
+    },
+    "TAOCP.S4_1.Ex14.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S4_1/Ex14.lean",
+      "line": 24,
+      "axioms": [
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S4_1.Ex17.answer": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S4_1/Ex17.lean",
+      "line": 21,
+      "axioms": [],
+      "type": "Bool"
+    },
+    "TAOCP.S4_1.Ex17.ne_i": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex17.lean",
+      "line": 18,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (L : List ℕ), (∀ d ∈ L, d ≤ 1) → Nat.ofDigits { re := 1, im := 1 } L ≠ { re := 0, im := 1 }"
+    },
+    "TAOCP.S4_1.Ex17.ne_neg_one": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex17.lean",
+      "line": 61,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (L : List ℕ), (∀ d ∈ L, d ≤ 1) → Nat.ofDigits { re := 1, im := 1 } L ≠ { re := -1, im := 0 }"
+    },
+    "TAOCP.S4_1.Ex17.ne_neg_one_add_i": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex17.lean",
+      "line": 39,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (L : List ℕ), (∀ d ∈ L, d ≤ 1) → Nat.ofDigits { re := 1, im := 1 } L ≠ { re := -1, im := 1 }"
+    },
+    "TAOCP.S4_1.Ex17.solved": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex17.lean",
+      "line": 83,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S4_1.Ex17.statement"
+    },
+    "TAOCP.S4_1.Ex17.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S4_1/Ex17.lean",
+      "line": 23,
+      "axioms": [
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S4_1.Ex19.Rep": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S4_1/Ex19.lean",
+      "line": 25,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "ℤ → Finset ℤ → ℤ → Prop"
+    },
+    "TAOCP.S4_1.Ex19.solved": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex19.lean",
+      "line": 18,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S4_1.Ex19.statement"
+    },
+    "TAOCP.S4_1.Ex19.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S4_1/Ex19.lean",
+      "line": 29,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S4_1.Ex27.exists_rep_aux": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex27.lean",
+      "line": 80,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (k : ℕ) (n : ℤ),\n  TAOCP.S4_1.negMeasure n = k → n ≠ 0 → ∃ es, List.Pairwise (fun x1 x2 =\u003e x1 \u003c x2) es ∧ TAOCP.S4_1.reversing es = n"
+    },
+    "TAOCP.S4_1.Ex27.pairwise_shift": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex27.lean",
+      "line": 24,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {es : List ℕ},\n  List.Pairwise (fun x1 x2 =\u003e x1 \u003c x2) es → List.Pairwise (fun x1 x2 =\u003e x1 \u003c x2) (List.map (fun x =\u003e x + 1) es)"
+    },
+    "TAOCP.S4_1.Ex27.pow_dvd_reversing": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex27.lean",
+      "line": 29,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (k : ℕ) (es : List ℕ), (∀ e ∈ es, k ≤ e) → 2 ^ k ∣ TAOCP.S4_1.reversing es"
+    },
+    "TAOCP.S4_1.Ex27.reversing_cons": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex27.lean",
+      "line": 37,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (e : ℕ) (es : List ℕ),\n  List.Pairwise (fun x1 x2 =\u003e x1 \u003c x2) (e :: es) → ∃ t, TAOCP.S4_1.reversing (e :: es) = 2 ^ e * (1 - 2 * t)"
+    },
+    "TAOCP.S4_1.Ex27.reversing_shift": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex27.lean",
+      "line": 17,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (es : List ℕ), TAOCP.S4_1.reversing (List.map (fun x =\u003e x + 1) es) = 2 * TAOCP.S4_1.reversing es"
+    },
+    "TAOCP.S4_1.Ex27.solved": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex27.lean",
+      "line": 112,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S4_1.Ex27.statement"
+    },
+    "TAOCP.S4_1.Ex27.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S4_1/Ex27.lean",
+      "line": 22,
+      "axioms": [
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S4_1.Ex27.unique": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex27.lean",
+      "line": 43,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (es₁ es₂ : List ℕ),\n  List.Pairwise (fun x1 x2 =\u003e x1 \u003c x2) es₁ →\n    List.Pairwise (fun x1 x2 =\u003e x1 \u003c x2) es₂ → TAOCP.S4_1.reversing es₁ = TAOCP.S4_1.reversing es₂ → es₁ = es₂"
+    },
+    "TAOCP.S4_1.Ex28.beta_ne_zero": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex28.lean",
+      "line": 32,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "{ re := 1, im := 1 } ≠ 0"
+    },
+    "TAOCP.S4_1.Ex28.exists_rep_aux": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex28.lean",
+      "line": 101,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (k : ℕ) (z : GaussianInt),\n  (z.re ^ 2 + z.im ^ 2).toNat = k → z ≠ 0 → ∃ es, List.Pairwise (fun x1 x2 =\u003e x1 \u003c x2) es ∧ TAOCP.S4_1.revolving es = z"
+    },
+    "TAOCP.S4_1.Ex28.not_dvd": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex28.lean",
+      "line": 45,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (t : GaussianInt), ¬{ re := 1, im := 1 } ∣ 1 + { re := 0, im := 1 } * { re := 1, im := 1 } * t"
+    },
+    "TAOCP.S4_1.Ex28.pairwise_shift": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex28.lean",
+      "line": 27,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {es : List ℕ},\n  List.Pairwise (fun x1 x2 =\u003e x1 \u003c x2) es → List.Pairwise (fun x1 x2 =\u003e x1 \u003c x2) (List.map (fun x =\u003e x + 1) es)"
+    },
+    "TAOCP.S4_1.Ex28.pow_dvd_revolving": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex28.lean",
+      "line": 35,
+      "axioms": [
+        "propext"
+      ],
+      "type": "∀ (k : ℕ) (es : List ℕ), (∀ e ∈ es, k ≤ e) → { re := 1, im := 1 } ^ k ∣ TAOCP.S4_1.revolving es"
+    },
+    "TAOCP.S4_1.Ex28.revolving_cons": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex28.lean",
+      "line": 57,
+      "axioms": [
+        "propext"
+      ],
+      "type": "∀ (e : ℕ) (es : List ℕ),\n  List.Pairwise (fun x1 x2 =\u003e x1 \u003c x2) (e :: es) →\n    ∃ t,\n      TAOCP.S4_1.revolving (e :: es) = { re := 1, im := 1 } ^ e * (1 + { re := 0, im := 1 } * { re := 1, im := 1 } * t)"
+    },
+    "TAOCP.S4_1.Ex28.revolving_ne_zero": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex28.lean",
+      "line": 63,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (e : ℕ) (es : List ℕ), List.Pairwise (fun x1 x2 =\u003e x1 \u003c x2) (e :: es) → TAOCP.S4_1.revolving (e :: es) ≠ 0"
+    },
+    "TAOCP.S4_1.Ex28.revolving_shift": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex28.lean",
+      "line": 19,
+      "axioms": [
+        "propext"
+      ],
+      "type": "∀ (es : List ℕ), TAOCP.S4_1.revolving (List.map (fun x =\u003e x + 1) es) = { re := 1, im := 1 } * TAOCP.S4_1.revolving es"
+    },
+    "TAOCP.S4_1.Ex28.solved": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex28.lean",
+      "line": 171,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S4_1.Ex28.statement"
+    },
+    "TAOCP.S4_1.Ex28.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S4_1/Ex28.lean",
+      "line": 24,
+      "axioms": [
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S4_1.Ex28.unique": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex28.lean",
+      "line": 72,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (es₁ es₂ : List ℕ),\n  List.Pairwise (fun x1 x2 =\u003e x1 \u003c x2) es₁ →\n    List.Pairwise (fun x1 x2 =\u003e x1 \u003c x2) es₂ → TAOCP.S4_1.revolving es₁ = TAOCP.S4_1.revolving es₂ → es₁ = es₂"
+    },
+    "TAOCP.S4_1.Ex3.answer": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S4_1/Ex3.lean",
+      "line": 21,
+      "axioms": [],
+      "type": "List ℕ"
+    },
+    "TAOCP.S4_1.Ex3.solved": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex3.lean",
+      "line": 12,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S4_1.Ex3.statement"
+    },
+    "TAOCP.S4_1.Ex3.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S4_1/Ex3.lean",
+      "line": 24,
+      "axioms": [
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S4_1.Ex5.solved": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex5.lean",
+      "line": 14,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S4_1.Ex5.statement"
+    },
+    "TAOCP.S4_1.Ex5.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S4_1/Ex5.lean",
+      "line": 24,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S4_1.Ex8.solved": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex8.lean",
+      "line": 12,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "TAOCP.S4_1.Ex8.statement"
+    },
+    "TAOCP.S4_1.Ex8.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S4_1/Ex8.lean",
+      "line": 24,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S4_1.Ex9.hex": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S4_1/Ex9.lean",
+      "line": 27,
+      "axioms": [],
+      "type": "List (List ℕ)"
+    },
+    "TAOCP.S4_1.Ex9.octal": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S4_1/Ex9.lean",
+      "line": 23,
+      "axioms": [],
+      "type": "List (List ℕ)"
+    },
+    "TAOCP.S4_1.Ex9.solved": {
+      "kind": "theorem",
+      "file": "TAOCP/Solutions/S4_1/Ex9.lean",
+      "line": 12,
+      "axioms": [
+        "propext"
+      ],
+      "type": "TAOCP.S4_1.Ex9.statement"
+    },
+    "TAOCP.S4_1.Ex9.statement": {
+      "kind": "def",
+      "file": "TAOCP/Problems/S4_1/Ex9.lean",
+      "line": 31,
+      "axioms": [
+        "propext"
+      ],
+      "type": "Prop"
+    },
+    "TAOCP.S4_1.NoTrail": {
+      "kind": "def",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 65,
+      "axioms": [],
+      "type": "{ι : Type u_1} → [Zero ι] → List ι → Prop"
+    },
+    "TAOCP.S4_1.NoTrail.tail": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 73,
+      "axioms": [],
+      "type": "∀ {ι : Type u_1} [inst : Zero ι] {d : ι} {L : List ι}, TAOCP.S4_1.NoTrail (d :: L) → TAOCP.S4_1.NoTrail L"
+    },
+    "TAOCP.S4_1.balancedTernary_existsUnique": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 285,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (n : ℤ), ∃! L, (∀ d ∈ L, d ∈ TAOCP.S4_1.trits) ∧ TAOCP.S4_1.NoTrail L ∧ TAOCP.S4_1.eval id 3 L = n"
+    },
+    "TAOCP.S4_1.balanced_abs_le": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 307,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (L : List ℤ), (∀ d ∈ L, d ∈ TAOCP.S4_1.trits) → 2 * |TAOCP.S4_1.eval id 3 L| ≤ 3 ^ L.length - 1"
+    },
+    "TAOCP.S4_1.balanced_neg": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 300,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (L : List ℤ), TAOCP.S4_1.eval id 3 (List.map (fun d =\u003e -d) L) = -TAOCP.S4_1.eval id 3 L"
+    },
+    "TAOCP.S4_1.balanced_pos_iff": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 321,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (L : List ℤ),\n  (∀ d ∈ L, d ∈ TAOCP.S4_1.trits) →\n    TAOCP.S4_1.NoTrail L → ∀ (hne : L ≠ []), 0 \u003c TAOCP.S4_1.eval id 3 L ↔ 0 \u003c L.getLast hne"
+    },
+    "TAOCP.S4_1.balanced_quarter": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 522,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "HasSum (fun k =\u003e (-1) ^ k * (1 / 3) ^ (k + 1)) (1 / 4)"
+    },
+    "TAOCP.S4_1.eq_nil_of_eval_eq_zero": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 128,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {ι : Type u_1} {R : Type u_2} [inst : Zero ι] [inst_1 : CommRing R] [IsDomain R] (φ : ι → R) (β : R) (D : Set ι),\n  β ≠ 0 →\n    φ 0 = 0 →\n      0 ∈ D →\n        (∀ d ∈ D, ∀ d' ∈ D, β ∣ φ d - φ d' → d = d') →\n          ∀ (L : List ι), (∀ d ∈ L, d ∈ D) → TAOCP.S4_1.NoTrail L → TAOCP.S4_1.eval φ β L = 0 → L = []"
+    },
+    "TAOCP.S4_1.eval": {
+      "kind": "def",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 101,
+      "axioms": [],
+      "type": "{ι : Type u_1} → {R : Type u_2} → [CommRing R] → (ι → R) → R → List ι → R"
+    },
+    "TAOCP.S4_1.eval_append": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 112,
+      "axioms": [
+        "propext"
+      ],
+      "type": "∀ {ι : Type u_1} {R : Type u_2} [inst : CommRing R] (φ : ι → R) (β : R) (L₁ L₂ : List ι),\n  TAOCP.S4_1.eval φ β (L₁ ++ L₂) = TAOCP.S4_1.eval φ β L₁ + β ^ L₁.length * TAOCP.S4_1.eval φ β L₂"
+    },
+    "TAOCP.S4_1.eval_cons": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 109,
+      "axioms": [],
+      "type": "∀ {ι : Type u_1} {R : Type u_2} [inst : CommRing R] (φ : ι → R) (β : R) (d : ι) (L : List ι),\n  TAOCP.S4_1.eval φ β (d :: L) = φ d + β * TAOCP.S4_1.eval φ β L"
+    },
+    "TAOCP.S4_1.eval_injective": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 148,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {ι : Type u_1} {R : Type u_2} [inst : Zero ι] [inst_1 : CommRing R] [IsDomain R] (φ : ι → R) (β : R) (D : Set ι),\n  β ≠ 0 →\n    φ 0 = 0 →\n      0 ∈ D →\n        (∀ d ∈ D, ∀ d' ∈ D, β ∣ φ d - φ d' → d = d') →\n          ∀ (L₁ L₂ : List ι),\n            (∀ d ∈ L₁, d ∈ D) →\n              (∀ d ∈ L₂, d ∈ D) →\n                TAOCP.S4_1.NoTrail L₁ →\n                  TAOCP.S4_1.NoTrail L₂ → TAOCP.S4_1.eval φ β L₁ = TAOCP.S4_1.eval φ β L₂ → L₁ = L₂"
+    },
+    "TAOCP.S4_1.eval_natCast": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 120,
+      "axioms": [
+        "propext"
+      ],
+      "type": "∀ {R : Type u_1} [inst : CommRing R] (β : R) (L : List ℕ), TAOCP.S4_1.eval (fun d =\u003e ↑d) β L = Nat.ofDigits β L"
+    },
+    "TAOCP.S4_1.eval_nil": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 106,
+      "axioms": [],
+      "type": "∀ {ι : Type u_1} {R : Type u_2} [inst : CommRing R] (φ : ι → R) (β : R), TAOCP.S4_1.eval φ β [] = 0"
+    },
+    "TAOCP.S4_1.existsUnique_eval": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 191,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {ι : Type u_1} {R : Type u_2} [inst : Zero ι] [inst_1 : CommRing R] [IsDomain R] (φ : ι → R) (β : R) (D : Set ι),\n  β ≠ 0 →\n    φ 0 = 0 →\n      0 ∈ D →\n        (∀ d ∈ D, ∀ d' ∈ D, β ∣ φ d - φ d' → d = d') →\n          ∀ (μ : R → ℕ),\n            (∀ (z : R),\n                z ≠ 0 →\n                  (∃ L, (∀ d ∈ L, d ∈ D) ∧ TAOCP.S4_1.NoTrail L ∧ TAOCP.S4_1.eval φ β L = z) ∨\n                    ∃ d ∈ D, ∃ w, z = φ d + β * w ∧ μ w \u003c μ z) →\n              ∀ (z : R), ∃! L, (∀ d ∈ L, d ∈ D) ∧ TAOCP.S4_1.NoTrail L ∧ TAOCP.S4_1.eval φ β L = z"
+    },
+    "TAOCP.S4_1.exists_eval_of_step": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 167,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {ι : Type u_1} {R : Type u_2} [inst : Zero ι] [inst_1 : CommRing R] (φ : ι → R) (β : R) (D : Set ι),\n  φ 0 = 0 →\n    ∀ (μ : R → ℕ),\n      (∀ (z : R),\n          z ≠ 0 →\n            (∃ L, (∀ d ∈ L, d ∈ D) ∧ TAOCP.S4_1.NoTrail L ∧ TAOCP.S4_1.eval φ β L = z) ∨\n              ∃ d ∈ D, ∃ w, z = φ d + β * w ∧ μ w \u003c μ z) →\n        ∀ (z : R), ∃ L, (∀ d ∈ L, d ∈ D) ∧ TAOCP.S4_1.NoTrail L ∧ TAOCP.S4_1.eval φ β L = z"
+    },
+    "TAOCP.S4_1.factorial_exists": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 500,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (n x : ℕ), x \u003c (n + 1).factorial → ∃ c, (∀ k \u003c n, c k ≤ k + 1) ∧ x = ∑ k ∈ Finset.range n, c k * (k + 1).factorial"
+    },
+    "TAOCP.S4_1.frac_all_last": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 517,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (b : ℕ) (hb : 1 \u003c b), (Real.ofDigits fun x =\u003e ⟨b - 1, ⋯⟩) = 1"
+    },
+    "TAOCP.S4_1.frac_expansion": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 512,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (b : ℕ) [inst : NeZero b], 1 \u003c b → ∀ x ∈ Set.Ico 0 1, Real.ofDigits (x.digits b) = x"
+    },
+    "TAOCP.S4_1.instDecidableNoTrailOfDecidableEq": {
+      "kind": "def",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 98,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "{ι : Type u_1} → [inst : Zero ι] → [DecidableEq ι] → (L : List ι) → Decidable (TAOCP.S4_1.NoTrail L)"
+    },
+    "TAOCP.S4_1.mem_trits": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 281,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {d : ℤ}, d ∈ TAOCP.S4_1.trits ↔ -1 ≤ d ∧ d ≤ 1"
+    },
+    "TAOCP.S4_1.mixedVal": {
+      "kind": "def",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 416,
+      "axioms": [],
+      "type": "(ℕ → ℕ) → (ℕ → ℕ) → ℕ → ℕ"
+    },
+    "TAOCP.S4_1.mixedVal_eq_sum": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 422,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (b a : ℕ → ℕ) (n : ℕ), TAOCP.S4_1.mixedVal b a n = ∑ k ∈ Finset.range n, a k * ∏ j ∈ Finset.range k, b j"
+    },
+    "TAOCP.S4_1.mixedVal_exists": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 447,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (b : ℕ → ℕ) (n x : ℕ), x \u003c ∏ k ∈ Finset.range n, b k → ∃ a, (∀ k \u003c n, a k \u003c b k) ∧ TAOCP.S4_1.mixedVal b a n = x"
+    },
+    "TAOCP.S4_1.mixedVal_lt": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 434,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (b a : ℕ → ℕ) (n : ℕ), (∀ k \u003c n, a k \u003c b k) → TAOCP.S4_1.mixedVal b a n \u003c ∏ k ∈ Finset.range n, b k"
+    },
+    "TAOCP.S4_1.mixedVal_unique": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 468,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (b a a' : ℕ → ℕ) (n : ℕ),\n  (∀ k \u003c n, a k \u003c b k) →\n    (∀ k \u003c n, a' k \u003c b k) → TAOCP.S4_1.mixedVal b a n = TAOCP.S4_1.mixedVal b a' n → ∀ k \u003c n, a k = a' k"
+    },
+    "TAOCP.S4_1.negMeasure": {
+      "kind": "def",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 230,
+      "axioms": [],
+      "type": "ℤ → ℕ"
+    },
+    "TAOCP.S4_1.negRadix_existsUnique": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 256,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (b : ℕ), 2 ≤ b → ∀ (n : ℤ), ∃! L, (∀ d ∈ L, d \u003c b) ∧ TAOCP.S4_1.NoTrail L ∧ Nat.ofDigits (-↑b) L = n"
+    },
+    "TAOCP.S4_1.negRadix_step": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 233,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (b : ℕ),\n  2 ≤ b →\n    ∀ (z : ℤ), z ≠ 0 → ∃ d ∈ {d | d \u003c b}, ∃ w, z = ↑d + -↑b * w ∧ TAOCP.S4_1.negMeasure w \u003c TAOCP.S4_1.negMeasure z"
+    },
+    "TAOCP.S4_1.negabinary_existsUnique": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 270,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (n : ℤ), ∃! L, (∀ d ∈ L, d \u003c 2) ∧ TAOCP.S4_1.NoTrail L ∧ Nat.ofDigits (-2) L = n"
+    },
+    "TAOCP.S4_1.noTrail_cons": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 79,
+      "axioms": [],
+      "type": "∀ {ι : Type u_1} [inst : Zero ι] {d : ι} {L : List ι},\n  TAOCP.S4_1.NoTrail L → (L = [] → d ≠ 0) → TAOCP.S4_1.NoTrail (d :: L)"
+    },
+    "TAOCP.S4_1.noTrail_iff": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 88,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {ι : Type u_1} [inst : Zero ι] (L : List ι), TAOCP.S4_1.NoTrail L ↔ ∀ x ∈ L.getLast?, x ≠ 0"
+    },
+    "TAOCP.S4_1.noTrail_nil": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 70,
+      "axioms": [],
+      "type": "∀ {ι : Type u_1} [inst : Zero ι], TAOCP.S4_1.NoTrail []"
+    },
+    "TAOCP.S4_1.penney_existsUnique": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 348,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (z : GaussianInt), ∃! L, (∀ d ∈ L, d ≤ 1) ∧ TAOCP.S4_1.NoTrail L ∧ Nat.ofDigits { re := -1, im := 1 } L = z"
+    },
+    "TAOCP.S4_1.prod_range_add_two": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 492,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (k : ℕ), ∏ j ∈ Finset.range k, (j + 2) = (k + 1).factorial"
+    },
+    "TAOCP.S4_1.radix_existsUnique": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 205,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ (b : ℕ), 2 ≤ b → ∀ (n : ℕ), ∃! L, (∀ d ∈ L, d \u003c b) ∧ TAOCP.S4_1.NoTrail L ∧ Nat.ofDigits b L = n"
+    },
+    "TAOCP.S4_1.reversing": {
+      "kind": "def",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 534,
+      "axioms": [
+        "propext"
+      ],
+      "type": "List ℕ → ℤ"
+    },
+    "TAOCP.S4_1.revolving": {
+      "kind": "def",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 539,
+      "axioms": [
+        "propext"
+      ],
+      "type": "List ℕ → GaussianInt"
+    },
+    "TAOCP.S4_1.sum_group_pow": {
+      "kind": "theorem",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 215,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "type": "∀ {R : Type u_1} [inst : CommSemiring R] (b : R) (k : ℕ) (a : ℕ → R) (n : ℕ),\n  ∑ j ∈ Finset.range (k * n), a j * b ^ j =\n    ∑ i ∈ Finset.range n, (∑ r ∈ Finset.range k, a (k * i + r) * b ^ r) * (b ^ k) ^ i"
+    },
+    "TAOCP.S4_1.trits": {
+      "kind": "def",
+      "file": "TAOCP/V2/S4_1.lean",
+      "line": 278,
+      "axioms": [],
+      "type": "Set ℤ"
     },
     "TAOCP.S4_3_1.Digits": {
       "kind": "def",
